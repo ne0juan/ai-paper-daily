@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T06:35:36+00:00",
+ "updated": "2026-11-28T14:00:57+00:00",
  "days": [
   {
    "date": "2026-11-28",
    "count": 21,
    "slots": {
-    "noon": 21
+    "evening": 21
    }
   },
   {
@@ -555,30 +555,29 @@
  ],
  "total": 3324,
  "last_run": {
-  "at": "2026-11-28T06:35:36+00:00",
-  "slot": "noon",
-  "candidates": 107,
+  "at": "2026-11-28T14:00:57+00:00",
+  "slot": "evening",
+  "candidates": 102,
   "new": 81,
-  "stale": 15,
+  "stale": 10,
   "judged": 80,
   "selected": 21,
   "mirrored": 20,
   "by_category": {
-   "观点": 4,
+   "观点": 3,
+   "资讯": 11,
    "项目": 3,
-   "资讯": 10,
    "技术": 4
   },
   "by_source": {
    "HF Daily Papers": 7,
-   "Hacker News": 6,
+   "Hacker News": 5,
    "量子位": 10,
-   "极客公园": 7,
-   "IT之家": 14,
+   "极客公园": 5,
+   "IT之家": 12,
    "爱范儿": 3,
-   "少数派": 2,
    "雷峰网": 14,
-   "钛媒体": 2,
+   "钛媒体": 5,
    "InfoQ 中文": 11,
    "阮一峰": 1,
    "Dwarkesh Patel": 1,
@@ -586,7 +585,7 @@
    "SemiAnalysis": 1,
    "Zvi Mowshowitz": 2,
    "科学空间": 1,
-   "Hugging Face Blog": 2,
+   "Hugging Face Blog": 1,
    "GitHub Trending": 13,
    "GitHub 新项目": 7
   },
