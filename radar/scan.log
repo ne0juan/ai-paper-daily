@@ -1,10 +1,14 @@
-2026-11-28 18:45:21,740 INFO source hf_daily           -> 7 items
-2026-11-28 18:45:22,068 INFO source hackernews         -> 6 items
-2026-11-28 18:45:41,520 INFO source rss                -> 71 items
-2026-11-28 18:45:43,377 INFO source html_lists         -> 0 items
-2026-11-28 18:45:43,377 INFO source x                  -> 0 items
-2026-11-28 18:45:44,060 INFO source arxiv_search       -> 0 items
-2026-11-28 18:45:53,938 INFO source github             -> 20 items
-2026-11-28 18:45:53,939 INFO candidates: 104 (stale dropped 39, new 53)
-2026-11-28 18:46:33,692 INFO llm judged 53/53 (calls=7)
-2026-11-28 18:47:21,628 INFO run done: {"at": "2026-11-28T18:45:21+00:00", "slot": "morning", "candidates": 104, "new": 53, "stale": 39, "judged": 53, "selected": 18, "mirrored": 18, "by_category": {"观点": 3, "资讯": 11, "项目": 3, "技术": 1}, "by_source": {"HF Daily Papers": 7, "Hacker News": 6, "量子位": 10, "极客公园": 5, "IT之家": 13, "爱范儿": 3, "雷峰网": 14, "钛媒体": 5, "InfoQ 中文": 10, "阮一峰": 1, "Simon Willison": 1, "Dwarkesh Patel": 1, "Latent Space": 3, "SemiAnalysis": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 1, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
+2026-11-29 05:56:16,406 INFO source hf_daily           -> 0 items
+2026-11-29 05:56:16,629 INFO source hackernews         -> 3 items
+2026-11-29 05:56:40,220 INFO source rss                -> 55 items
+2026-11-29 05:56:41,213 INFO source html_lists         -> 0 items
+2026-11-29 05:56:41,213 INFO source x                  -> 0 items
+2026-11-29 05:57:59,181 INFO source arxiv_search       -> 0 items
+2026-11-29 05:58:07,412 INFO source github             -> 20 items
+2026-11-29 05:58:07,413 INFO candidates: 78 (stale dropped 15, new 52)
+2026-11-29 05:59:03,890 INFO llm judged 52/52 (calls=7)
+2026-11-29 06:00:40,574 WARNING snapshot http://www.geekpark.net/news/374621: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://www.geekpark.net/news/374621", waiting until "domcontentloaded"
+
+2026-11-29 06:00:43,527 INFO run done: {"at": "2026-11-29T05:56:16+00:00", "slot": "noon", "candidates": 78, "new": 52, "stale": 15, "judged": 52, "selected": 18, "mirrored": 17, "by_category": {"观点": 3, "项目": 3, "资讯": 11, "技术": 1}, "by_source": {"Hacker News": 3, "量子位": 10, "极客公园": 4, "IT之家": 9, "爱范儿": 3, "雷峰网": 8, "钛媒体": 2, "InfoQ 中文": 10, "Simon Willison": 1, "Dwarkesh Patel": 1, "Latent Space": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "GitHub Trending": 12, "GitHub 新项目": 8}, "llm": true, "translated": 0}

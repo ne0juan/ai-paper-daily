@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T18:45:21+00:00",
+ "updated": "2026-11-29T05:56:16+00:00",
  "days": [
   {
    "date": "2026-11-29",
    "count": 18,
    "slots": {
-    "morning": 18
+    "noon": 18
    }
   },
   {
@@ -555,40 +555,38 @@
  ],
  "total": 3321,
  "last_run": {
-  "at": "2026-11-28T18:45:21+00:00",
-  "slot": "morning",
-  "candidates": 104,
-  "new": 53,
-  "stale": 39,
-  "judged": 53,
+  "at": "2026-11-29T05:56:16+00:00",
+  "slot": "noon",
+  "candidates": 78,
+  "new": 52,
+  "stale": 15,
+  "judged": 52,
   "selected": 18,
-  "mirrored": 18,
+  "mirrored": 17,
   "by_category": {
    "观点": 3,
-   "资讯": 11,
    "项目": 3,
+   "资讯": 11,
    "技术": 1
   },
   "by_source": {
-   "HF Daily Papers": 7,
-   "Hacker News": 6,
+   "Hacker News": 3,
    "量子位": 10,
-   "极客公园": 5,
-   "IT之家": 13,
+   "极客公园": 4,
+   "IT之家": 9,
    "爱范儿": 3,
-   "雷峰网": 14,
-   "钛媒体": 5,
+   "雷峰网": 8,
+   "钛媒体": 2,
    "InfoQ 中文": 10,
-   "阮一峰": 1,
    "Simon Willison": 1,
    "Dwarkesh Patel": 1,
-   "Latent Space": 3,
+   "Latent Space": 2,
    "SemiAnalysis": 1,
+   "Azeem Azhar": 1,
    "Zvi Mowshowitz": 2,
    "科学空间": 1,
-   "Hugging Face Blog": 1,
-   "GitHub Trending": 13,
-   "GitHub 新项目": 7
+   "GitHub Trending": 12,
+   "GitHub 新项目": 8
   },
   "llm": true,
   "translated": 0
