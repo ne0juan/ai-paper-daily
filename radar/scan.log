@@ -1,10 +1,12 @@
-2026-11-29 14:03:52,391 INFO source hf_daily           -> 0 items
-2026-11-29 14:03:52,687 INFO source hackernews         -> 3 items
-2026-11-29 14:04:29,589 INFO source rss                -> 49 items
-2026-11-29 14:04:31,124 INFO source html_lists         -> 0 items
-2026-11-29 14:04:31,124 INFO source x                  -> 0 items
-2026-11-29 14:06:02,441 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
-2026-11-29 14:06:12,971 INFO source github             -> 20 items
-2026-11-29 14:06:12,972 INFO candidates: 72 (stale dropped 2, new 59)
-2026-11-29 14:07:03,573 INFO llm judged 59/59 (calls=8)
-2026-11-29 14:09:09,293 INFO run done: {"at": "2026-11-29T14:03:51+00:00", "slot": "evening", "candidates": 72, "new": 59, "stale": 2, "judged": 59, "selected": 20, "mirrored": 20, "by_category": {"观点": 3, "项目": 3, "技术": 3, "资讯": 11}, "by_source": {"Hacker News": 3, "量子位": 10, "极客公园": 1, "IT之家": 13, "爱范儿": 1, "雷峰网": 2, "钛媒体": 4, "InfoQ 中文": 10, "Simon Willison": 1, "Dwarkesh Patel": 1, "Latent Space": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Zvi Mowshowitz": 1, "科学空间": 1, "GitHub Trending": 12, "GitHub 新项目": 8}, "llm": true, "translated": 0}
+2026-11-29 19:05:39,280 INFO source hf_daily           -> 0 items
+2026-11-29 19:05:39,658 INFO source hackernews         -> 3 items
+2026-11-29 19:06:15,246 INFO source rss                -> 43 items
+2026-11-29 19:06:17,149 INFO source html_lists         -> 0 items
+2026-11-29 19:06:17,150 INFO source x                  -> 0 items
+2026-11-29 19:06:17,644 INFO source arxiv_search       -> 0 items
+2026-11-29 19:06:27,768 INFO source github             -> 20 items
+2026-11-29 19:06:27,801 INFO candidates: 66 (stale dropped 12, new 44)
+2026-11-29 19:07:15,635 INFO llm judged 44/44 (calls=6)
+2026-11-29 19:07:19,037 WARNING snapshot https://twitter.com/complex_maths/status/2126864616538165581: blocked or empty page
+2026-11-29 19:07:40,788 WARNING snapshot https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/: blocked or empty page
+2026-11-29 19:07:43,618 INFO run done: {"at": "2026-11-29T19:05:38+00:00", "slot": "morning", "candidates": 66, "new": 44, "stale": 12, "judged": 44, "selected": 18, "mirrored": 16, "by_category": {"技术": 1, "观点": 3, "项目": 3, "资讯": 11}, "by_source": {"Hacker News": 3, "量子位": 10, "极客公园": 1, "IT之家": 12, "爱范儿": 1, "雷峰网": 2, "钛媒体": 4, "InfoQ 中文": 6, "Simon Willison": 1, "Latent Space": 2, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
