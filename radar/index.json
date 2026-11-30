@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T06:34:22+00:00",
+ "updated": "2026-11-30T16:45:07+00:00",
  "days": [
   {
-   "date": "2026-11-30",
-   "count": 19,
+   "date": "2026-12-01",
+   "count": 21,
    "slots": {
-    "noon": 19
+    "morning": 21
    }
   },
   {
@@ -553,39 +553,48 @@
    }
   }
  ],
- "total": 3322,
+ "total": 3324,
  "last_run": {
-  "at": "2026-11-30T06:34:22+00:00",
-  "slot": "noon",
-  "candidates": 91,
-  "new": 74,
-  "stale": 7,
-  "judged": 74,
-  "selected": 19,
+  "at": "2026-11-30T16:45:07+00:00",
+  "slot": "morning",
+  "candidates": 125,
+  "new": 98,
+  "stale": 16,
+  "judged": 78,
+  "selected": 21,
   "mirrored": 18,
   "by_category": {
-   "项目": 3,
+   "观点": 3,
    "资讯": 11,
-   "技术": 2,
-   "观点": 3
+   "技术": 4,
+   "项目": 3
   },
   "by_source": {
-   "HF Daily Papers": 4,
-   "Hacker News": 9,
+   "HF Daily Papers": 9,
+   "Hacker News": 12,
    "量子位": 10,
-   "极客公园": 1,
-   "IT之家": 13,
+   "极客公园": 7,
+   "IT之家": 19,
    "爱范儿": 3,
-   "少数派": 1,
-   "雷峰网": 6,
-   "钛媒体": 8,
-   "InfoQ 中文": 11,
+   "少数派": 2,
+   "雷峰网": 8,
+   "钛媒体": 5,
+   "InfoQ 中文": 12,
    "Simon Willison": 1,
-   "Azeem Azhar": 1,
+   "Nathan Lambert": 1,
+   "Latent Space": 1,
+   "Jack Clark": 1,
+   "Stratechery": 1,
+   "SemiAnalysis": 1,
+   "Azeem Azhar": 2,
    "Nathan Benaich": 1,
+   "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
-   "GitHub Trending": 11,
-   "GitHub 新项目": 9
+   "Hugging Face Blog": 4,
+   "Dario Amodei": 1,
+   "Mistral": 1,
+   "GitHub Trending": 12,
+   "GitHub 新项目": 8
   },
   "llm": true,
   "translated": 0

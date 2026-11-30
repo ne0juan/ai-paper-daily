@@ -1,11 +1,12 @@
-2026-11-30 06:34:23,340 INFO source hf_daily           -> 4 items
-2026-11-30 06:34:23,681 INFO source hackernews         -> 9 items
-2026-11-30 06:34:50,146 INFO source rss                -> 58 items
-2026-11-30 06:34:51,890 INFO source html_lists         -> 0 items
-2026-11-30 06:34:51,890 INFO source x                  -> 0 items
-2026-11-30 06:35:07,318 INFO source arxiv_search       -> 0 items
-2026-11-30 06:35:17,102 INFO source github             -> 20 items
-2026-11-30 06:35:17,175 INFO candidates: 91 (stale dropped 7, new 74)
-2026-11-30 06:36:51,634 INFO llm judged 74/74 (calls=10)
-2026-11-30 06:36:54,445 WARNING snapshot https://twitter.com/AndrewCurran_/status/2127127873802911864: blocked or empty page
-2026-11-30 06:38:12,039 INFO run done: {"at": "2026-11-30T06:34:22+00:00", "slot": "noon", "candidates": 91, "new": 74, "stale": 7, "judged": 74, "selected": 19, "mirrored": 18, "by_category": {"项目": 3, "资讯": 11, "技术": 2, "观点": 3}, "by_source": {"HF Daily Papers": 4, "Hacker News": 9, "量子位": 10, "极客公园": 1, "IT之家": 13, "爱范儿": 3, "少数派": 1, "雷峰网": 6, "钛媒体": 8, "InfoQ 中文": 11, "Simon Willison": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
+2026-11-30 16:45:08,151 INFO source hf_daily           -> 9 items
+2026-11-30 16:45:10,034 INFO source hackernews         -> 12 items
+2026-11-30 16:45:47,694 INFO source rss                -> 82 items
+2026-11-30 16:45:50,186 INFO source html_lists         -> 2 items
+2026-11-30 16:45:50,186 INFO source x                  -> 0 items
+2026-11-30 16:45:50,627 INFO source arxiv_search       -> 0 items
+2026-11-30 16:46:02,397 INFO source github             -> 20 items
+2026-11-30 16:46:02,422 INFO candidates: 125 (stale dropped 16, new 98)
+2026-11-30 16:47:26,879 INFO llm judged 78/80 (calls=10)
+2026-11-30 16:47:33,544 WARNING snapshot https://twitter.com/AndrewCurran_/status/2127127873802911864: blocked or empty page
+2026-11-30 16:47:35,662 WARNING snapshot https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/: blocked or empty page
+2026-11-30 16:50:45,466 INFO run done: {"at": "2026-11-30T16:45:07+00:00", "slot": "morning", "candidates": 125, "new": 98, "stale": 16, "judged": 78, "selected": 21, "mirrored": 18, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3}, "by_source": {"HF Daily Papers": 9, "Hacker News": 12, "量子位": 10, "极客公园": 7, "IT之家": 19, "爱范儿": 3, "少数派": 2, "雷峰网": 8, "钛媒体": 5, "InfoQ 中文": 12, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 1, "Jack Clark": 1, "Stratechery": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 4, "Dario Amodei": 1, "Mistral": 1, "GitHub Trending": 12, "GitHub 新项目": 8}, "llm": true, "translated": 0}
