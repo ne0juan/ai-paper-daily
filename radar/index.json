@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T23:58:45+00:00",
+ "updated": "2026-12-01T14:38:08+00:00",
  "days": [
   {
    "date": "2026-12-01",
-   "count": 21,
+   "count": 22,
    "slots": {
-    "morning": 21
+    "evening": 22
    }
   },
   {
@@ -553,51 +553,54 @@
    }
   }
  ],
- "total": 3324,
+ "total": 3325,
  "last_run": {
-  "at": "2026-11-30T23:58:45+00:00",
-  "slot": "morning",
-  "candidates": 144,
-  "new": 120,
-  "stale": 13,
-  "judged": 80,
-  "selected": 21,
-  "mirrored": 19,
+  "at": "2026-12-01T14:38:08+00:00",
+  "slot": "evening",
+  "candidates": 241,
+  "new": 203,
+  "stale": 26,
+  "judged": 100,
+  "selected": 22,
+  "mirrored": 21,
   "by_category": {
-   "观点": 3,
-   "资讯": 11,
+   "资讯": 10,
+   "观点": 4,
    "技术": 4,
-   "项目": 3
+   "项目": 3,
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 9,
-   "Hacker News": 14,
+   "HF Daily Papers": 30,
+   "Hacker News": 13,
+   "OpenAI": 3,
    "量子位": 10,
-   "极客公园": 7,
-   "IT之家": 23,
-   "爱范儿": 4,
-   "少数派": 2,
-   "雷峰网": 8,
-   "钛媒体": 6,
+   "极客公园": 11,
+   "IT之家": 14,
+   "爱范儿": 10,
+   "少数派": 3,
+   "雷峰网": 16,
+   "钛媒体": 4,
    "InfoQ 中文": 12,
    "Ethan Mollick": 1,
    "Nathan Lambert": 1,
    "Latent Space": 3,
    "Jack Clark": 1,
-   "Stratechery": 1,
+   "Stratechery": 2,
    "SemiAnalysis": 1,
-   "Azeem Azhar": 2,
+   "Azeem Azhar": 1,
    "Nathan Benaich": 4,
    "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
    "Hugging Face Blog": 5,
    "Google Research": 1,
    "METR": 1,
-   "OpenAI": 3,
+   "NVIDIA": 9,
    "Dario Amodei": 1,
-   "Mistral": 1,
-   "GitHub Trending": 12,
-   "GitHub 新项目": 8
+   "Mistral": 2,
+   "arXiv 新论文": 60,
+   "GitHub Trending": 13,
+   "GitHub 新项目": 7
   },
   "llm": true,
   "translated": 0
