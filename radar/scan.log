@@ -1,11 +1,11 @@
-2026-12-01 14:38:08,479 INFO source hf_daily           -> 30 items
-2026-12-01 14:38:09,546 INFO source hackernews         -> 13 items
-2026-12-01 14:38:38,955 INFO source rss                -> 116 items
-2026-12-01 14:38:40,938 INFO source html_lists         -> 3 items
-2026-12-01 14:38:40,938 INFO source x                  -> 0 items
-2026-12-01 14:38:41,372 INFO source arxiv_search       -> 60 items
-2026-12-01 14:38:48,965 INFO source github             -> 20 items
-2026-12-01 14:38:48,967 INFO candidates: 241 (stale dropped 26, new 203)
-2026-12-01 14:40:44,694 INFO llm judged 100/100 (calls=13)
-2026-12-01 14:41:20,160 WARNING snapshot https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/: blocked or empty page
-2026-12-01 14:42:14,923 INFO run done: {"at": "2026-12-01T14:38:08+00:00", "slot": "evening", "candidates": 241, "new": 203, "stale": 26, "judged": 100, "selected": 22, "mirrored": 21, "by_category": {"资讯": 10, "观点": 4, "技术": 4, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 30, "Hacker News": 13, "OpenAI": 3, "量子位": 10, "极客公园": 11, "IT之家": 14, "爱范儿": 10, "少数派": 3, "雷峰网": 16, "钛媒体": 4, "InfoQ 中文": 12, "Ethan Mollick": 1, "Nathan Lambert": 1, "Latent Space": 3, "Jack Clark": 1, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 4, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 5, "Google Research": 1, "METR": 1, "NVIDIA": 9, "Dario Amodei": 1, "Mistral": 2, "arXiv 新论文": 60, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
+2026-12-01 23:40:14,876 INFO source hf_daily           -> 39 items
+2026-12-01 23:40:17,994 INFO source hackernews         -> 9 items
+2026-12-01 23:40:43,971 INFO source rss                -> 128 items
+2026-12-01 23:40:46,337 INFO source html_lists         -> 3 items
+2026-12-01 23:40:46,337 INFO source x                  -> 0 items
+2026-12-01 23:40:46,700 WARNING source arxiv_search failed: 403 for https://export.arxiv.org/api/query
+2026-12-01 23:40:57,856 INFO source github             -> 20 items
+2026-12-01 23:40:57,858 INFO candidates: 198 (stale dropped 65, new 121)
+2026-12-01 23:42:18,386 INFO llm judged 80/80 (calls=10)
+2026-12-01 23:42:20,998 WARNING snapshot https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/: blocked or empty page
+2026-12-01 23:43:42,974 INFO run done: {"at": "2026-12-01T23:40:14+00:00", "slot": "morning", "candidates": 198, "new": 121, "stale": 65, "judged": 80, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 39, "Hacker News": 9, "OpenAI": 4, "量子位": 10, "极客公园": 11, "IT之家": 16, "爱范儿": 10, "少数派": 2, "雷峰网": 15, "钛媒体": 5, "InfoQ 中文": 12, "Ethan Mollick": 1, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Jack Clark": 1, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 3, "Tomasz Tunguz": 2, "Zvi Mowshowitz": 2, "Hugging Face Blog": 6, "Google Research": 1, "METR": 2, "Google DeepMind": 2, "NVIDIA": 13, "Dario Amodei": 1, "Mistral": 2, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
