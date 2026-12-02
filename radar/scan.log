@@ -1,12 +1,11 @@
-2026-12-02 08:38:10,100 INFO source hf_daily           -> 44 items
-2026-12-02 08:38:10,395 INFO source hackernews         -> 5 items
-2026-12-02 08:38:48,526 INFO source rss                -> 121 items
-2026-12-02 08:38:50,848 INFO source html_lists         -> 3 items
-2026-12-02 08:38:50,849 INFO source x                  -> 0 items
-2026-12-02 08:38:51,152 WARNING source arxiv_search failed: 403 for https://export.arxiv.org/api/query
-2026-12-02 08:39:01,845 INFO source github             -> 20 items
-2026-12-02 08:39:01,847 INFO candidates: 193 (stale dropped 52, new 129)
-2026-12-02 08:40:32,335 INFO llm judged 80/80 (calls=10)
-2026-12-02 08:40:36,983 WARNING pdf arxiv-2612.02452: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.02452
-2026-12-02 08:40:40,561 WARNING snapshot https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/: blocked or empty page
-2026-12-02 08:41:43,294 INFO run done: {"at": "2026-12-02T08:38:09+00:00", "slot": "noon", "candidates": 193, "new": 129, "stale": 52, "judged": 80, "selected": 21, "mirrored": 19, "by_category": {"技术": 4, "观点": 4, "项目": 3, "资讯": 10}, "by_source": {"HF Daily Papers": 44, "Hacker News": 5, "量子位": 10, "极客公园": 10, "IT之家": 17, "爱范儿": 7, "雷峰网": 13, "钛媒体": 6, "InfoQ 中文": 15, "Ethan Mollick": 1, "Nathan Lambert": 1, "Latent Space": 5, "Jack Clark": 1, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 3, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 6, "Google Research": 1, "METR": 1, "OpenAI": 1, "Google DeepMind": 2, "NVIDIA": 14, "Dario Amodei": 1, "Mistral": 2, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
+2026-12-02 20:24:27,644 INFO source hf_daily           -> 46 items
+2026-12-02 20:24:27,931 INFO source hackernews         -> 6 items
+2026-12-02 20:25:01,664 INFO source rss                -> 107 items
+2026-12-02 20:25:04,665 INFO source html_lists         -> 5 items
+2026-12-02 20:25:04,665 INFO source x                  -> 0 items
+2026-12-02 20:26:10,680 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-02 20:26:22,337 INFO source github             -> 20 items
+2026-12-02 20:26:22,338 INFO candidates: 184 (stale dropped 83, new 89)
+2026-12-02 20:27:46,414 INFO llm judged 80/80 (calls=10)
+2026-12-02 20:27:54,158 WARNING snapshot https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/: blocked or empty page
+2026-12-02 20:30:43,124 INFO run done: {"at": "2026-12-02T20:24:27+00:00", "slot": "morning", "candidates": 184, "new": 89, "stale": 83, "judged": 80, "selected": 21, "mirrored": 19, "by_category": {"观点": 4, "项目": 3, "技术": 4, "资讯": 10}, "by_source": {"HF Daily Papers": 46, "Hacker News": 6, "量子位": 10, "极客公园": 6, "IT之家": 12, "爱范儿": 10, "雷峰网": 15, "钛媒体": 3, "InfoQ 中文": 14, "Ethan Mollick": 1, "Nathan Lambert": 1, "Dwarkesh Patel": 1, "Latent Space": 3, "Stratechery": 2, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 4, "METR": 1, "OpenAI": 3, "Google DeepMind": 2, "NVIDIA": 14, "Dario Amodei": 1, "Mistral": 4, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
