@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T20:24:27+00:00",
+ "updated": "2026-12-03T04:48:11+00:00",
  "days": [
   {
    "date": "2026-12-03",
-   "count": 21,
+   "count": 22,
    "slots": {
-    "morning": 21
+    "noon": 22
    }
   },
   {
@@ -553,50 +553,52 @@
    }
   }
  ],
- "total": 3324,
+ "total": 3325,
  "last_run": {
-  "at": "2026-12-02T20:24:27+00:00",
-  "slot": "morning",
-  "candidates": 184,
-  "new": 89,
-  "stale": 83,
-  "judged": 80,
-  "selected": 21,
-  "mirrored": 19,
+  "at": "2026-12-03T04:48:11+00:00",
+  "slot": "noon",
+  "candidates": 223,
+  "new": 164,
+  "stale": 46,
+  "judged": 100,
+  "selected": 22,
+  "mirrored": 20,
   "by_category": {
-   "观点": 4,
-   "项目": 3,
+   "观点": 3,
+   "资讯": 11,
    "技术": 4,
-   "资讯": 10
+   "项目": 3,
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 46,
-   "Hacker News": 6,
+   "HF Daily Papers": 22,
+   "Hacker News": 8,
+   "Dwarkesh Patel": 1,
    "量子位": 10,
    "极客公园": 6,
-   "IT之家": 12,
-   "爱范儿": 10,
-   "雷峰网": 15,
-   "钛媒体": 3,
-   "InfoQ 中文": 14,
-   "Ethan Mollick": 1,
+   "IT之家": 11,
+   "爱范儿": 7,
+   "少数派": 1,
+   "雷峰网": 14,
+   "钛媒体": 5,
+   "InfoQ 中文": 13,
    "Nathan Lambert": 1,
-   "Dwarkesh Patel": 1,
    "Latent Space": 3,
    "Stratechery": 2,
    "Nathan Benaich": 1,
-   "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
    "科学空间": 1,
    "Hugging Face Blog": 4,
    "METR": 1,
-   "OpenAI": 3,
+   "OpenAI": 8,
    "Google DeepMind": 2,
-   "NVIDIA": 14,
+   "NVIDIA": 15,
+   "Anthropic": 1,
    "Dario Amodei": 1,
    "Mistral": 4,
-   "GitHub Trending": 13,
-   "GitHub 新项目": 7
+   "arXiv 新论文": 60,
+   "GitHub Trending": 14,
+   "GitHub 新项目": 6
   },
   "llm": true,
   "translated": 0
