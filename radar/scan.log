@@ -1,12 +1,12 @@
-2026-12-03 04:48:12,381 INFO source hf_daily           -> 22 items
-2026-12-03 04:48:12,782 INFO source hackernews         -> 8 items
-2026-12-03 04:48:37,686 INFO source rss                -> 108 items
-2026-12-03 04:48:41,133 INFO source html_lists         -> 6 items
-2026-12-03 04:48:41,133 INFO source x                  -> 0 items
-2026-12-03 04:48:41,570 INFO source arxiv_search       -> 60 items
-2026-12-03 04:48:54,211 INFO source github             -> 20 items
-2026-12-03 04:48:54,212 INFO candidates: 223 (stale dropped 46, new 164)
-2026-12-03 04:50:45,804 INFO llm judged 100/100 (calls=13)
-2026-12-03 04:50:48,762 WARNING snapshot https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/: blocked or empty page
-2026-12-03 04:51:01,186 WARNING pdf arxiv-2612.04228: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.04228
-2026-12-03 04:51:44,531 INFO run done: {"at": "2026-12-03T04:48:11+00:00", "slot": "noon", "candidates": 223, "new": 164, "stale": 46, "judged": 100, "selected": 22, "mirrored": 20, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 22, "Hacker News": 8, "Dwarkesh Patel": 1, "量子位": 10, "极客公园": 6, "IT之家": 11, "爱范儿": 7, "少数派": 1, "雷峰网": 14, "钛媒体": 5, "InfoQ 中文": 13, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 2, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 4, "METR": 1, "OpenAI": 8, "Google DeepMind": 2, "NVIDIA": 15, "Anthropic": 1, "Dario Amodei": 1, "Mistral": 4, "arXiv 新论文": 60, "GitHub Trending": 14, "GitHub 新项目": 6}, "llm": true, "translated": 0}
+2026-12-03 13:13:09,156 INFO source hf_daily           -> 33 items
+2026-12-03 13:13:09,482 INFO source hackernews         -> 12 items
+2026-12-03 13:14:17,203 INFO source rss                -> 97 items
+2026-12-03 13:14:20,817 INFO source html_lists         -> 6 items
+2026-12-03 13:14:20,817 INFO source x                  -> 0 items
+2026-12-03 13:14:21,246 INFO source arxiv_search       -> 60 items
+2026-12-03 13:14:33,006 INFO source github             -> 20 items
+2026-12-03 13:14:33,007 INFO candidates: 226 (stale dropped 30, new 184)
+2026-12-03 13:16:00,190 INFO llm judged 100/100 (calls=13)
+2026-12-03 13:16:00,354 WARNING pdf arxiv-2612.03900: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.03900
+2026-12-03 13:16:06,509 WARNING snapshot https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/: blocked or empty page
+2026-12-03 13:17:05,410 INFO run done: {"at": "2026-12-03T13:13:08+00:00", "slot": "evening", "candidates": 226, "new": 184, "stale": 30, "judged": 100, "selected": 22, "mirrored": 20, "by_category": {"观点": 4, "技术": 4, "资讯": 10, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 33, "Hacker News": 12, "Dwarkesh Patel": 1, "OpenAI": 8, "量子位": 10, "极客公园": 5, "IT之家": 13, "爱范儿": 7, "少数派": 1, "雷峰网": 12, "钛媒体": 5, "InfoQ 中文": 11, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 2, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 5, "Google DeepMind": 2, "NVIDIA": 6, "Anthropic": 1, "Dario Amodei": 1, "Mistral": 4, "arXiv 新论文": 60, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
