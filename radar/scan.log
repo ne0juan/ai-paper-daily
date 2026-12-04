@@ -1,12 +1,11 @@
-2026-12-04 00:09:19,112 INFO hf_daily 2026-12-04: 400 for https://huggingface.co/api/daily_papers
-2026-12-04 00:09:19,504 INFO source hf_daily           -> 15 items
-2026-12-04 00:09:19,816 INFO source hackernews         -> 7 items
-2026-12-04 00:09:45,065 INFO source rss                -> 92 items
-2026-12-04 00:09:48,528 INFO source html_lists         -> 6 items
-2026-12-04 00:09:48,528 INFO source x                  -> 0 items
-2026-12-04 00:09:49,391 INFO source arxiv_search       -> 60 items
-2026-12-04 00:09:59,349 INFO source github             -> 20 items
-2026-12-04 00:09:59,351 INFO candidates: 196 (stale dropped 86, new 98)
-2026-12-04 00:11:11,888 INFO llm judged 90/90 (calls=12)
-2026-12-04 00:11:14,722 WARNING snapshot https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/: blocked or empty page
-2026-12-04 00:12:36,508 INFO run done: {"at": "2026-12-04T00:09:18+00:00", "slot": "morning", "candidates": 196, "new": 98, "stale": 86, "judged": 90, "selected": 21, "mirrored": 19, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3}, "by_source": {"HF Daily Papers": 15, "arXiv 新论文": 60, "Hacker News": 7, "Dwarkesh Patel": 1, "OpenAI": 7, "量子位": 10, "极客公园": 4, "IT之家": 12, "爱范儿": 9, "少数派": 1, "雷峰网": 12, "钛媒体": 6, "InfoQ 中文": 11, "Nathan Lambert": 1, "Latent Space": 2, "Stratechery": 2, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 3, "Google Research": 1, "NVIDIA": 6, "Anthropic": 1, "Dario Amodei": 1, "Mistral": 4, "GitHub 新项目": 7, "GitHub Trending": 13}, "llm": true, "translated": 0}
+2026-12-04 05:50:14,470 INFO source hf_daily           -> 21 items
+2026-12-04 05:50:14,772 INFO source hackernews         -> 8 items
+2026-12-04 05:50:55,997 INFO source rss                -> 96 items
+2026-12-04 05:50:59,974 INFO source html_lists         -> 6 items
+2026-12-04 05:50:59,974 INFO source x                  -> 0 items
+2026-12-04 05:51:00,384 INFO source arxiv_search       -> 60 items
+2026-12-04 05:51:10,116 INFO source github             -> 20 items
+2026-12-04 05:51:10,119 INFO candidates: 208 (stale dropped 36, new 160)
+2026-12-04 05:52:40,660 INFO llm judged 97/100 (calls=13)
+2026-12-04 05:53:03,941 WARNING pdf arxiv-2612.05396: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.05396
+2026-12-04 05:54:41,905 INFO run done: {"at": "2026-12-04T05:50:14+00:00", "slot": "noon", "candidates": 208, "new": 160, "stale": 36, "judged": 97, "selected": 22, "mirrored": 21, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 21, "arXiv 新论文": 60, "Hacker News": 8, "OpenAI": 6, "Mistral": 4, "量子位": 10, "极客公园": 3, "IT之家": 14, "爱范儿": 10, "少数派": 2, "雷峰网": 13, "钛媒体": 3, "InfoQ 中文": 11, "阮一峰": 1, "Nathan Lambert": 1, "Dwarkesh Patel": 1, "Latent Space": 4, "Stratechery": 2, "SemiAnalysis": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 4, "Google Research": 1, "NVIDIA": 5, "Anthropic": 1, "Dario Amodei": 1, "GitHub 新项目": 7, "GitHub Trending": 13}, "llm": true, "translated": 0}
