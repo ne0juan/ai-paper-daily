@@ -1,11 +1,12 @@
-2026-12-04 13:24:08,656 INFO source hf_daily           -> 28 items
-2026-12-04 13:24:09,168 INFO source hackernews         -> 9 items
-2026-12-04 13:24:32,345 INFO source rss                -> 90 items
-2026-12-04 13:24:35,544 INFO source html_lists         -> 6 items
-2026-12-04 13:24:35,544 INFO source x                  -> 0 items
-2026-12-04 13:24:48,839 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-04 13:24:56,625 INFO source github             -> 20 items
-2026-12-04 13:24:56,627 INFO candidates: 152 (stale dropped 25, new 121)
-2026-12-04 13:26:15,921 INFO llm judged 79/80 (calls=10)
-2026-12-04 13:26:42,059 WARNING pdf arxiv-2612.05396: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.05396
-2026-12-04 13:27:41,138 INFO run done: {"at": "2026-12-04T13:24:08+00:00", "slot": "evening", "candidates": 152, "new": 121, "stale": 25, "judged": 79, "selected": 21, "mirrored": 20, "by_category": {"观点": 4, "项目": 3, "技术": 4, "资讯": 10}, "by_source": {"HF Daily Papers": 28, "Hacker News": 9, "Mistral": 4, "量子位": 10, "极客公园": 3, "IT之家": 11, "爱范儿": 8, "少数派": 2, "雷峰网": 14, "钛媒体": 1, "InfoQ 中文": 13, "阮一峰": 1, "Nathan Lambert": 1, "Dwarkesh Patel": 1, "Latent Space": 4, "Stratechery": 1, "SemiAnalysis": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 4, "Google Research": 1, "OpenAI": 5, "NVIDIA": 5, "Anthropic": 1, "Dario Amodei": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
+2026-12-04 19:39:58,363 INFO source hf_daily           -> 29 items
+2026-12-04 19:39:58,618 INFO source hackernews         -> 11 items
+2026-12-04 19:40:37,227 INFO source rss                -> 100 items
+2026-12-04 19:40:39,129 INFO source html_lists         -> 0 items
+2026-12-04 19:40:39,129 INFO source x                  -> 0 items
+2026-12-04 19:40:39,674 INFO source arxiv_search       -> 60 items
+2026-12-04 19:40:49,555 INFO source github             -> 20 items
+2026-12-04 19:40:49,556 INFO candidates: 219 (stale dropped 101, new 105)
+2026-12-04 19:41:57,349 INFO llm judged 88/91 (calls=12)
+2026-12-04 19:42:07,225 WARNING snapshot https://stratechery.com/2026/agent-questions/: blocked or empty page
+2026-12-04 19:42:14,003 WARNING snapshot https://thezvi.wordpress.com/2026/12/04/being-against-handoverism/: blocked or empty page
+2026-12-04 19:44:04,751 INFO run done: {"at": "2026-12-04T19:39:57+00:00", "slot": "morning", "candidates": 219, "new": 105, "stale": 101, "judged": 88, "selected": 22, "mirrored": 18, "by_category": {"技术": 4, "观点": 3, "资讯": 11, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 29, "arXiv 新论文": 60, "Hacker News": 11, "量子位": 10, "极客公园": 3, "IT之家": 17, "爱范儿": 8, "少数派": 2, "雷峰网": 14, "钛媒体": 1, "InfoQ 中文": 13, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 6, "Stratechery": 2, "SemiAnalysis": 1, "Zvi Mowshowitz": 3, "科学空间": 1, "Hugging Face Blog": 4, "Google Research": 2, "OpenAI": 6, "NVIDIA": 5, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
