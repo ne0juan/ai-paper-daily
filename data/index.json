@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-23T22:30:47+00:00",
+ "updated": "2026-12-04T13:24:08+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "count": 21,
+   "slots": {
+    "evening": 21
+   }
+  },
   {
    "date": "2026-11-24",
    "count": 17,
@@ -546,47 +553,51 @@
    }
   }
  ],
- "total": 3303,
+ "total": 3324,
  "last_run": {
-  "at": "2026-11-23T22:30:47+00:00",
-  "slot": "morning",
-  "candidates": 119,
-  "new": 55,
-  "stale": 14,
-  "judged": 55,
-  "selected": 17,
-  "mirrored": 16,
+  "at": "2026-12-04T13:24:08+00:00",
+  "slot": "evening",
+  "candidates": 152,
+  "new": 121,
+  "stale": 25,
+  "judged": 79,
+  "selected": 21,
+  "mirrored": 20,
   "by_category": {
-   "观点": 3,
-   "资讯": 11,
-   "技术": 3
+   "观点": 4,
+   "项目": 3,
+   "技术": 4,
+   "资讯": 10
   },
   "by_source": {
-   "HF Daily Papers": 6,
-   "Hacker News": 6,
-   "OpenAI": 4,
+   "HF Daily Papers": 28,
+   "Hacker News": 9,
+   "Mistral": 4,
    "量子位": 10,
-   "极客公园": 6,
-   "IT之家": 15,
+   "极客公园": 3,
+   "IT之家": 11,
    "爱范儿": 8,
-   "少数派": 1,
-   "雷峰网": 11,
-   "钛媒体": 5,
-   "InfoQ 中文": 15,
-   "Simon Willison": 1,
-   "Jack Clark": 1,
+   "少数派": 2,
+   "雷峰网": 14,
+   "钛媒体": 1,
+   "InfoQ 中文": 13,
+   "阮一峰": 1,
+   "Nathan Lambert": 1,
+   "Dwarkesh Patel": 1,
+   "Latent Space": 4,
    "Stratechery": 1,
-   "Arvind Narayanan": 1,
-   "Azeem Azhar": 1,
-   "Timothy B. Lee": 1,
+   "SemiAnalysis": 1,
+   "Nathan Benaich": 1,
+   "Zvi Mowshowitz": 2,
    "科学空间": 1,
-   "Hugging Face Blog": 2,
+   "Hugging Face Blog": 4,
    "Google Research": 1,
-   "Eugene Yan": 1,
-   "Google DeepMind": 1,
-   "NVIDIA": 1,
-   "GitHub Trending": 14,
-   "GitHub 新项目": 6
+   "OpenAI": 5,
+   "NVIDIA": 5,
+   "Anthropic": 1,
+   "Dario Amodei": 1,
+   "GitHub Trending": 8,
+   "GitHub 新项目": 12
   },
   "llm": true,
   "translated": 0
