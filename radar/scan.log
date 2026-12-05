@@ -1,12 +1,12 @@
-2026-12-05 06:21:26,759 INFO source hf_daily           -> 12 items
-2026-12-05 06:21:27,078 INFO source hackernews         -> 13 items
-2026-12-05 06:21:51,752 INFO source rss                -> 90 items
-2026-12-05 06:21:53,354 INFO source html_lists         -> 0 items
-2026-12-05 06:21:53,354 INFO source x                  -> 0 items
-2026-12-05 06:22:31,298 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-05 06:22:39,350 INFO source github             -> 20 items
-2026-12-05 06:22:39,352 INFO candidates: 135 (stale dropped 22, new 99)
-2026-12-05 06:23:47,573 INFO llm judged 80/80 (calls=10)
-2026-12-05 06:23:57,782 WARNING snapshot https://stratechery.com/2026/agent-questions/: blocked or empty page
-2026-12-05 06:23:57,827 WARNING pdf web-adf0b0fa9efb: not a PDF
-2026-12-05 06:25:04,668 INFO run done: {"at": "2026-12-05T06:21:26+00:00", "slot": "noon", "candidates": 135, "new": 99, "stale": 22, "judged": 80, "selected": 22, "mirrored": 19, "by_category": {"技术": 4, "观点": 3, "资讯": 11, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 12, "Hacker News": 13, "量子位": 10, "极客公园": 2, "IT之家": 11, "爱范儿": 8, "少数派": 1, "雷峰网": 14, "钛媒体": 2, "InfoQ 中文": 15, "阮一峰": 1, "Latent Space": 5, "Stratechery": 2, "SemiAnalysis": 2, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 3, "Google Research": 2, "OpenAI": 5, "NVIDIA": 4, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
+2026-12-05 14:09:56,470 INFO source hf_daily           -> 15 items
+2026-12-05 14:09:56,691 INFO source hackernews         -> 9 items
+2026-12-05 14:11:01,983 INFO source rss                -> 95 items
+2026-12-05 14:11:03,278 INFO source html_lists         -> 0 items
+2026-12-05 14:11:03,278 INFO source x                  -> 0 items
+2026-12-05 14:11:03,640 INFO source arxiv_search       -> 16 items
+2026-12-05 14:11:13,115 INFO source github             -> 20 items
+2026-12-05 14:11:13,116 INFO candidates: 155 (stale dropped 22, new 122)
+2026-12-05 14:12:32,377 INFO llm judged 91/91 (calls=12)
+2026-12-05 14:12:37,281 WARNING snapshot https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/: blocked or empty page
+2026-12-05 14:13:14,203 WARNING snapshot https://stratechery.com/2026/agent-questions/: blocked or empty page
+2026-12-05 14:14:30,142 INFO run done: {"at": "2026-12-05T14:09:56+00:00", "slot": "evening", "candidates": 155, "new": 122, "stale": 22, "judged": 91, "selected": 22, "mirrored": 20, "by_category": {"技术": 4, "观点": 3, "项目": 3, "资讯": 11, "论文": 1}, "by_source": {"HF Daily Papers": 15, "Hacker News": 9, "量子位": 10, "极客公园": 5, "IT之家": 12, "爱范儿": 7, "少数派": 1, "雷峰网": 14, "钛媒体": 7, "InfoQ 中文": 15, "阮一峰": 1, "Latent Space": 5, "Stratechery": 1, "SemiAnalysis": 2, "Zvi Mowshowitz": 3, "科学空间": 1, "Hugging Face Blog": 3, "Google Research": 2, "OpenAI": 2, "NVIDIA": 4, "arXiv 新论文": 16, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
