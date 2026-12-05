@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T14:09:56+00:00",
+ "updated": "2026-12-05T19:10:58+00:00",
  "days": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "count": 22,
    "slots": {
-    "evening": 22
+    "morning": 22
    }
   },
   {
@@ -562,45 +562,45 @@
  ],
  "total": 3346,
  "last_run": {
-  "at": "2026-12-05T14:09:56+00:00",
-  "slot": "evening",
-  "candidates": 155,
-  "new": 122,
-  "stale": 22,
-  "judged": 91,
+  "at": "2026-12-05T19:10:58+00:00",
+  "slot": "morning",
+  "candidates": 132,
+  "new": 71,
+  "stale": 54,
+  "judged": 71,
   "selected": 22,
-  "mirrored": 20,
+  "mirrored": 18,
   "by_category": {
+   "资讯": 11,
+   "论文": 1,
    "技术": 4,
    "观点": 3,
-   "项目": 3,
-   "资讯": 11,
-   "论文": 1
+   "项目": 3
   },
   "by_source": {
    "HF Daily Papers": 15,
-   "Hacker News": 9,
+   "Hacker News": 10,
+   "Anthropic": 1,
    "量子位": 10,
-   "极客公园": 5,
-   "IT之家": 12,
-   "爱范儿": 7,
+   "极客公园": 6,
+   "IT之家": 10,
+   "爱范儿": 5,
    "少数派": 1,
    "雷峰网": 14,
    "钛媒体": 7,
-   "InfoQ 中文": 15,
+   "InfoQ 中文": 14,
    "阮一峰": 1,
    "Latent Space": 5,
    "Stratechery": 1,
    "SemiAnalysis": 2,
-   "Zvi Mowshowitz": 3,
+   "Zvi Mowshowitz": 2,
    "科学空间": 1,
-   "Hugging Face Blog": 3,
-   "Google Research": 2,
-   "OpenAI": 2,
-   "NVIDIA": 4,
-   "arXiv 新论文": 16,
-   "GitHub Trending": 11,
-   "GitHub 新项目": 9
+   "Hugging Face Blog": 2,
+   "Google Research": 1,
+   "OpenAI": 3,
+   "NVIDIA": 2,
+   "GitHub Trending": 10,
+   "GitHub 新项目": 10
   },
   "llm": true,
   "translated": 0
