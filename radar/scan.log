@@ -1,13 +1,11 @@
-2026-12-05 19:10:59,405 INFO source hf_daily           -> 15 items
-2026-12-05 19:10:59,762 INFO source hackernews         -> 10 items
-2026-12-05 19:11:22,197 INFO source rss                -> 87 items
-2026-12-05 19:11:24,682 INFO source html_lists         -> 1 items
-2026-12-05 19:11:24,683 INFO source x                  -> 0 items
-2026-12-05 19:11:25,210 INFO source arxiv_search       -> 0 items
-2026-12-05 19:11:34,286 INFO source github             -> 20 items
-2026-12-05 19:11:34,288 INFO candidates: 132 (stale dropped 54, new 71)
-2026-12-05 19:12:28,075 INFO llm judged 71/71 (calls=9)
-2026-12-05 19:12:32,506 WARNING pdf web-adf0b0fa9efb: not a PDF
-2026-12-05 19:12:34,807 WARNING snapshot https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/: blocked or empty page
-2026-12-05 19:12:37,110 WARNING snapshot https://stratechery.com/2026/agent-questions/: blocked or empty page
-2026-12-05 19:13:12,996 INFO run done: {"at": "2026-12-05T19:10:58+00:00", "slot": "morning", "candidates": 132, "new": 71, "stale": 54, "judged": 71, "selected": 22, "mirrored": 18, "by_category": {"资讯": 11, "论文": 1, "技术": 4, "观点": 3, "项目": 3}, "by_source": {"HF Daily Papers": 15, "Hacker News": 10, "Anthropic": 1, "量子位": 10, "极客公园": 6, "IT之家": 10, "爱范儿": 5, "少数派": 1, "雷峰网": 14, "钛媒体": 7, "InfoQ 中文": 14, "阮一峰": 1, "Latent Space": 5, "Stratechery": 1, "SemiAnalysis": 2, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 2, "Google Research": 1, "OpenAI": 3, "NVIDIA": 2, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
+2026-12-06 06:06:57,998 INFO source hf_daily           -> 0 items
+2026-12-06 06:06:58,470 INFO source hackernews         -> 9 items
+2026-12-06 06:08:00,347 INFO source rss                -> 81 items
+2026-12-06 06:08:02,603 INFO source html_lists         -> 1 items
+2026-12-06 06:08:02,603 INFO source x                  -> 0 items
+2026-12-06 06:08:04,163 INFO source arxiv_search       -> 0 items
+2026-12-06 06:08:13,070 INFO source github             -> 20 items
+2026-12-06 06:08:13,071 INFO candidates: 110 (stale dropped 20, new 83)
+2026-12-06 06:09:11,412 INFO llm judged 78/80 (calls=10)
+2026-12-06 06:09:16,466 WARNING snapshot https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/: blocked or empty page
+2026-12-06 06:10:16,644 INFO run done: {"at": "2026-12-06T06:06:57+00:00", "slot": "noon", "candidates": 110, "new": 83, "stale": 20, "judged": 78, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"Hacker News": 9, "Anthropic": 1, "量子位": 10, "极客公园": 6, "IT之家": 13, "爱范儿": 5, "雷峰网": 10, "钛媒体": 8, "InfoQ 中文": 15, "Latent Space": 4, "Stratechery": 1, "SemiAnalysis": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 1, "Google Research": 1, "METR": 1, "OpenAI": 2, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
