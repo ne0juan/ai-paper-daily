@@ -1,0 +1,1196 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "web-cf520d8e4c13",
+   "kind": "article",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "pdf_url": "",
+   "abstract": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "authors": [],
+   "orgs": [
+    "Anthropic"
+   ],
+   "published": "2026-12-05T17:22:31Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=50775641",
+     "signal": "1161 pts",
+     "metric": 1161
+    },
+    {
+     "name": "Anthropic",
+     "authority": 0.9,
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "signal": "官方",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Anthropic与OpenAI联合声明：密码学新进展",
+   "summary_zh": "Anthropic与OpenAI罕见联合发布关于密码学近期进展的声明，涉及AI安全与可解释性方向，具体技术细节未在摘要中展开。",
+   "highlights_zh": [
+    "两大头部AI公司罕见联合发声，信号意义强",
+    "主题聚焦密码学与AI安全交叉领域",
+    "Hacker News 1161 分，社区高度关注"
+   ],
+   "why_zh": "头部实验室联合表态往往预示安全与密码学方向的新动向，值得追踪。",
+   "tags": [
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.9,
+   "score_llm": 8.0,
+   "score": 0.84,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-cf520d8e4c13.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=50775641"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-b01295803dfe",
+   "kind": "article",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "pdf_url": "",
+   "abstract": "Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nREADME: Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ## ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases). Or if you prefer to install manually: #### macOS, Linux, WSL: ```bash curl -fsSL https://unsloth.ai/install.sh | sh ``` #### Windows: ```powershell irm https://unsloth.ai/install.ps1 | iex ``` #### Docker: The [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) `unsloth/unsloth` is available on Docker. [Read guide.](https://unsloth.ai/docs/get-started/install/docker) #### Homebrew: ```bash brew install --cask unsloth ``` #### Winget (Windows): ```powershell winget install --id UnslothAI.Unsloth -e ``` If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. #### Community: - [Discord](https://discord.gg/unsloth) - [𝕏 (Twitter)](https://x.com/UnslothAI) - [Reddit](https://reddit.com/r/unsloth) ## ⭐ Features Unsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend. ### Run & Build with AI * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: [Qwen4](https://unslo",
+   "authors": [],
+   "orgs": [
+    "unslothai"
+   ],
+   "published": "2026-12-06T14:18:20+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/unslothai/unsloth",
+     "signal": "★ 今日 +476 · Python",
+     "metric": 476
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Unsloth 推出桌面应用：本地运行与训练大模型",
+   "summary_zh": "Unsloth 发布首个桌面应用，支持本地运行和训练 LLM 与扩散模型，兼容 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等主流模型。",
+   "highlights_zh": [
+    "从命令行工具升级为跨平台桌面应用，降低本地微调门槛",
+    "支持 GGUF/MLX 量化格式与多款最新开源模型",
+    "提供 Windows/macOS/Linux 安装包及 Docker、Homebrew 等分发方式"
+   ],
+   "why_zh": "本地训练与推理工具走向产品化，反映开源模型生态对易用性的争夺。",
+   "tags": [
+    "效率与系统",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.593,
+   "score_llm": 8.0,
+   "score": 0.7172,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-b01295803dfe.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/unslothai/unsloth"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2a5677690fe1",
+   "kind": "article",
+   "title": "AI Makes Breakthroughs in Cryptography",
+   "url": "https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/",
+   "pdf_url": "",
+   "abstract": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways. Then it turned out these were more than rumors. Our systems are less secure than we expected, and will remain … Continue reading →",
+   "authors": [
+    "TheZvi"
+   ],
+   "orgs": [
+    "Zvi Mowshowitz"
+   ],
+   "published": "2026-12-05T13:05:51+00:00",
+   "sources": [
+    {
+     "name": "Zvi Mowshowitz",
+     "authority": 0.75,
+     "url": "https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 趋势评论员，每周 AI 综述",
+   "title_zh": "AI在密码学上取得突破",
+   "summary_zh": "Zvi认为AI公司坐拥可削弱加密的发现并非传言，现有系统比预期更不安全，且这一趋势将持续。",
+   "highlights_zh": [
+    "AI辅助发现密码学底层弱点已非传闻",
+    "现有加密体系安全性低于预期",
+    "量子时代安全方案被迫提前启用"
+   ],
+   "why_zh": "AI与安全交叉的重量级判断，关乎整个互联网基础设施的信任前提。",
+   "tags": [
+    "对齐与安全",
+    "科学AI"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 8.0,
+   "score": 0.7,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-fde640dfb22c",
+   "kind": "article",
+   "title": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "pdf_url": "",
+   "abstract": "MCP Filesystem Tools\nREADME: # mcpfs Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. **mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount. ## Build From the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, `pkg-config`, and OpenSSL development headers. ```sh cargo build --workspace --locked --release ``` The binaries are `target/release/mcpfs-fusefs` (local mounts), `target/release/mcpfs-virtiofs` (VM backend), and `target/release/mcpfs` (guest helper). ## Examples To try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit. ```sh ./examples/fuse-single/run.sh ``` | Adapter | One MCP server | Multiple MCP servers | | --- | --- | --- | | FUSE | [fuse-single](examples/fuse-single/README.md) | [fuse-multi](examples/fuse-multi/README.md) | | QEMU virtio-fs | [qemu-single](examples/qemu-single/README.md) | [qemu-multi](examples/qemu-multi/README.md) | ## Mount with FUSE Run these commands from the repository r",
+   "authors": [],
+   "orgs": [
+    "openai"
+   ],
+   "published": "2026-12-06T14:18:20+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/openai/mcpfs",
+     "signal": "★ 2,274（新项目） · Rust",
+     "metric": 2274
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "OpenAI开源mcpfs：把MCP服务器挂载为文件系统",
+   "summary_zh": "OpenAI发布mcpfs，可将一个或多个MCP服务器以只读文件系统形式挂载（FUSE或virtio-fs），用普通Unix工具读取资源与技能文件、以shell命令调用工具。",
+   "highlights_zh": [
+    "支持FUSE本地挂载与QEMU virtio-fs虚拟机两种后端",
+    "资源与技能文件可用cat/ls等常规工具直接访问",
+    "官方声明为开发者演示，非生产可用，仅限可信MCP服务器"
+   ],
+   "why_zh": "如果你在给智能体接MCP工具，可用它把工具目录变成可浏览的文件树，调试更直观。",
+   "tags": [
+    "智能体",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6923,
+   "score_llm": 7.0,
+   "score": 0.6969,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-fde640dfb22c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/mcpfs"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2a1e3dadc980",
+   "kind": "article",
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "pdf_url": "",
+   "abstract": "Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\nREADME: # icm-architect An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in. - Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott) - Community: [Clief Notes](https://www.skool.com/cliefnotes) ## What it does Two modes: - **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it. - **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates. Every ICM is built from three primitives: a **sequence",
+   "authors": [],
+   "orgs": [
+    "RinDig"
+   ],
+   "published": "2026-12-06T14:18:20+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/RinDig/icm-architect",
+     "signal": "★ 今日 +2,810 · Python",
+     "metric": 2810
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "icm-architect：用文件夹结构当智能体架构",
+   "summary_zh": "一个遵循Agent Skills格式的技能，把任意流程或想法设计成ICM工作区——用编号文件夹表达顺序、层级表达上下文范围、Markdown文件承载状态，替代多智能体编排代码。",
+   "highlights_zh": [
+    "兼容Codex、Gemini CLI、Claude Code、Cursor等读取SKILL.md的智能体",
+    "Build模式从描述中抽取结构并搭建最小工作区，另有重构模式",
+    "核心思路：单智能体按序读对文件，即可完成多智能体框架的活"
+   ],
+   "why_zh": "如果你在搭多智能体流程，可用它把编排逻辑落成可读的文件夹结构，便于人工检查状态。",
+   "tags": [
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.64,
+   "score_llm": 7.0,
+   "score": 0.676,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-2a1e3dadc980.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/RinDig/icm-architect"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9086bd290ce8",
+   "kind": "article",
+   "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+   "url": "https://www.qbitai.com/2026/12/515539.html",
+   "pdf_url": "",
+   "abstract": "Anthropic公开历代Claude训练底牌",
+   "authors": [
+    "梦瑶"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-05T09:19:34+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515539.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "Anthropic公开Claude预训练loss曲线：算力消耗低于预期",
+   "summary_zh": "Anthropic首次公开历代Claude的预训练loss曲线，显示实际烧掉的算力远低于外界预期。",
+   "highlights_zh": [
+    "首次公开历代Claude训练loss曲线",
+    "实际算力消耗低于外界预期",
+    "为Scaling规律讨论提供一手数据"
+   ],
+   "why_zh": "头部公司罕见披露训练数据，对判断算力与Scaling趋势有参考价值",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 8.0,
+   "score": 0.656,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-9086bd290ce8.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515539.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-a51c4b1889a0",
+   "kind": "article",
+   "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+   "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+   "pdf_url": "",
+   "abstract": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not. In short, we think that models also differ in their ability to effectively use multiple output tokens, and that improvements in this ability can drive progress on benchmarks, even whilst base-model log-perplexity changes little. We think that OpenAI models have historically differed in the balance of these two factors over time, and that this, combined with ECI and MCI allowing flexible output token use, is a possible explanation for the trend break discrepancy. 1 2 Base model log-perplexity seems likely to be at least somewhat correlated with various aspects of intelligence. 3 Therefore we might naively expect recent improvement in OpenAI models’ perplexity to be reflected in a similar trend break on various capability benchmarks. However, ECI and MCI, two aggregate capability measures, do not show a trend break at the appropriate time. We would like to be able to measure and notice sudden AI R&D acceleration. It is therefore somewhat concerning when different measures disagree about whether a trend break occurred or not. We think differences in models’ ability to utilize multiple output tokens, and differences in benchmark sensitivity to this ability, may explain the discrepancy. For the purposes of this post, we split model ability into two rough axes: Withi",
+   "authors": [
+    "METR"
+   ],
+   "orgs": [
+    "METR"
+   ],
+   "published": "2026-12-05T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "METR",
+     "authority": 0.85,
+     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+     "signal": "技术博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "前沿模型能力评测机构",
+   "title_zh": "METR：困惑度趋势断裂与能力指标分歧",
+   "summary_zh": "METR 认为 OpenAI 模型困惑度出现趋势断裂而 ECI/MCI 能力指标未见，可能源于模型「有效利用多个输出token」的能力差异，并影响基准敏感度。",
+   "highlights_zh": [
+    "困惑度与能力基准对趋势断裂的判断不一致",
+    "提出「多输出token利用能力」作为调和解释",
+    "提示评测指标对输出长度灵活性的敏感度差异"
+   ],
+   "why_zh": "评测方法论层面的重要讨论，关乎如何判断模型能力是否加速。",
+   "tags": [
+    "数据与评测",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 8.0,
+   "score": 0.656,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-a51c4b1889a0.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-3acea9564978",
+   "kind": "article",
+   "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+   "url": "http://www.geekpark.net/news/374937",
+   "pdf_url": "",
+   "abstract": "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务器、建设机房、配置存储，就能获得过去只有大型企业才有能力建设的 IT 资源。 也是自此，人类的软件开发，正式迈入了云服务的时代。 到了 20 年后的 2026 年，一手开创了云服务的亚马逊云科技，决定再次改变软件开发的范式。 在今年的亚马逊云科技 re:Invent 上，亚马逊云科技几乎重新审视重构了一遍自己的整个技术栈：从开发工具、数据库、数据分析，到模型推理、计算芯片、安全治理，甚至企业的软件采购流程。 所有的变革，也都指向了一个相同的思考： 过去 20 年围绕人类开发者和软件用户建立起来的技术体系，如今它的主语已经变成 Agent。 而我们，也是时候，围绕 Agent 重构一切了。 01 软件开发：从一个人的工具， 变成一支 Agent 团队 Agent 时代，首先发生变化的环节是软件开发。 过去，软件开发工具主要围绕开发者个人设计。开发者写代码、运行测试、提交变更，再由其他人进行代码审查和部署。 但如今个体与 Agent 的组合，可以产出的代码总量越来越多。亚马逊云科技副总裁兼杰出工程师 Marc Brooker 回忆，读博期间，三年时间，他共计写下了 11,000 行代码；2016 年与团队一同打造 Amazon Lambda 时，他写下 77,000 行代码；到了今年，借助 AI agent 协同工作后，他写下了超过 300,000 行代码，几乎是读书期间近百倍的效率。 那么，如何让 Agent 生成的代码能顺利进入生产环境，并保证它长期可靠地运行？ 11 月 30 日的 Developer Keynote 上，亚马逊云科技推出的 Kiro Crew，就是这一问题的答案 之一。 作为一款面向开发者的智能体协作工具，Kiro Crew 作为一个持久化的开发工作空间，可以让开发者同时调度一整支各司其职、拥有独立记忆与会话的专属机器人集群，实现个体即全栈的跨越。 但考虑到，每个开发者使用的 Coding Agent 通常拥有自己的上下文和记忆。某个 Agent 积累的经验，很难自然地转移给其他成员。 Kiro Crew 还推出了它的团队版 Shared Kiro Crew，可以允许整个团队共享同一个工作空间，成员共享记忆、skill 和任务安排。更重要的是，一个成员对 Agent 做出的纠正，可以转化成团队共享的技能，其他成员不必重新经历同样的试错过程。 如此一来，每一个个体的智慧，都能成为加速团队进步的助推，Agent 的工作经验也从个人资产变成团队资产。 但 coding 加速之后，新的问题也随之出现：个体的生产效率迎来十倍乃至百倍提升后，代码的审核速度要如何跟上生成的速度？ 为此，亚马逊云科技宣布 Project C2（Project Code Confidence）将 Agentic AI 与 Automated Reasoning（自动化推理）结合，用于寻找复杂软件缺陷。开发者只需要提供一个代码仓库链接，用自然语言交互，告诉他自己想要 review 的内容，即可启动深度体检。 当下，这套技术已经在 22 个开源软件项目中发现超过 800 个 Bug，其中，有不",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-05T08:44:58+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/374937",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "亚马逊云科技围绕Agent重构全栈",
+   "summary_zh": "re:Invent 上亚马逊云科技从开发工具、数据库到芯片全面围绕 Agent 重构，推出 Kiro Crew 多智能体协作工作空间与 Project C2 代码审核方案。",
+   "highlights_zh": [
+    "Kiro Crew 支持多智能体集群与团队共享记忆、技能",
+    "Project C2 用自动化推理加速 Agent 生成代码的审核",
+    "从开发工具到推理芯片全栈以 Agent 为主语重构"
+   ],
+   "why_zh": "云厂商战略级转向，是判断 Agent 基础设施方向的关键信号。",
+   "tags": [
+    "智能体",
+    "产品与行业",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-3acea9564978.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/374937"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-271a59da70db",
+   "kind": "article",
+   "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+   "url": "http://www.geekpark.net/news/374935",
+   "pdf_url": "",
+   "abstract": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似的环节：给员工配上了各类个人 AI 工具（Codex、Workbuddy 等），单个员工写代码、出方案的速度确实快了一大截，可是团队整体的产出并没有相应地变快，或者说，提效得不够快。 原因倒也不复杂：很多事情依旧卡在人和人之间的跨群沟通、对口径、等交接中， 个人 Agent 省下来的时间也基本都消耗在这些环节上了。团队的 context 利用率，并没有因为每个人手里多了几个趁手的 AI 工具而有根本性的提升。 本周，极客公园也迎接了第一位「AI 同事」的入职，我们想站在真实业务团队的角度亲手试一试：当部门里多了一个有独立身份、能看到群聊来龙去脉的公共角色，团队工作的节奏到底会有什么变化？ 01 「AI 同事」和个人助理到底不一样在哪？ OpenClaw 火了之后，飞书在产品功能上迅速跟进，现在在飞书上开通一个 bot 简直不要太简单，基本就是发一句话的事。人均一个 bot，已经是很多团队里 Agent 落地的现状了。 AI 同事的创建方式则完全不同，要走一套完整的入职流程：先由企业管理员在飞书后台开通创建权限，再由使用者给它划定归属部门、直属上级。流程和实习生入职差不多，只不过实习生的手续有 HR 办，AI 同事的入职得你自己来办。 AI 同事入职后，直接住进了飞书通讯录，也可以将它拉到团队内的各个聊天群。不需要借用任何一位同事的个人账号，组里谁有事都能直接在群里 @ 它派活；至于它能看哪些文档、能进哪些群、能改哪些表，就像平时给新同事开权限一样，团队按它负责的工作给它授权。 像带新人一样，我们先让它通读了部门文档，对齐业务目标。因为已经按部门做好了授权，AI 同事很顺利地读到了部门内的公开文档，很快就明确了整个 FP 部门的业务目标。 接下来要验证的，是它能不能把散在各处的信息拢到一起。 我们是一个同时负责内容和活动的团队：一边是专访、发稿排期和产品市集推荐，一边是线上、线下及海外活动的全流程赶工。而且两条线的业务是高度交叉的，参加活动的嘉宾可能是专访的对象，内容发现的新创业项目，随时又会推给社区的线下活动。飞书上十几个对接群，各种专访、活动策划文档和表格数据，很多时候，部门内自己人都不一定能清楚哪份资料存在哪个文档上。 先让 AI 同事接手了周报的任务，基于它能接触到的群消息和各种文档，独立完成我们的周报。这两天，同事们都已经开始把 AI 同事拉进一些项目群，让它跟进群里的讨论和文档。下次想找进度、资料，直接在群里问它，不用再去翻群聊天了。 接下来的一个核心测试，想看看 AI 同事能不能迅速掌握一个正在进行中的线下活动的状态、卡点，在最短时间内拿到这场活动的最全信息。 这场活动调动了整个部门的所有人员，邀请嘉宾、流程设计和内容设计，信息",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-05T08:38:28+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/374935",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "豆包工作AI同事正式发布：Agent以独立身份进入企业",
+   "summary_zh": "豆包工作AI同事向所有飞书企业客户开放，Agent拥有独立工牌、部门和上级，需管理员审批入职，已有千余家企业试用。",
+   "highlights_zh": [
+    "国内首个拥有独立身份的团队智能体，区别于个人助理类Agent",
+    "解决个人AI工具提效但团队整体产出未同步提升的协作瓶颈",
+    "已入职元气森林、韵达、名创优品、博世中国等企业"
+   ],
+   "why_zh": "企业级Agent落地的新范式，关注Agent如何嵌入组织协作流程的从业者必读。",
+   "tags": [
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-271a59da70db.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/374935"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-c30945aff533",
+   "kind": "article",
+   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "pdf_url": "",
+   "abstract": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+   "authors": [
+    "Latent.Space"
+   ],
+   "orgs": [
+    "Latent Space"
+   ],
+   "published": "2026-12-06T05:37:01+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "authority": 0.75,
+     "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 工程师社区",
+   "title_zh": "2026年度Top 100论文：NeurIPS预览",
+   "summary_zh": "Latent Space邀请五位从业者各选一篇2026年值得精读的AI论文，并发布包含100篇论文的年度索引。",
+   "highlights_zh": [
+    "多位嘉宾不约而同选中Recursive Language Models",
+    "提供可检索的2026论文索引网站",
+    "聚焦值得全文精读而非泛读的论文"
+   ],
+   "why_zh": "快速把握2026年AI研究重点方向的精选清单，节省论文筛选时间。",
+   "tags": [
+    "大模型",
+    "理论"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 7.0,
+   "score": 0.64,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-c30945aff533.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-a44dfd924a6c",
+   "kind": "article",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "pdf_url": "",
+   "abstract": "December 4, 2026 — Is this loss?",
+   "authors": [
+    "swyx .ai"
+   ],
+   "orgs": [
+    "Latent Space"
+   ],
+   "published": "2026-12-05T02:53:58+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "authority": 0.75,
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 工程师社区",
+   "title_zh": "Anthropic加入OpenAI与MAI，展示预训练曲线",
+   "summary_zh": "AINews报道Anthropic与OpenAI、MAI一同公开预训练曲线，反映头部实验室在预训练效率上的进展对比。",
+   "highlights_zh": [
+    "三大实验室预训练曲线同台对比",
+    "预训练仍是模型能力竞争的核心维度",
+    "反映行业对训练效率透明度的关注上升"
+   ],
+   "why_zh": "了解头部实验室预训练进展与效率竞争格局的窗口。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 7.0,
+   "score": 0.64,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-a44dfd924a6c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-7b7e467b0297",
+   "kind": "article",
+   "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+   "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+   "pdf_url": "",
+   "abstract": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "authors": [
+    "山宗"
+   ],
+   "orgs": [
+    "爱范儿"
+   ],
+   "published": "2026-12-05T23:42:33+00:00",
+   "sources": [
+    {
+     "name": "爱范儿",
+     "authority": 0.7,
+     "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "OpenAI与Anthropic罕见联手：AI发现密码学弱点",
+   "summary_zh": "OpenAI与Anthropic联合声明，AI发现互联网密码学底层弱点，暂不构成现实威胁，但需提前启用抗量子安全方案。",
+   "highlights_zh": [
+    "两大头部公司罕见联合发布安全声明",
+    "AI发现密码学底层弱点但暂不构成威胁",
+    "抗量子安全方案被迫提前部署"
+   ],
+   "why_zh": "头部公司联合表态的安全事件，直接影响基础设施与加密标准走向。",
+   "tags": [
+    "对齐与安全",
+    "科学AI"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-7b7e467b0297.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-d6df8aaba5c3",
+   "kind": "article",
+   "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+   "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "Sergio De Simone"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-06T11:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "DeepMind 发布 Gemini Robotics 2.5：更安全、更灵巧、学得更快",
+   "summary_zh": "DeepMind 推出 Gemini Robotics 2.5，在安全性、灵巧操作与学习速度上均有提升，进一步把 Gemini 能力延伸到机器人本体控制。",
+   "highlights_zh": [
+    "Gemini Robotics 2.5 在安全性与灵巧度上升级",
+    "强调更快的学习速度，降低新任务适配成本",
+    "头部实验室持续推进大模型与机器人结合"
+   ],
+   "why_zh": "了解 Gemini 在具身智能方向的最新进展与能力边界。",
+   "tags": [
+    "机器人",
+    "多模态",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-d6df8aaba5c3.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2de44a5bde01",
+   "kind": "article",
+   "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+   "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "飞野"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-04T18:11:03+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "前核心研究员万字揭秘：OpenAI 与 Anthropic 架构接近 Kimi，后训练靠小团队硬撑",
+   "summary_zh": "前核心研究员认为 OpenAI 与 Anthropic 的底层架构与 Kimi 接近，后训练高度依赖小团队反复打补丁，揭示头部模型的工程现实。",
+   "highlights_zh": [
+    "头部模型底层架构差异可能被高估",
+    "后训练仍依赖人力密集的调优",
+    "来自内部视角的万字复盘"
+   ],
+   "why_zh": "从内部视角理解头部模型真实的技术与工程瓶颈。",
+   "tags": [
+    "大模型",
+    "推理"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-2de44a5bde01.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2f4c9c47f44a",
+   "kind": "article",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "pdf_url": "",
+   "abstract": "General Science",
+   "authors": [],
+   "orgs": [
+    "Google Research"
+   ],
+   "published": "2026-12-04T16:05:12+00:00",
+   "sources": [
+    {
+     "name": "Google Research",
+     "authority": 0.8,
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "signal": "技术博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "承诺微调：无需标注推理链训练推理模型",
+   "summary_zh": "Google Research提出commitment tuning，用最终答案的承诺信号替代人工标注的推理过程来训练推理模型，降低数据成本。",
+   "highlights_zh": [
+    "无需人工标注rationale即可训练推理模型",
+    "以答案承诺作为训练信号",
+    "来自Google Research技术博客"
+   ],
+   "why_zh": "推理模型训练数据成本高，此方法提供低成本替代路径",
+   "tags": [
+    "推理",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.5,
+   "score_llm": 7.0,
+   "score": 0.62,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-2f4c9c47f44a.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-746809c8889b",
+   "kind": "article",
+   "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+   "url": "https://www.ithome.com/1/037/750.htm",
+   "pdf_url": "",
+   "abstract": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。 他还透露，目前国内非常缺乏 HBM（IT之家注：高带宽内存），希望系统设计尽可能少依赖 HBM，为 此 MiniMax 发明了稀疏注意力机制 MSA ， 并把 KV（键值缓存）的计算放到了 SSD 里 。此外，MiniMax 很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。",
+   "authors": [],
+   "orgs": [
+    "IT之家"
+   ],
+   "published": "2026-12-06T10:16:56+00:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "authority": 0.6,
+     "url": "https://www.ithome.com/1/037/750.htm",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "MiniMax闫俊杰：自研稀疏注意力MSA",
+   "summary_zh": "闫俊杰称M4为国内最好模型但内部仅打50分，为应对HBM短缺自研稀疏注意力MSA，将KV缓存放到SSD并跑通异构算力。",
+   "highlights_zh": [
+    "自研MSA稀疏注意力降低对HBM依赖",
+    "KV缓存计算下沉至SSD",
+    "异构算力让不同专家模型跑在不同硬件上"
+   ],
+   "why_zh": "国产大模型在算力受限下的架构级应对，技术路线值得关注。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.34,
+   "score_llm": 8.0,
+   "score": 0.616,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-746809c8889b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ithome.com/1/037/750.htm"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-11b350b570b3",
+   "kind": "article",
+   "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+   "url": "https://www.qbitai.com/2026/12/515599.html",
+   "pdf_url": "",
+   "abstract": "Agent框架也有苦涩的教训",
+   "authors": [
+    "henry"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-06T04:13:24+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515599.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "MSRA开源Agent框架，单bash脚本跑赢三大官方Harness",
+   "summary_zh": "微软亚洲研究院开源新Agent框架，仅用一个bash脚本实现的harness在评测中胜过Claude、GPT、Gemini三家官方脚手架。",
+   "highlights_zh": [
+    "MSRA开源Agent harness框架",
+    "单bash脚本实现，对比御三家官方harness",
+    "强调脚手架设计的'苦涩教训'"
+   ],
+   "why_zh": "智能体harness设计是当前工程热点，可借鉴其极简思路",
+   "tags": [
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-11b350b570b3.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515599.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-35452fcdcc17",
+   "kind": "article",
+   "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+   "url": "http://www.geekpark.net/news/374941",
+   "pdf_url": "",
+   "abstract": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 Anthropic 和 OpenAI 立即将这些问题报告给了美国政府，此后一直与他们密切合作，并就哪些信息需要公开以及何时公开进行了深入讨论，同时强调必须谨慎且迅速地采取行动。美国政府在 12 月 2 日的公告中提到了这些发现。 两家公司在声明中表示，强烈支持美国政府提出的加快转向后量子密码学的呼吁。新的标准基于不同的数学原理，因此不会存在相同的弱点。 声明还提到，这些弱点与 Anthropic 公司最近关于格密码学的研究无关。（来源：IT 之家） OpenAI 年化收入据报约达 500 亿美元，增长或不及预期 据《华尔街日报》援引知情人士报道，截至 11 月底，OpenAI 的年化收入约为 500 亿美元。这一数字与两个月前基本持平，意味着该公司本季度的收入增长可能未能达到内部预期。TechCrunch 向 OpenAI 求证时，该公司尚未立即回应。 这一消息发布之际，OpenAI 刚于 11 月 17 日推出了其旗舰模型的新版本。新模型上线后收入并未立即出现明显增长，或表明这些模型的市场采用速度没有达到这家 AI 公司所期望的水平。 公众目前仍无法直接评估 OpenAI 的财务状况，除非该公司重启上市进程并披露财务数据。考虑到其披露内容预计将显示与数据中心相关的大量债务和财务承诺，OpenAI 可能要等到拥有一个足够有说服力的增长故事时，才会推进上市。（来源：cnBeta） 华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入 12 月 5 日消息，华为董事、终端 BG CEO 何刚今日发文称，鸿蒙终端设备数突破一亿是全新起点，华为将持续加码鸿蒙投入。 今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。针对「鸿蒙终端设备数量突破 1 亿台，对鸿蒙生态发展意味着什么？这个里程碑为何有意义？」这一问题，华为官方在官网中也给出了解答： 这标志着鸿蒙生态跨越规模临界点，已融入日常生活，深入千行百业，进入发展新阶段。这是由众多合作伙伴、开发者协同攻坚和集体冲锋的结果，他们将中国互联网的应用创新、用户服务和商业实践带入了鸿蒙，奠定了生态可持续发展的基础。（来源：IT 之家） 美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误 12 月 6 日消息，据路透社当地时间 12 月 5 日报道，美国汽车安全监管机构已经驳回一份请愿书，这份请愿书要求召回约 220 万辆特斯拉汽车，理由是这些车辆可能出现非预期加速问题。监管机构表示，相关事故大概率是驾驶员操作失误导致。 据悉，这份请愿书于 2023 年 6 月提交，要求召回 2013 年至 2023 年间生产的特斯拉 Model S、Model 3、Model X 以及 Model Y 车型。请愿方声称，车辆存在电子系统缺陷，会引发突然的非预期加速。",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-06T00:38:58+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/374941",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "OpenAI与Anthropic称模型发现加密漏洞",
+   "summary_zh": "OpenAI 与 Anthropic 称未发布模型在底层加密算法中发现漏洞，呼吁加速转向后量子密码学；同篇还含 OpenAI 年化收入约500亿美元等动态。",
+   "highlights_zh": [
+    "两家头部公司联合披露模型发现加密算法弱点",
+    "呼吁加快向后量子密码学迁移",
+    "OpenAI 年化收入约500亿美元、增长或不及预期"
+   ],
+   "why_zh": "AI安全与商业面双重信号，值得关注行业格局者一读。",
+   "tags": [
+    "对齐与安全",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.588,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-35452fcdcc17.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/374941"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-a7674e6644b9",
+   "kind": "article",
+   "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+   "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "Ritesh Modi"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-05T11:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "连评判 AI 的 AI 都不可靠：如何把大模型装进金融级生产系统",
+   "summary_zh": "文章指出用 AI 评判 AI 同样存在不确定性，讨论在金融级生产系统中如何通过工程手段约束和验证大模型输出。",
+   "highlights_zh": [
+    "LLM-as-judge 本身不可靠的问题",
+    "金融场景对确定性与合规的高要求",
+    "给出生产系统落地的工程思路"
+   ],
+   "why_zh": "做高可靠场景落地时，对评测与校验链路有直接参考价值。",
+   "tags": [
+    "对齐与安全",
+    "数据与评测",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-a7674e6644b9.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ced1f0af8b11",
+   "kind": "article",
+   "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+   "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "褚杏娟"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-04T16:16:12+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "百度入局AI模型交易，挑战OpenRouter",
+   "summary_zh": "百度推出AI模型交易平台，不只比价格，还为模型供应商建立信用评价体系，试图在模型分发环节建立差异化竞争力。",
+   "highlights_zh": [
+    "百度对标OpenRouter切入AI模型交易与分发市场",
+    "引入供应商信用账本机制，区别于纯价格竞争",
+    "反映大模型分发渠道正成为新的竞争焦点"
+   ],
+   "why_zh": "了解大模型分发渠道的竞争格局与百度的差异化打法。",
+   "tags": [
+    "产品与行业",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-ced1f0af8b11.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e7e391d74594",
+   "kind": "article",
+   "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+   "url": "https://www.tmtpost.com/8230850.html",
+   "pdf_url": "",
+   "abstract": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+   "authors": [
+    "TechHorizon"
+   ],
+   "orgs": [
+    "钛媒体"
+   ],
+   "published": "2026-12-06T11:55:03+00:00",
+   "sources": [
+    {
+     "name": "钛媒体",
+     "authority": 0.65,
+     "url": "https://www.tmtpost.com/8230850.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "MiniMax闫俊杰谈M4技术路线与工程优化",
+   "summary_zh": "MiniMax CEO闫俊杰首次详解M4背后的技术经验与工程优化，阐述在算力受限下与DeepSeek、Kimi不同的技术取舍。",
+   "highlights_zh": [
+    "闫俊杰首谈M4模型的技术经验与工程优化细节",
+    "国产大模型厂商在算力受限下的路线分化",
+    "MiniMax与DeepSeek、Kimi采取不同技术策略"
+   ],
+   "why_zh": "头部国产模型厂商的技术路线判断，对理解行业分化有参考价值。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.36,
+   "score_llm": 7.0,
+   "score": 0.564,
+   "date": "2026-12-06",
+   "slot": "evening",
+   "selected_at": "2026-12-06T14:18:20+00:00",
+   "mirror_pdf": "pdf/web-e7e391d74594.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.tmtpost.com/8230850.html"
+    }
+   ],
+   "mt": false
+  }
+ ],
+ "brief": [
+  {
+   "trend": "头部实验室预训练效率竞赛公开化，算力叙事从堆规模转向省算力",
+   "why": "Anthropic公开loss曲线称算力消耗远低于预期，与OpenAI、MAI同台展示效率进展。",
+   "refs": [
+    "web-9086bd290ce8",
+    "web-a44dfd924a6c"
+   ]
+  },
+  {
+   "trend": "评测体系出现裂痕：困惑度与能力指标脱钩，基准可信度受质疑",
+   "why": "METR发现困惑度趋势断裂而能力指标未动，AI评判AI也被指不可靠。",
+   "refs": [
+    "web-a51c4b1889a0",
+    "web-a7674e6644b9"
+   ]
+  },
+  {
+   "trend": "Agent工程从多智能体编排代码转向文件系统与轻量harness",
+   "why": "icm-architect用文件夹当架构，MSRA单bash脚本harness跑赢三大官方脚手架。",
+   "refs": [
+    "web-2a1e3dadc980",
+    "web-11b350b570b3"
+   ]
+  },
+  {
+   "trend": "Agent以独立身份进入企业组织，云厂商围绕Agent重构全栈",
+   "why": "豆包AI同事有工牌部门，AWS从工具到芯片全面围绕Agent重构。",
+   "refs": [
+    "web-271a59da70db",
+    "web-3acea9564978"
+   ]
+  },
+  {
+   "trend": "AI安全议题从对齐延伸至密码学，头部厂商罕见联合预警",
+   "why": "OpenAI与Anthropic联合称模型发现加密弱点，呼吁转向后量子密码学。",
+   "refs": [
+    "web-7b7e467b0297",
+    "web-35452fcdcc17",
+    "web-2a5677690fe1"
+   ]
+  }
+ ]
+}
