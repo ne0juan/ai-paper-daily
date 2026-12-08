@@ -1,17 +1,10 @@
-2026-12-08 10:01:30,372 INFO source hf_daily           -> 15 items
-2026-12-08 10:01:31,092 INFO source hackernews         -> 3 items
-2026-12-08 10:03:08,503 INFO source rss                -> 84 items
-2026-12-08 10:03:09,489 INFO source html_lists         -> 0 items
-2026-12-08 10:03:09,489 INFO source x                  -> 0 items
-2026-12-08 10:04:08,126 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
-2026-12-08 10:04:18,387 INFO source github             -> 20 items
-2026-12-08 10:04:18,412 INFO candidates: 122 (stale dropped 13, new 91)
-2026-12-08 10:05:55,134 INFO llm judged 80/80 (calls=10)
-2026-12-08 10:05:55,266 WARNING pdf arxiv-2612.11222: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.11222
-2026-12-08 10:06:04,017 WARNING snapshot https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/: blocked or empty page
-2026-12-08 10:06:23,723 WARNING snapshot https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/: blocked or empty page
-2026-12-08 10:09:14,390 WARNING snapshot https://www.qbitai.com/2026/12/515917.html: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://www.qbitai.com/2026/12/515917.html", waiting until "domcontentloaded"
-
-2026-12-08 10:09:25,045 INFO run done: {"at": "2026-12-08T10:01:30+00:00", "slot": "evening", "candidates": 122, "new": 91, "stale": 13, "judged": 80, "selected": 21, "mirrored": 14, "by_category": {"技术": 4, "项目": 3, "观点": 4, "资讯": 10}, "by_source": {"HF Daily Papers": 15, "Hacker News": 3, "量子位": 10, "极客公园": 4, "IT之家": 10, "爱范儿": 6, "少数派": 1, "雷峰网": 16, "钛媒体": 6, "InfoQ 中文": 15, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 3, "Jack Clark": 1, "Stratechery": 1, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 2, "NVIDIA": 2, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
+2026-12-08 16:32:29,840 INFO source hf_daily           -> 19 items
+2026-12-08 16:32:30,197 INFO source hackernews         -> 2 items
+2026-12-08 16:33:04,232 INFO source rss                -> 95 items
+2026-12-08 16:33:05,856 INFO source html_lists         -> 0 items
+2026-12-08 16:33:05,857 INFO source x                  -> 0 items
+2026-12-08 16:33:06,354 INFO source arxiv_search       -> 60 items
+2026-12-08 16:33:13,956 INFO source github             -> 20 items
+2026-12-08 16:33:13,974 INFO candidates: 196 (stale dropped 87, new 100)
+2026-12-08 16:34:34,114 INFO llm judged 92/92 (calls=12)
+2026-12-08 16:37:10,868 INFO run done: {"at": "2026-12-08T16:32:29+00:00", "slot": "morning", "candidates": 196, "new": 100, "stale": 87, "judged": 92, "selected": 22, "mirrored": 20, "by_category": {"项目": 3, "资讯": 11, "观点": 3, "技术": 4, "论文": 1}, "by_source": {"HF Daily Papers": 19, "Hacker News": 2, "量子位": 10, "极客公园": 4, "IT之家": 16, "爱范儿": 7, "少数派": 1, "雷峰网": 15, "钛媒体": 4, "InfoQ 中文": 15, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 5, "Jack Clark": 1, "Stratechery": 2, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "科学空间": 1, "Hugging Face Blog": 2, "OpenAI": 1, "NVIDIA": 3, "Microsoft": 1, "arXiv 新论文": 60, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
