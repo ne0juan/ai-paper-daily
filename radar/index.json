@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-08T00:25:33+00:00",
+ "updated": "2026-12-08T10:01:30+00:00",
  "days": [
   {
    "date": "2026-12-08",
-   "count": 21,
+   "count": 42,
    "slots": {
-    "morning": 21
+    "morning": 21,
+    "evening": 21
    }
   },
   {
@@ -567,46 +568,46 @@
    }
   }
  ],
- "total": 3366,
+ "total": 3387,
  "last_run": {
-  "at": "2026-12-08T00:25:33+00:00",
-  "slot": "morning",
-  "candidates": 121,
-  "new": 104,
-  "stale": 12,
+  "at": "2026-12-08T10:01:30+00:00",
+  "slot": "evening",
+  "candidates": 122,
+  "new": 91,
+  "stale": 13,
   "judged": 80,
   "selected": 21,
-  "mirrored": 21,
+  "mirrored": 14,
   "by_category": {
-   "观点": 3,
-   "项目": 3,
    "技术": 4,
-   "资讯": 11
+   "项目": 3,
+   "观点": 4,
+   "资讯": 10
   },
   "by_source": {
-   "HF Daily Papers": 8,
-   "Hacker News": 4,
+   "HF Daily Papers": 15,
+   "Hacker News": 3,
    "量子位": 10,
    "极客公园": 4,
-   "IT之家": 22,
-   "爱范儿": 5,
+   "IT之家": 10,
+   "爱范儿": 6,
    "少数派": 1,
-   "雷峰网": 13,
-   "钛媒体": 5,
-   "InfoQ 中文": 13,
+   "雷峰网": 16,
+   "钛媒体": 6,
+   "InfoQ 中文": 15,
    "Simon Willison": 1,
    "Nathan Lambert": 1,
    "Latent Space": 3,
    "Jack Clark": 1,
    "Stratechery": 1,
-   "Azeem Azhar": 2,
+   "Azeem Azhar": 1,
    "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
    "科学空间": 1,
-   "Hugging Face Blog": 1,
+   "Hugging Face Blog": 2,
    "NVIDIA": 2,
-   "GitHub Trending": 12,
-   "GitHub 新项目": 8
+   "GitHub Trending": 11,
+   "GitHub 新项目": 9
   },
   "llm": true,
   "translated": 0
