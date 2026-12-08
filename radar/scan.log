@@ -1,12 +1,11 @@
-2026-12-07 16:49:25,764 INFO source hf_daily           -> 7 items
-2026-12-07 16:49:27,654 INFO source hackernews         -> 5 items
-2026-12-07 16:49:49,045 INFO source rss                -> 76 items
-2026-12-07 16:49:51,245 INFO source html_lists         -> 0 items
-2026-12-07 16:49:51,245 INFO source x                  -> 0 items
-2026-12-07 16:49:51,768 INFO source arxiv_search       -> 0 items
-2026-12-07 16:50:02,412 INFO source github             -> 20 items
-2026-12-07 16:50:02,412 INFO candidates: 108 (stale dropped 14, new 88)
-2026-12-07 16:51:10,606 INFO llm judged 80/80 (calls=10)
-2026-12-07 16:51:43,845 WARNING snapshot https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/: blocked or empty page
-2026-12-07 16:51:45,990 WARNING snapshot https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/: blocked or empty page
-2026-12-07 16:53:50,772 INFO run done: {"at": "2026-12-07T16:49:25+00:00", "slot": "morning", "candidates": 108, "new": 88, "stale": 14, "judged": 80, "selected": 21, "mirrored": 17, "by_category": {"观点": 4, "技术": 4, "资讯": 10, "项目": 3}, "by_source": {"HF Daily Papers": 7, "Hacker News": 5, "量子位": 10, "极客公园": 3, "IT之家": 17, "爱范儿": 5, "少数派": 1, "雷峰网": 13, "钛媒体": 4, "InfoQ 中文": 13, "Latent Space": 2, "Jack Clark": 1, "Stratechery": 1, "Azeem Azhar": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 1, "科学空间": 1, "Hugging Face Blog": 1, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
+2026-12-08 00:25:33,176 INFO hf_daily 2026-12-08: 400 for https://huggingface.co/api/daily_papers
+2026-12-08 00:25:33,467 INFO source hf_daily           -> 8 items
+2026-12-08 00:25:33,733 INFO source hackernews         -> 4 items
+2026-12-08 00:25:53,832 INFO source rss                -> 89 items
+2026-12-08 00:25:55,796 INFO source html_lists         -> 0 items
+2026-12-08 00:25:55,796 INFO source x                  -> 0 items
+2026-12-08 00:26:00,787 INFO source arxiv_search       -> 0 items
+2026-12-08 00:26:10,641 INFO source github             -> 20 items
+2026-12-08 00:26:10,642 INFO candidates: 121 (stale dropped 12, new 104)
+2026-12-08 00:27:12,109 INFO llm judged 80/80 (calls=10)
+2026-12-08 00:28:23,866 INFO run done: {"at": "2026-12-08T00:25:33+00:00", "slot": "morning", "candidates": 121, "new": 104, "stale": 12, "judged": 80, "selected": 21, "mirrored": 21, "by_category": {"观点": 3, "项目": 3, "技术": 4, "资讯": 11}, "by_source": {"HF Daily Papers": 8, "Hacker News": 4, "量子位": 10, "极客公园": 4, "IT之家": 22, "爱范儿": 5, "少数派": 1, "雷峰网": 13, "钛媒体": 5, "InfoQ 中文": 13, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 3, "Jack Clark": 1, "Stratechery": 1, "Azeem Azhar": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 1, "NVIDIA": 2, "GitHub Trending": 12, "GitHub 新项目": 8}, "llm": true, "translated": 0}
