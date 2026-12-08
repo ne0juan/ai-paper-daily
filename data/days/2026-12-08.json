@@ -1,0 +1,1183 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "web-0e586261126e",
+   "kind": "article",
+   "title": "How Prices Change with User Sophistication in AI",
+   "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+   "pdf_url": "",
+   "abstract": "AI software runs in two phases : quick questions, where 5x to 10x yearly token price drops keep flat plans fat, & autonomous agents, which burn 1,000x more tokens & hold average AI product gross margins at 45%. Teams face four pricing choices : eat the loss, bill the buyer, cap the quota, or use a harness to cut cost.",
+   "authors": [
+    "Tomasz Tunguz"
+   ],
+   "orgs": [
+    "Tomasz Tunguz"
+   ],
+   "published": "2026-12-07T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Tomasz Tunguz",
+     "authority": 0.75,
+     "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Theory Ventures 创始人，AI 投资",
+   "title_zh": "AI 定价如何随用户成熟度变化",
+   "summary_zh": "Tomasz Tunguz 认为 AI 软件分两阶段：快问快答靠 token 降价维持毛利，自主智能体消耗千倍 token 使毛利率压在 45%，团队需在四种定价策略中选择。",
+   "highlights_zh": [
+    "快问快答与自主智能体两阶段成本结构迥异",
+    "智能体消耗 token 量可达千倍",
+    "四种应对：承担亏损、转嫁买家、限额、用 harness 降本"
+   ],
+   "why_zh": "直击 AI 产品毛利与定价的核心矛盾，投资人视角清晰。",
+   "tags": [
+    "产品与行业",
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 8.0,
+   "score": 0.7,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-0e586261126e.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e327d0bf7b2b",
+   "kind": "article",
+   "title": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "pdf_url": "",
+   "abstract": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\nREADME: # Sculta **A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.** Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer. | Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement | |---|---:|---:|---:| | **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** | | **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) | | **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** | | **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530× smaller** | | **Peak Memory RSS** | 223 MB | **~6–14 MB** (`6.1 MB` macOS / `13.5 MB` Linux) | **~16×–36× less RAM** | | **MCP Tool Schema Budget** | — | **900 `o200k` tokens** (4 tools, Native = WASM) | Fused 1-turn `eval+out[]` | --- ## Features - **Declarative `Sculta-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—z",
+   "authors": [],
+   "orgs": [
+    "wrong-nebula"
+   ],
+   "published": "2026-12-08T00:25:33+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/wrong-nebula/sculta",
+     "signal": "★ 12,702（新项目） · Rust",
+     "metric": 12702
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Sculta：为 AI 智能体重写的轻量 3D 建模引擎",
+   "summary_zh": "用 1.7 MB 纯 Rust 重写无头 Blender，为智能体提供 CLI 与 MCP 服务，冷启动快约 80 倍、token 消耗降 3.5 倍、通过率提升 16 个百分点。",
+   "highlights_zh": [
+    "体积从 953 MB 降到约 1.7 MB",
+    "冷启动 15ms，token 消耗降 3.5 倍",
+    "内置 MCP 服务与声明式建模语言"
+   ],
+   "why_zh": "如果你在给智能体接 3D 建模工具，可用它替代笨重的无头 Blender。",
+   "tags": [
+    "智能体",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.64,
+   "score_llm": 7.0,
+   "score": 0.676,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-e327d0bf7b2b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/wrong-nebula/sculta"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-40bcf391c440",
+   "kind": "article",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [],
+   "orgs": [
+    "Hugging Face Blog"
+   ],
+   "published": "2026-12-07T00:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Blog",
+     "authority": 0.75,
+     "url": "https://huggingface.co/blog/harness-adapters-for-all",
+     "signal": "技术博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Hugging Face 推出通用 Harness 适配器",
+   "summary_zh": "Hugging Face 发布面向智能体 harness 的通用适配器方案，让不同评测/运行框架可统一接入模型，降低适配成本。",
+   "highlights_zh": [
+    "统一不同 harness 与模型之间的接入方式",
+    "降低智能体评测与运行的适配成本",
+    "来自 Hugging Face 官方技术博客"
+   ],
+   "why_zh": "做智能体评测或脚手架时，可借此统一多框架接入，减少重复适配",
+   "tags": [
+    "智能体",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.48,
+   "score_llm": 8.0,
+   "score": 0.672,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-40bcf391c440.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-1b11d2642231",
+   "kind": "article",
+   "title": "luka0x12/Lyra",
+   "url": "https://github.com/luka0x12/Lyra",
+   "pdf_url": "",
+   "abstract": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.\nREADME: # Lyra-326M A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia. This repository contains the complete pipeline: data streaming, pretraining, supervised fine-tuning (SFT), and the custom terminal chat interface. **Model Weights:** - Base Model: [luka0x12/Lyra-326M-base](https://huggingface.co/luka0x12/Lyra-326M-base) - Instruct Model: [luka0x12/Lyra-326M-Instruct](https://huggingface.co/luka0x12/Lyra-326M-Instruct) ## The Build - **Pretraining (PTL-1):** 195,312 steps on a mixture of FineWeb-Edu (70%), Cosmopedia v2 (20%), and Python-Edu (10%). Reached a validation loss of 2.32 nats (perplexity 10.19). - **SFT (Second Voice):** ~78k examples using length-bucketed batches and assistant-only loss masking. Taught the base model to answer questions, refuse gracefully, and stop rambling. - **Hardware:** One RTX 3060 Ti, 32 GB system RAM. Sustained ~10,000 tok/s during pretraining. Total wall-clock time: ~180 hours. Total energy: ~57 kWh. ## Repository Structure ```text Lyra/ ├── model.py # Custom GPT architecture (RMSNorm, SwiGLU, QK-norm, residual scaling) ├── data.py # Streaming pretraining data builder (crash-safe, zero-copy memmap) ├── train.py # Pretraining loop with custom TUI dashboard and VRAM management ├── sft_data.py # SFT corpus builder (normalizes schemas, applies loss masks) ├── instruct.py # SFT training loop with bucketed batching ├── chat.py # Ollama-style terminal ch",
+   "authors": [],
+   "orgs": [
+    "luka0x12"
+   ],
+   "published": "2026-12-08T00:25:33+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/luka0x12/Lyra",
+     "signal": "★ 1,814（新项目） · Python",
+     "metric": 1814
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Lyra-326M：单卡 3060 Ti 从零训练小模型",
+   "summary_zh": "14 岁开发者用单张 RTX 3060 Ti 在 6.4B token 上从零训练 326M 参数 Transformer，含预训练、SFT 与推理全流程，验证损失 2.32。",
+   "highlights_zh": [
+    "预训练约 18 万步，混合 FineWeb-Edu、Cosmopedia v2 与 Python-Edu 数据",
+    "SFT 用约 7.8 万样本，采用长度分桶批次与仅助手损失掩码",
+    "总耗时约 180 小时、耗电约 57 kWh，权重已开源"
+   ],
+   "why_zh": "如果你在做小模型从零训练，可参考其完整流水线与单卡显存优化实践。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6043,
+   "score_llm": 7.0,
+   "score": 0.6617,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-1b11d2642231.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/luka0x12/Lyra"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e2e7684d0655",
+   "kind": "article",
+   "title": "MiniMax-AI/MFlashKV",
+   "url": "https://github.com/MiniMax-AI/MFlashKV",
+   "pdf_url": "",
+   "abstract": "README: # MFlashKV [![License: MIT](https://img.shields.io/badge/License-MIT-007EC6.svg)](LICENSE) [![Paper: PDF](https://img.shields.io/badge/Paper-PDF-B45309.svg)](docs/MFlashKV-MiniMax.pdf) [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=cplusplus&logoColor=white)](Makefile) [![CUDA: SM90+](https://img.shields.io/badge/CUDA-SM90%2B-4C7100.svg?logo=nvidia&logoColor=76B900)](#build) [![Ascend: 950 AIV](https://img.shields.io/badge/Ascend-950_AIV-CF0A2C.svg?logo=huawei&logoColor=white)](#ascend) [![NVMe: 4 KiB](https://img.shields.io/badge/NVMe-4_KiB-6F42C1.svg)](API_IOLINK.md) [Read the paper (PDF)](docs/MFlashKV-MiniMax.pdf) MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batch during finish. The Linux target owns the controller and exports its queues, data slots and doorbells. | Initiator | Data path | Public headers | |---|---|---| | [NVIDIA CUDA](#cuda) | A GPU warp drives a RoCEv2 RC queue pair through DOCA GPUNetIO. | [Batch descriptors](include/mflashkv/batch.hpp), [CUDA API](include/mflashkv/cuda.hpp) | | [Ascend 950 AIV](#ascend) | An AIV drives a dedicated UDMA queue to segments exported by a local CPU URMA endpoint. | [Batch descriptors](include/mflashkv/batch.hpp), [Ascend API](include/mflashkv/ascend.hpp) | The application owns payload me",
+   "authors": [],
+   "orgs": [
+    "MiniMax-AI"
+   ],
+   "published": "2026-12-08T00:25:33+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "signal": "★ 1,478（新项目） · C++",
+     "metric": 1478
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "MFlashKV：加速器直读 NVMe 的 4KiB 块 KV 方案",
+   "summary_zh": "MiniMax 开源方案让 GPU/Ascend 内核直接读写 NVMe SSD 的 4KiB 块，每个 IoLink 独占一个 I/O 队列对，两阶段批量提交与回收。",
+   "highlights_zh": [
+    "CUDA 路径由 GPU warp 经 DOCA GPUNetIO 驱动 RoCEv2 队列",
+    "Ascend 950 AIV 通过 UDMA 队列访问本地 CPU URMA 端点导出的段",
+    "Linux 端持有控制器并导出队列、数据槽与门铃"
+   ],
+   "why_zh": "如果你在做长上下文 KV 缓存卸载，可参考其绕过 CPU 的直连存储路径设计。",
+   "tags": [
+    "效率与系统",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.5971,
+   "score_llm": 7.0,
+   "score": 0.6588,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-e2e7684d0655.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/MiniMax-AI/MFlashKV"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-c23e5b105743",
+   "kind": "article",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [],
+   "orgs": [],
+   "published": "2026-12-07T07:08:03Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=50792109",
+     "signal": "234 pts",
+     "metric": 234
+    }
+   ],
+   "category": "资讯",
+   "lang": "en",
+   "who": "",
+   "title_zh": "AI 数学长什么样：亚 n log n 乘法算法",
+   "summary_zh": "文章以亚 n log n 乘法算法为例，展示 AI 辅助数学研究的过程与思维方式，说明 AI 如何参与前沿算法发现。",
+   "highlights_zh": [
+    "以具体乘法算法为案例拆解 AI 参与数学研究的过程",
+    "展示 AI 在算法发现中的角色与局限",
+    "Hacker News 234 分，社区讨论热度较高"
+   ],
+   "why_zh": "想了解 AI 如何介入数学与算法研究，这篇案例式解读值得一读",
+   "tags": [
+    "科学AI",
+    "理论"
+   ],
+   "relevant": true,
+   "score_rule": 0.576,
+   "score_llm": 7.0,
+   "score": 0.6504,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-c23e5b105743.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=50792109"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ebacc5aff535",
+   "kind": "article",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "pdf_url": "",
+   "abstract": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example ",
+   "authors": [
+    "Simon Willison"
+   ],
+   "orgs": [
+    "Simon Willison"
+   ],
+   "published": "2026-12-07T21:46:56+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "authority": 0.8,
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Django 联合创始人，LLM 实践者",
+   "title_zh": "用 Claude 为 Cohere Transcribe 2 搭建实时转写应用",
+   "summary_zh": "Simon Willison 用 Claude Opus 5.5 为 Cohere 新开源的 Transcribe 2 语音模型搭建 Web 应用，通过检测音频停顿实现实时转写。",
+   "highlights_zh": [
+    "Cohere Transcribe 2 两个模型均 Apache 2.0 许可，完整版4.32GB、Nano 版933MB",
+    "实时转写非模型原生支持，靠检测停顿并反复重处理最长20秒片段实现",
+    "全程通过手机远程操控 Claude Code 完成开发与调试"
+   ],
+   "why_zh": "展示用 AI 编程工具快速封装开源语音模型的完整实践路径。",
+   "tags": [
+    "语音",
+    "代码",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-ebacc5aff535.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-480e134639a5",
+   "kind": "article",
+   "title": "📈 Monday data: AI revenue hits $372 billion",
+   "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+   "pdf_url": "",
+   "abstract": "Plus: AI labs’ hiring priorities & vulnpocalypse",
+   "authors": [
+    "Azeem Azhar"
+   ],
+   "orgs": [
+    "Azeem Azhar"
+   ],
+   "published": "2026-12-07T15:40:04+00:00",
+   "sources": [
+    {
+     "name": "Azeem Azhar",
+     "authority": 0.8,
+     "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Exponential View 创始人",
+   "title_zh": "AI 收入达 3720 亿美元：周一数据观察",
+   "summary_zh": "Azeem Azhar 汇总数据显示 AI 行业年收入已达 3720 亿美元，并分析各大 AI 实验室的招聘优先级变化与漏洞安全问题。",
+   "highlights_zh": [
+    "AI 行业收入规模达 3720 亿美元",
+    "AI 实验室招聘重点转向新方向",
+    "漏洞安全问题（vulnpocalypse）受关注"
+   ],
+   "why_zh": "重量级评论员对 AI 收入与人才流向的量化观察，把握行业节奏。",
+   "tags": [
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-480e134639a5.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-4b0e906a7606",
+   "kind": "article",
+   "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+   "url": "http://www.geekpark.net/news/375030",
+   "pdf_url": "",
+   "abstract": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 但对比到一半，大家突然发现，好像有一点点不对。 M78 是什么？是传说中的光之国，是距离地球 300 万光年，猎户座最明亮的弥漫反射星云，还是「光之国」奥特曼的老家。至于奥特曼在如今的大模型圈子里还有什么别的意思，不必多说。 而关于 M78 的真实身份，相信到了今天大家也猜到了，正是 MiniMax 在外网直接炸场的 2.74 万亿总参数旗舰模型——Minimax M4。 那么问题来了，这款模型实力到底有多强，才会玩这个梗？ 01 三道测试： M4 把开源模型带到了新高度 过去，很多人测模型能力，还停留在写代码就刷 LeetCode，做动画就测鹈鹕骑自行车的老梗。但说实话，这些玩具题，现在随便一个开源 70B 模型都能写得有模有样。 真正能拉开身位的，还得是从 0 到 1 的复杂创意工程落地 。这些项目，不仅需求模糊、链路冗长，而且横跨建模、渲染、物理规律、交互、音效、性能、coding 优化多个环节，任何一个节点掉链子，成品直接垮掉。 所以，这次我直接给了 M4 三套难度递增的全栈项目，仅凭简单文字描述，不带任何参考，看它能产出什么样的效果。 第一关：Pro Max 版鹈鹕骑自行车，但这只是创意工程的及格线 老规矩，不能在鹈鹕骑自行车上实现超越的模型，都是耍流氓。 但我们这次整点高难度的：一只鹈鹕骑从破壳而出、蹒跚学步，到骑自行车，再到摩托车、小汽车、火箭，载具要自然变化，环境也要根据交通工具的不同做切换，另外还要搭配流畅的配乐 多数宣称 SOTA 的模型，遇到这个问题，要么干脆支撑不了这么复杂的变化，要么音效与速度脱节，再要么环境变化生硬的像我的大学教授在切 PPT。 但这是 M4 的输出： 鹈鹕的运动轨迹全程自然流畅，载具与环境的变化配套，甚至运动速度也在根据载具的不同而发生变化。放在过去，这是一个中级前端 + 3D 开发工程师，花两天才能做出来的 Demo 水准。 当然，我的这个测试，相比真正的大神，还是有些小巫见大巫了。大神已经用 M4 把鹈鹕骑自行车上升到了人类文明史的高度，这让普通人还怎么打？ 所以我不死心，又增加了更变态的第二关。 第二关：疯狂化学实验室，知识逻辑 + 交互工程的双重 buff 如果说鹈鹕骑自行车考的是工程实现，这道题考的就是 专业知识 + 状态管理 + 交互设计 的综合能力。 需求很简单：左半屏 118 号元素周期表，右半屏反应皿，拖拽左边两种元素到右边后，系统要自动判断能否反应，并给出对应的反应条件、产物、方程式，然后配对应动画和声效。交互要流畅、反应要符合化学规律、元素与产物形态要符合客观现实。 这题的难点在于动效交互、知识、复杂素材管理全部混同在一个任务中：元素周期表排错一个、反应方程式写错一个、或者元素的固液气状态画错一个、反应画面与现实不符……科普就会变成误人子弟。 可以看到，最终的 M4 交付结果上： 左半边元素周期表排序全对、元素的固液气形态全对； 右半边反应条件、形式、产物也全对。如氧和硅反应，需要高温，生成二氧化硅；氮和钠不反应；氧和钠会剧烈燃烧生成固体氧化钠、氯和镁反应是白色火焰生成固体氯化镁，铁和氧气则需要高温生成红色的三氧化二铁…… 右下角的反应方程式与反应类型、反应条件、反应过程描述也完全准确。 更",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-07T17:43:52+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/375030",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "MiniMax M4 实测：2.74万亿参数刷新开源纪录",
+   "summary_zh": "极客公园实测 MiniMax M4 在复杂创意工程、化学知识交互等全栈任务中的表现，认为其在前端与视觉编程方向有望冲击开源 SOTA。",
+   "highlights_zh": [
+    "2.74万亿总参数、660亿激活参数，30项评测27项开源第一",
+    "实测覆盖鹈鹕骑自行车升级版、118元素周期表交互等复杂全栈项目",
+    "OSWorld v2.1 得分80.0，逼近海外顶级闭源水准"
+   ],
+   "why_zh": "了解国产旗舰开源模型的真实能力边界与实测表现。",
+   "tags": [
+    "大模型",
+    "多模态",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-4b0e906a7606.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/375030"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-96a5fcc84622",
+   "kind": "article",
+   "title": "国产大模型，出了一口恶气",
+   "url": "http://www.geekpark.net/news/375027",
+   "pdf_url": "",
+   "abstract": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。 另一头，外部算力供应的口子也在迅速收紧。11 月起，海外云端租卡通道面临更严审核。进入 12 月第一周，英伟达 CEO 黄仁勋在 1 日和 3 日连赴两场美国国会听证会，公开承诺升级供应链合规审查与芯片位置核验工具。12 月 4 日，英伟达股价单日大跌近 8%。 行业里几乎形成了一个共识，靠海外租卡或非正规渠道获取高端算力的路径正在彻底关闭 。 「缺卡加反蒸馏，国产模型迎来至暗时刻」，类似的悲观论调在社交媒体上迅速发酵。甚至有人断定，离了外部数据输血和高端显卡，国内大模型的迭代马上就要停滞。 MiniMax 新模型跑分对比｜图片来源：MiniMax 结果话音刚落，12 月 1 日到 4 日这短短四天里，DeepSeek、MiniMax 和阿里通义千问接连甩出三张硬牌，帮国产模型出了一口恶气。 必须提前说清楚一件事，MiniMax 和千问这次拿出的新模型，研发周期都横跨数月，远早于 10 月到 11 月这轮反蒸馏收紧，绝非临时赶工出来的仓促反击。 这四天密集亮出的工程底牌，实打实地回击了「国产模型只会靠蒸馏抄作业」的傲慢偏见。 当堆砌算力的粗放老路走不通，中国工程师正在用极致到底层的架构改造，趟出一条全新的生存路径。 01 在国产卡上硬刚「算力墙」 12 月 3 日深夜， MiniMax 发布了原生多模态大模型 M4 ，同步曝光了 78 页的技术报告。报告标题非常坦诚，《算力约束下的智能扩展》。 这是一款总参数达 2.74 万亿、单 token 激活 660 亿参数的巨无霸，在 30 项主流评测里拿下了 27 项开源第一。在模拟人类操作电脑桌面的 OSWorld v2.1 测试中，它拿到了 80.0 分，逼近海外顶级闭源水准。不过报告里也大方承认，在极长程的复杂软件工程任务上，M4 距离 Claude Opus 5.5 和 Fable 5.2 等最顶尖闭源旗舰仍有明显差距。 真正让技术圈兴奋的，是这个新模型跑起来的方式。 过去大家聊国产芯片的短板，总盯着峰值算力看。但在真实的大模型研发和部署里，最卡脖子的其实是高带宽显存（HBM）的容量。现在的智能体任务动辄要连续执行几十上百轮，支持 100 万 token 上下文的模型在干活时，会产生海量的历史记忆缓存（KV Cache）。这些缓存全堆在昂贵的显存里，很快就会把显存撑爆。 既然显存不够又贵， MiniMax 的解法非常直接，把绝大部分历史缓存搬到廉价的固态硬盘（SSD）里去 。 做这件事最大的难点在于速度。固态硬盘的读写速度比显存慢得多，硬搬过去会让模型卡成幻灯片。为了解决延迟，MiniMax 自研了新一代稀疏注意力机制 MSA2，和缓存系统 MFlashKV。 这套系统分两步走。第一步是极致瘦身，把单个 token 的显存占用，直接压缩到上一代的四分之一，同时在底层设计模型结构时，就把数据检索块的颗粒度精准对齐固态硬盘 4KB 的物理页大小，避免读取浪费。 第二步是打时间差，显存里只留最热的数据和目录索引，系统在计算当前这一层网络时，会提前两层预判后面需要用到哪些历史记忆，后台悄悄从固态硬盘里异",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-07T14:19:00+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/375027",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "反蒸馏与缺卡夹击下，国产模型四天三连发",
+   "summary_zh": "极客公园分析 DeepSeek、MiniMax、通义千问在反蒸馏收紧与算力受限背景下密集发布新模型，指出国产团队正通过底层架构改造绕开算力墙。",
+   "highlights_zh": [
+    "Anthropic 与 OpenAI 相继收紧反蒸馏防线，海外租卡通道同步收紧",
+    "MiniMax M4 将 KV Cache 搬到 SSD，自研 MSA2 稀疏注意力与 MFlashKV",
+    "四天三连发展示国产模型不靠蒸馏与堆卡的工程路径"
+   ],
+   "why_zh": "理解国产大模型在算力与数据双重约束下的技术突围方向。",
+   "tags": [
+    "大模型",
+    "效率与系统",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-96a5fcc84622.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/375027"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-c4a016067c8b",
+   "kind": "article",
+   "title": "奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026",
+   "url": "https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html",
+   "pdf_url": "",
+   "abstract": "多模态大模型要“懂文化”、“懂情境”。 作者丨 徐晓飞 编辑丨张 驰 在德国，大家碰杯时习惯盯着对方的眼睛，在另一些国家却可能让人觉得冒犯；同样是“投入倾听”，法国人的肢体语言外放，而日本人的点头频率更快、微动作更密集；而在心理咨询室里，一位患者嘴上说着“恶心”、“讨厌”，脸上却挂着防御性的笑容。 如果把这些交织着文化规则与微妙潜台词的场景交给如今的多模态大模型，会发生什么？ 实验的结果颇具戏剧性：在一项情绪识别基准测试中，用常规方式让视觉语言模型（VLM）打分，部分模型的表现几乎等同于随机猜测。 而在心理治疗视频测试中，一旦把患者的脸部打码模糊，大模型不仅立刻把情绪判断从“平静”逆转为“痛苦”，甚至在 48 次回答中有 5 次出现幻觉：声称“虽然脸被模糊了，但她的表情看起来很担忧”。 “如今的大模型非常擅长用自然语言编造听起来极具说服力的解释。但问题是：这些解释究竟基于客观观察到的证据，还是仅仅是事后合理化的借口？” 在第 34 届 ACM 多媒体大会（ACM MM 2026）的主题演讲中，德国奥格斯堡大学计算机科学教授、多模态社会信号处理专家伊丽莎白·安德烈（Elisabeth André）剖析了多媒体研究正在经历的深层范式转移： 从单纯处理和生成多模态内容，转向“处于社会情境中的人机交互”。 AI 不仅要看清画面、听懂语音，更要理解“在和谁对话、对话如何演进，以及背后的社会文化语境”。 在演讲及随后的问答环节中，她围绕 跨文化社交信号分析、文化敏感型行为生成、多模态大模型的“实证落地”测试 ，以及 赋能人类的社交教练应用 ，拆解了让 AI 真正融入人类社交的四大核心命题。 01 为什么现有的交互系统还不够“懂人”？ ▎ 对话不是话语序列，而是一场“双人舞” 目前的对话系统大多被设计成一种“一问一答”的序列：一个人说完，另一个人响应。但在演讲者看来，这是一种极其残缺的图景。 因为，真正的对话是一种实时展开的协同活动，它建立在面部表情、肢体动作和声音传递的细微线索之上，更需要具备 预测对方下一步动作并提前协调 的能力。单纯“被动反应式”的系统，永远无法实现自然流畅的交互。 美国心理语言学家詹姆斯·彭尼贝克（James Pennebaker）曾提出一个经典的比喻： 成功的沟通就像一场双人舞 。舞者不是在各自孤立地表演，而是在实时感知、相互呼应，并将默契传递给观众。 为了把这种“社交默契”赋予机器，安德烈教授团队在欧洲及各国项目中开发了多个具身社会智能体，包括具备文化敏感度的医疗沟通助手 Christina、提升信息无障碍的手语虚拟人（Signing Avatars）、出院后的心理健康陪伴助手，以及家庭社交陪伴机器人。 而在这些应用背后，第一个拦路虎就是： 机器如何读懂不同文化下的社交信号？ ▎ 跨文化偏差：在欧洲好用的模型，到了日本就“水土不服” 为了研究自然状态下的社交信号，安德烈团队在欧盟项目 ARIA-VALUSPA 中构建了一个涵盖 8 种语言、超过 50 小时动作捕捉与原始音视频的数据集。 他们甚至在实验中刻意引入“打断”机制，比如让对话中的一方突然接到电话，以此观察人类在全神贯注、积极倾听以及分心走神时的真实微表情与肢体变化。 基于此，团队重点攻克了“投入度/参与度（Engagement）”的连续识别，这在求职面试等场景中至关重要，因为流露出低投入度往往是面试的大忌。 然而，当团队将原本以欧洲受试者为主的数据集扩展到日本（包含中国受试者）时，文化差异带来的鸿沟立刻显现：面对同样的交互任务，法国人与日本人表达“投入”的姿态和频率截然不同",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-07T05:57:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "奥格斯堡大学André：多模态大模型不懂文化情境，情绪识别近乎随机",
+   "summary_zh": "Elisabeth André在ACM MM 2026指出，常规VLM在跨文化情绪识别基准上表现接近随机猜测，脸部打码后模型反而把情绪从平静翻转为痛苦，48次回答中5次出现幻觉。",
+   "highlights_zh": [
+    "构建8种语言、50小时以上动作捕捉与音视频数据集，研究投入度连续识别",
+    "欧洲训练的模型到日本水土不服，社交信号存在显著跨文化偏差",
+    "批评大模型擅长用自然语言编造事后合理化的解释，而非基于观察证据"
+   ],
+   "why_zh": "揭示多模态模型在社会文化语境理解上的系统性短板，对做交互产品有直接警示。",
+   "tags": [
+    "多模态",
+    "数据与评测",
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-c4a016067c8b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-1ad47c99e26c",
+   "kind": "article",
+   "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
+   "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "费豪，牛津大学计算机系高级研究员"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-07T15:29:27+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "个人智能体的下一站：认知共生体需要怎样的系统架构",
+   "summary_zh": "牛津大学研究员费豪提出，个人智能体的下一站是与人共生的「认知共生体」，并讨论其所需的系统架构设计。",
+   "highlights_zh": [
+    "从个人助理式智能体演进到与用户长期共生的认知系统",
+    "讨论记忆、持续学习与人机协同的架构要求",
+    "来自一线研究者的架构级判断，而非产品评测"
+   ],
+   "why_zh": "想判断个人智能体长期形态与架构方向的从业者值得一读。",
+   "tags": [
+    "智能体",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-1ad47c99e26c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-6c4ec22bdee9",
+   "kind": "article",
+   "title": "评测，正在成为端侧AI的“最后一公里”",
+   "url": "https://www.qbitai.com/2026/12/515814.html",
+   "pdf_url": "",
+   "abstract": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+   "authors": [
+    "量子位的朋友们"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-07T08:03:39+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515814.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "评测正成为端侧AI的最后一公里",
+   "summary_zh": "量子位指出，评测已从研发末端的工序升级为与算力、模型并列的第三种产能，端侧AI落地正卡在评测环节。",
+   "highlights_zh": [
+    "评测从流程末端工序变成独立产能要素",
+    "端侧AI落地瓶颈集中在评测环节",
+    "评测能力与算力、模型并列为三大支柱"
+   ],
+   "why_zh": "把握端侧AI落地瓶颈与评测产业化的趋势判断。",
+   "tags": [
+    "数据与评测",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-6c4ec22bdee9.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515814.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-6fd1b8c30715",
+   "kind": "article",
+   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "url": "https://www.qbitai.com/2026/12/515687.html",
+   "pdf_url": "",
+   "abstract": "奥特曼：我根本没派活",
+   "authors": [
+    "闻乐"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-07T06:21:22+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515687.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "奥特曼的个人Agent主动刷新数学纪录",
+   "summary_zh": "报道称奥特曼的个人Agent在未被派活的情况下自主刷新数学世界纪录，凸显智能体自主性带来的新现象。",
+   "highlights_zh": [
+    "Agent在无指令下自主发起任务",
+    "触及数学纪录级别的成果",
+    "引发对智能体自主边界的讨论"
+   ],
+   "why_zh": "观察智能体自主性演进与相关风险话题。",
+   "tags": [
+    "智能体",
+    "科学AI"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-6fd1b8c30715.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515687.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9201e184d166",
+   "kind": "article",
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "url": "https://www.qbitai.com/2026/12/515669.html",
+   "pdf_url": "",
+   "abstract": "模型、数据、训练框架都开源了",
+   "authors": [
+    "一水"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-07T04:55:49+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515669.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "百万美金掀翻牌桌：初创开源全套模型栈",
+   "summary_zh": "一家AI初创以百万美金成本开源模型、数据与训练框架，试图降低大模型研发门槛，打破大厂专利格局。",
+   "highlights_zh": [
+    "模型、数据、训练框架全部开源",
+    "低成本路线挑战大厂模型垄断",
+    "对中小团队自研模型有参考价值"
+   ],
+   "why_zh": "关注低成本开源模型栈对行业格局的冲击。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-9201e184d166.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515669.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9f4e85c1c38c",
+   "kind": "article",
+   "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+   "url": "https://www.qbitai.com/2026/12/515661.html",
+   "pdf_url": "",
+   "abstract": "大规模回环DiT视频生成模型即将发布",
+   "authors": [
+    "思邈"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-07T03:48:56+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/515661.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "脸谱心智发布回环模型基准LoopBench",
+   "summary_zh": "脸谱心智从looped到回环提出LoopBench基准，用于评测回环式DiT视频生成模型，并预告大规模模型即将发布。",
+   "highlights_zh": [
+    "提出针对回环式生成模型的评测基准",
+    "聚焦DiT视频生成的回环架构",
+    "配套大规模视频生成模型即将发布"
+   ],
+   "why_zh": "了解视频生成新架构与配套评测方法。",
+   "tags": [
+    "多模态",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-9f4e85c1c38c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/515661.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-5d1b496b1698",
+   "kind": "article",
+   "title": "AI芯片越做越大，先进封装怎么跟？",
+   "url": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+   "pdf_url": "",
+   "abstract": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显。 为了缓解内存墙，一个越来越常见的做法，是把采用不同工艺制造的计算芯粒、I/O芯粒和高带宽内存（HBM）放进同一个封装。计算与内存之间的距离缩短了，两者之间也能布置更多并行连接。 封装因此直接影响一颗AI芯片能够获得多大的内存带宽。 但把更多芯粒和内存放到一起，也给封装出了新题。面积大了，基板更容易翘曲。芯粒多了，一颗有缺陷的裸片就可能让整个封装报废。与此同时，AI加速器正以大约一年的周期快速迭代。 先进封装技术如何跟上AI芯片的需求？当一颗芯片越来越像一个系统，整个行业造芯片的方式又会怎样变？ 从并排放到叠起来，AI芯片怎样改变封装？ 在近日举行的英特尔代工先进封装圆桌会上，英特尔代工先进封装与后道制造执行副总裁李锡熙提到 ， 为什么芯片之间的I/O密度没有跟上晶体管密度提升的速度？ 这背后的关键之一是芯片封装。在常见的单芯片2D封装里，裸片固定在基板上，基板负责 把芯片的信号和电源接到外部电路。现在，封装内部也要搬运大量数据。计算芯粒和HBM即使紧挨着摆放，如果两者之间只能排下少量连线，数据还是传输不快，带宽就是问题的关键。 带宽等于位宽乘以每条通道的数据速率。 李锡熙把带宽比作高速公路的通行能力，想在同一时间通过更多车，可以提高车速，也可以增加车道。 2.5D封装可以在并排摆放的芯粒之间铺出更多“车道”，从而提高带宽。 英特尔团队为此开发了“嵌入式多芯片互连桥接”技术，即EMIB。 它在两颗芯粒相邻的位置嵌入硅桥，用高密度I/O实现高带宽互连，是2.5D封装的一种代表性方案。 英特尔的EMIB包括EMIB-M和EMIB-T等方案。EMIB-M在硅桥里集成了金属—绝缘体—金属（MIM）电容，帮助稳定互连接口附近的电压。EMIB-T又在硅桥中加入硅通孔（TSV），让电流可以从下方穿过硅桥，直接向芯片供电。 对于供电要求更高的AI应用，这条垂直通路可以缩短供电路径，减少电阻损耗。 当设计者想进一步缩短芯粒间的距离，还可以用3D封装把芯粒叠起来。英特尔的 Foveros Direct是一种3D封装技术，采用混合键合，让上下两颗裸片的铜触点直接相连，互连间距可以小于10微米。 Foveros 系列也有2.5D方案。 Foveros -S利用硅中介层实现芯粒的异构集成， Foveros -R则采用重布线层（RDL）中介层。 李锡熙表示， 如果采用 Foveros Direct把DRAM直接叠在计算芯片上方，工程师就可以在两层裸片之间布置大量垂直连接，有望进一步提高内存带宽。 更进一步，还可以将EMIB与 Foveros 结合使用，英特尔称之为EMIB 3.5D。比如一个模块内部用 Foveros 垂直堆叠，几个模块之间再用EMIB横向连接。 先进封装的价值除了满足芯片的带宽需求，还在于把封装尺寸做大。迄今为止，行业主流一直停留在4倍至5倍光罩尺寸左右的封装，物理尺寸大约为80 mm × 80 mm。 李锡熙称， 英特尔已率先启动9倍光罩尺寸封装的首批生产。 这款产品的封装尺寸约为120毫米×120毫米，计算芯粒在中间，HBM分列两侧，20多颗EMIB-T硅桥把计算、I/O和存储连起来。 雷峰网了解到 ， 英特尔的下一代封装将朝接近12倍、甚至达到14倍光罩尺寸的方向推进。 面向AI系统的互连需求，业界还在探索光电共封装（CPO）。英",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-07T10:18:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "AI芯片越做越大，先进封装如何跟上",
+   "summary_zh": "雷峰网解析AI芯片内存墙下先进封装演进：从2.5D EMIB到3D Foveros及EMIB 3.5D，英特尔已启动9倍光罩尺寸封装生产。",
+   "highlights_zh": [
+    "内存墙推动封装从并排走向堆叠",
+    "EMIB与Foveros组合成3.5D方案",
+    "英特尔率先量产9倍光罩尺寸封装"
+   ],
+   "why_zh": "理解AI算力瓶颈从制程转向封装的关键产业分析。",
+   "tags": [
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-5d1b496b1698.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-abc069208cb8",
+   "kind": "article",
+   "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026",
+   "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+   "pdf_url": "",
+   "abstract": "有时候，大模型比现实中的网络罪犯更懂心理操控。 作者丨 徐晓飞 编辑丨 张 驰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 十多年前，在一次针对青少年网络安全认知的访谈中，一名 15 岁女孩给出了极其直白的回答：“这就是互联网，一半都是色情内容，另一半充斥着暴力、非法信息和抑郁情绪。如果你上网却完全没碰到这些，那才真叫奇迹。” 在那个还没有 TikTok、也没有生成式 AI 的年代， 这句回答刺破了成年人长久以来的幻觉 ：我们总以为青少年是互联网暗面里毫无防备的羔羊，亟需筑起高墙将他们与风险彻底隔绝。但现实是，这些数字原住民远比我们想象的更清醒，也更具自主能动性。 随着社交媒体成瘾诉讼与青少年社媒禁令在全球蔓延，基于恐惧的叙事正在主导公共讨论。面对愈演愈烈的监管焦虑，国际计算机科学研究所（ICSI，隶属于 UC 伯克利）首席研究科学家 Pamela Wisniewski 博士提出了截然不同的破局思路。 在近期举行的 ACM MM 2026 大会上，Wisniewski 博士发表了主旨演讲 《为年轻人构建更安全的多媒体世界》 。 她结合十余年来与数千名青少年共同开展的实证研究，以及她自己作为童年创伤幸存者的切身体会，从真实用户体验出发，系统拆解了传统安全防护的认知盲区，展示了如何 利用大语言模型构建“以毒攻毒”的防诱拐模拟训练系统 Real AI ，并最终提出了以“培养韧性”为核心的“设计即安全”生态框架。 演讲内容在不改变原意的基础上，进行了编辑。 01 破除“家长式幻觉”： 从全面禁止转向“培养韧性” ▎ 青少年不是被动受害者，他们比想象中更清醒 十多年来，Wisniewski 团队一直致力于理解青少年的真实互联网体验。早在 2015 年的调研中，他们就发现成年人往往带有强烈的“家长式作风”，总默认青少年是毫无防备的受害者，而青少年本人觉得这种假设既居高临下又令人反感。 除了开头那位看透互联网本质的 15 岁女孩，团队在访谈中还记录了大量青少年主动应对风险的案例：一名 13 岁女孩在 Instagram 上发现有人发布自残伤疤的照片后，主动私信安慰，同时清醒地意识到仅靠自己的一条评论救不了对方的命；另一名 14 岁女孩在收到男性朋友索要私密照的要求时，干脆利落地拒绝并切断了对方的幻想。 这些发现挑战了传统的网络安全假设：青少年并非网络危机的被动受害者，他们拥有自主能动性，懂得设定边界，也会彼此支持。 与其假定他们无力应对风险， 不如基于他们的自身优势来设计技术。 基于此，Wisniewski 博士主张将青少年网络安全的核心理念，从“全面禁止”转向“培养韧性”。安全并不意味着风险的完全消失，而是即便存在风险依然能够茁壮成长的能力。 培养韧性绝不是放任孩子独自面对暗流，而是依托他们现有的优势与社交支持系统，由家长、平台、政策制定者与技术设计师共同赋能。 ▎ 警惕“恐惧叙事”与一刀切禁令的次生伤害 然而，遗憾的是， 基于恐惧的叙事 至今仍主导着公共讨论，并演变成一场围绕青少年使用科技的全球性恐慌。针对社交媒体的诉讼不断，禁止青少年使用社媒和 AI 的立法此起彼伏。 科技公司固然需要担责，但“一刀切”的禁令真的是答案吗？ 在 CSCW 2024 的一项研究中，团队分析了 1000 多名 15 至 17 岁青少年的 2000 多条在线求助帖，发现不同平台承载着截然不同",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-07T06:01:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "伯克利ICSI Wisniewski：用大模型做防诱拐模拟训练，而非一刀切禁令",
+   "summary_zh": "Pamela Wisniewski基于十余年青少年实证研究，主张网络安全从全面禁止转向培养韧性，并用大语言模型构建Real AI防诱拐模拟训练系统。",
+   "highlights_zh": [
+    "青少年并非被动受害者，具备设定边界与互相支持的能动性",
+    "恐惧叙事主导监管，社媒禁令可能带来次生伤害",
+    "提出以培养韧性为核心的设计即安全生态框架"
+   ],
+   "why_zh": "AI安全治理中少见的以用户韧性替代封禁的思路，对青少年产品设计有启发。",
+   "tags": [
+    "对齐与安全",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-abc069208cb8.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-50feb1464ca5",
+   "kind": "article",
+   "title": "具身数采的风向变了：模型公司正在成为主角",
+   "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+   "pdf_url": "",
+   "abstract": "用数据的人，才最懂数据。 作者丨高景辉 编辑丨岑 峰 又是一年高交会到来。 距离上次国内的大型机器人展会（WRC）已过去三个月有余，以具身智能的迭代速度之快，三个月足以发生让人眼前一亮的新变化。 那么当下具身行业出现了哪些有意思的新趋势？雷峰网·AI科技评论来到了高交会现场，试图一看究竟。 其中最令我们印象深刻的是，数据采集这件事越来越普及了。无论是模型公司，还是灵巧手公司，都开始推出自研的数采设备。 但同时，每家的数采设备又形态各异，在外观设计、功能取舍、参数高低上都没有达成共识。这就带来了一个问题： 究竟什么样的设备才能满足具身数采需要？ 如果把这个问题进一步展开，又会得到一个更关键的问题：数采这件事只要有设备就行了吗？ 在设备之外究竟还有哪些不为人知的壁垒？ 我们在 墨奇智能 的展台找到了答案。虽然他们是一家具身模型公司，但对数采这件事十分上心，展示了包含Ego+UMI设备、管理平台、数据处理平台的“全家桶”MORPHI Sense Kit。观众甚至可以戴上它们的设备，体验数采的整个流程。 不得不说，只有亲身尝试过，才能明白数采这行里面的水有多深。 01 数采设备的壁垒，藏在细节里 很多人对无本体数采设备的印象是“低门槛”，毕竟UMI有开源方案，硬件清单网上都能找到；Ego方案更简单，一个第一视角相机加上定位模块就够了。于是行业内出现了一批“攒设备”的团队，用现成模组拼一拼，demo看起来像模像样。 但一位资深数据从业者给告诉我们：只采几个小时数据处理起来不难，但高效地采集大量数据、全部转化成可训练的数据、规模化交付，这件事全行业能做到的屈指可数。我们也发现，在设备demo和量产可用之间，隔着一整个工程的gap，这些gap藏在每一个细节里。 第一个细节是 传感器的精度和广度 。 精度的重要性不难理解。比如夹起一只装满水的纸杯，只要稍微用力过猛，纸杯就会产生形变，里面的水就会溢出来，因此要精准控制力道，维持一个能拿稳又不至于把杯子捏坏的力。 这就对 UMI 的力触觉感知能力提出了高要求。以墨奇的 UMI 设备 MORPHI Grip Sense 为例，其力值分辨率达到 0.01N，力道再轻也不漏采。他们自研 M-ViFT 视触力融合感知算法，在 \"拇指\" 上用视触觉感知力分布，“食指” 用一维力传感器锁定力值，两套方案交叉验证，力感数据才谈得上 “准”，触觉信息才更丰富。 广度则是另一维度的问题。很多Ego设备的视野只覆盖手部和胸前区域，问题在真实作业里会被迅速放大：采集人员弯腰捡东西、转身拿工具、抬手够高处，身体一旦超出画面，轨迹就断了；动作幅度大的工种，比如搬运、装配，单纯跟拍双手根本还原不出完整的运动逻辑。 行业主流解法是把视野做大，比如墨奇把Ego设备MORPHI Vision Sense的视角做到了 330° ，大幅度动作也不易出框。但视野再大也有物理边界，墨奇的差异化在于用算法守住这条边界：设备端内置超限检测模型，可实时识别夹爪超出视野、画面模糊、遮挡等异常并第一时间提示。 另外值得一提的是MORPHI Vision Sense自带的 HDR 。 作为数采的常见场景，酒店客房的白床单、白枕头，以及打开窗帘时的强光，都会给采集Ego数据带来干扰。有了 HDR 的高光抑制、低光补光及白平衡控制，就能在这些环境干扰下清晰识别物体边缘。 第二个细节是 存储 ，这恰恰是很多团队最容易轻视的环节。 无本体数采的数据量远比想象中大：头戴设备多路相机加上IMU、深度信息，采集一天的数据动辄 上百个G 。 这个量级下，存储方案的选择直接决定了整个采",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-07T03:16:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "具身数采风向变了：模型公司正成为数据采集主角",
+   "summary_zh": "高交会观察显示模型公司与灵巧手公司纷纷自研数采设备，但形态无共识；墨奇智能展示Ego+UMI全家桶，指出设备demo到量产可用之间隔着传感器精度、视野覆盖等工程鸿沟。",
+   "highlights_zh": [
+    "UMI力值分辨率达0.01N，视触力融合算法交叉验证力感数据",
+    "Ego设备视角做到330°，内置超限检测模型实时识别出框、模糊、遮挡",
+    "用数据的人最懂数据，模型公司自研数采成为新趋势"
+   ],
+   "why_zh": "具身智能数据瓶颈的一线观察，理解数采工程壁垒与产业分工变化。",
+   "tags": [
+    "机器人",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-50feb1464ca5.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2c6cc486e93c",
+   "kind": "article",
+   "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
+   "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "Steef-Jan Wiggers"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-07T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "微软让强模型给弱模型挑错：AI 提修改建议，人来决定上线",
+   "summary_zh": "微软提出用更强模型审查智能体输出并给出修改建议、由人决定是否上线的流程，认为这比单纯换模型更有效。",
+   "highlights_zh": [
+    "用强模型做审查者，弱模型执行任务",
+    "人类保留最终上线决策权",
+    "为智能体质量保障提供可落地的工作流范式"
+   ],
+   "why_zh": "做智能体上线质量把关的团队可参考这套审查流程。",
+   "tags": [
+    "智能体",
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-2c6cc486e93c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-dcc3ce1c1236",
+   "kind": "article",
+   "title": "最优截断阈值的Scaling Law",
+   "url": "https://kexue.fm/archives/12042",
+   "pdf_url": "",
+   "abstract": "这篇文章很短，信息量不多，但笔者觉得挺好玩的，所以还是跟大家分享一下。在BytePiece的训练中，有一个比较关键的超参数min_count，它是$n$-gram语言模型在计数时的截断阈值，低于...",
+   "authors": [
+    "苏剑林"
+   ],
+   "orgs": [
+    "科学空间"
+   ],
+   "published": "2026-12-07T06:17:00+00:00",
+   "sources": [
+    {
+     "name": "科学空间",
+     "authority": 0.85,
+     "url": "https://kexue.fm/archives/12042",
+     "signal": "技术博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "RoPE 提出者，科学空间博主",
+   "title_zh": "最优截断阈值的 Scaling Law",
+   "summary_zh": "苏剑林分享 BytePiece 训练中 min_count 截断阈值与 n-gram 计数的最优缩放规律，篇幅短、信息量有限。",
+   "highlights_zh": [
+    "探讨 n-gram 语言模型计数截断阈值的最优设定",
+    "与 BytePiece 训练实践直接相关",
+    "作者自述信息量不多但有趣"
+   ],
+   "why_zh": "对分词与 n-gram 建模细节感兴趣的读者可作补充阅读。",
+   "tags": [
+    "数据与评测",
+    "理论"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 5.0,
+   "score": 0.476,
+   "date": "2026-12-08",
+   "slot": "morning",
+   "selected_at": "2026-12-08T00:25:33+00:00",
+   "mirror_pdf": "pdf/web-dcc3ce1c1236.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://kexue.fm/archives/12042"
+    }
+   ],
+   "mt": false
+  }
+ ],
+ "brief": [
+  {
+   "trend": "智能体消耗千倍token，AI定价从按量转向按结果与毛利管控",
+   "why": "Tunguz指出自主智能体毛利率被压至45%，团队须在四种定价策略中取舍",
+   "refs": [
+    "web-0e586261126e"
+   ]
+  },
+  {
+   "trend": "评测从研发末端升级为独立产能，成为端侧与智能体落地瓶颈",
+   "why": "量子位称评测与算力、模型并列第三种产能；HF推通用Harness降低适配成本",
+   "refs": [
+    "web-6c4ec22bdee9",
+    "web-40bcf391c440"
+   ]
+  },
+  {
+   "trend": "算力受限倒逼国产模型转向底层架构改造而非堆参数",
+   "why": "反蒸馏与缺卡夹击下DeepSeek、MiniMax、通义四天三连发，靠架构绕开算力墙",
+   "refs": [
+    "web-96a5fcc84622",
+    "web-4b0e906a7606"
+   ]
+  },
+  {
+   "trend": "为智能体重写专用工具链，冷启动与token效率成新竞争点",
+   "why": "Sculta用1.7MB Rust重写Blender，冷启动快80倍、token降3.5倍",
+   "refs": [
+    "web-e327d0bf7b2b",
+    "web-e2e7684d0655"
+   ]
+  },
+  {
+   "trend": "多模态评测暴露文化情境短板，情绪识别近随机成能力拐点警示",
+   "why": "André在ACM MM 2026指出VLM跨文化情绪识别接近随机，48次回答5次幻觉",
+   "refs": [
+    "web-c4a016067c8b",
+    "web-9f4e85c1c38c"
+   ]
+  }
+ ]
+}
