@@ -1,16 +1,11 @@
-2026-12-09 09:59:01,155 INFO source hf_daily           -> 23 items
-2026-12-09 09:59:01,419 INFO source hackernews         -> 6 items
-2026-12-09 09:59:42,974 INFO source rss                -> 106 items
-2026-12-09 09:59:44,176 INFO source html_lists         -> 0 items
-2026-12-09 09:59:44,176 INFO source x                  -> 0 items
-2026-12-09 09:59:59,762 INFO source arxiv_search       -> 60 items
-2026-12-09 10:00:12,271 INFO source github             -> 20 items
-2026-12-09 10:00:12,272 INFO candidates: 213 (stale dropped 24, new 182)
-2026-12-09 10:02:37,580 INFO llm judged 100/100 (calls=13)
-2026-12-09 10:02:43,701 WARNING pdf arxiv-2612.13005: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.13005
-2026-12-09 10:02:45,242 WARNING pdf arxiv-2612.13504: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.13504
-2026-12-09 10:03:40,603 WARNING snapshot http://www.geekpark.net/news/375087: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://www.geekpark.net/news/375087", waiting until "domcontentloaded"
-
-2026-12-09 10:05:38,375 INFO run done: {"at": "2026-12-09T09:59:00+00:00", "slot": "evening", "candidates": 213, "new": 182, "stale": 24, "judged": 100, "selected": 22, "mirrored": 19, "by_category": {"技术": 4, "资讯": 11, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 23, "arXiv 新论文": 60, "Hacker News": 6, "量子位": 10, "极客公园": 7, "IT之家": 12, "爱范儿": 9, "少数派": 1, "雷峰网": 17, "钛媒体": 7, "InfoQ 中文": 17, "Simon Willison": 2, "Nathan Lambert": 1, "Latent Space": 4, "Jack Clark": 1, "Stratechery": 2, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Hugging Face Blog": 2, "Google Research": 1, "OpenAI": 3, "Google DeepMind": 1, "NVIDIA": 3, "Microsoft": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
+2026-12-09 18:46:53,049 INFO source hf_daily           -> 27 items
+2026-12-09 18:46:53,378 INFO source hackernews         -> 4 items
+2026-12-09 18:47:16,816 INFO source rss                -> 109 items
+2026-12-09 18:47:19,334 INFO source html_lists         -> 0 items
+2026-12-09 18:47:19,334 INFO source x                  -> 0 items
+2026-12-09 18:47:19,832 INFO source arxiv_search       -> 60 items
+2026-12-09 18:47:30,807 INFO source github             -> 20 items
+2026-12-09 18:47:30,808 INFO candidates: 218 (stale dropped 108, new 106)
+2026-12-09 18:48:55,488 INFO llm judged 87/87 (calls=11)
+2026-12-09 18:48:58,061 WARNING snapshot https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/: blocked or empty page
+2026-12-09 18:50:51,306 INFO run done: {"at": "2026-12-09T18:46:52+00:00", "slot": "morning", "candidates": 218, "new": 106, "stale": 108, "judged": 87, "selected": 21, "mirrored": 20, "by_category": {"观点": 3, "资讯": 11, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 27, "arXiv 新论文": 60, "Hacker News": 4, "量子位": 10, "极客公园": 8, "IT之家": 14, "爱范儿": 9, "少数派": 1, "雷峰网": 17, "钛媒体": 4, "InfoQ 中文": 17, "Simon Willison": 2, "Nathan Lambert": 1, "Latent Space": 5, "Stratechery": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 3, "Timothy B. Lee": 1, "Hugging Face Blog": 4, "Google Research": 1, "OpenAI": 4, "Google DeepMind": 1, "NVIDIA": 3, "Microsoft": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
