@@ -1,11 +1,12 @@
-2026-12-09 18:46:53,049 INFO source hf_daily           -> 27 items
-2026-12-09 18:46:53,378 INFO source hackernews         -> 4 items
-2026-12-09 18:47:16,816 INFO source rss                -> 109 items
-2026-12-09 18:47:19,334 INFO source html_lists         -> 0 items
-2026-12-09 18:47:19,334 INFO source x                  -> 0 items
-2026-12-09 18:47:19,832 INFO source arxiv_search       -> 60 items
-2026-12-09 18:47:30,807 INFO source github             -> 20 items
-2026-12-09 18:47:30,808 INFO candidates: 218 (stale dropped 108, new 106)
-2026-12-09 18:48:55,488 INFO llm judged 87/87 (calls=11)
-2026-12-09 18:48:58,061 WARNING snapshot https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/: blocked or empty page
-2026-12-09 18:50:51,306 INFO run done: {"at": "2026-12-09T18:46:52+00:00", "slot": "morning", "candidates": 218, "new": 106, "stale": 108, "judged": 87, "selected": 21, "mirrored": 20, "by_category": {"观点": 3, "资讯": 11, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 27, "arXiv 新论文": 60, "Hacker News": 4, "量子位": 10, "极客公园": 8, "IT之家": 14, "爱范儿": 9, "少数派": 1, "雷峰网": 17, "钛媒体": 4, "InfoQ 中文": 17, "Simon Willison": 2, "Nathan Lambert": 1, "Latent Space": 5, "Stratechery": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 3, "Timothy B. Lee": 1, "Hugging Face Blog": 4, "Google Research": 1, "OpenAI": 4, "Google DeepMind": 1, "NVIDIA": 3, "Microsoft": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
+2026-12-10 01:23:08,206 INFO hf_daily 2026-12-10: 400 for https://huggingface.co/api/daily_papers
+2026-12-10 01:23:08,509 INFO source hf_daily           -> 14 items
+2026-12-10 01:23:08,844 INFO source hackernews         -> 4 items
+2026-12-10 01:23:34,162 INFO source rss                -> 108 items
+2026-12-10 01:23:36,527 INFO source html_lists         -> 0 items
+2026-12-10 01:23:36,527 INFO source x                  -> 0 items
+2026-12-10 01:23:37,045 INFO source arxiv_search       -> 60 items
+2026-12-10 01:23:43,740 INFO source github             -> 20 items
+2026-12-10 01:23:43,742 INFO candidates: 203 (stale dropped 82, new 117)
+2026-12-10 01:24:57,202 INFO llm judged 86/87 (calls=11)
+2026-12-10 01:25:17,866 WARNING snapshot https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/: blocked or empty page
+2026-12-10 01:25:44,939 INFO run done: {"at": "2026-12-10T01:23:08+00:00", "slot": "morning", "candidates": 203, "new": 117, "stale": 82, "judged": 86, "selected": 21, "mirrored": 19, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 14, "arXiv 新论文": 60, "Hacker News": 4, "OpenAI": 6, "量子位": 10, "极客公园": 8, "IT之家": 18, "爱范儿": 8, "少数派": 2, "雷峰网": 17, "钛媒体": 4, "InfoQ 中文": 16, "Simon Willison": 1, "Latent Space": 4, "Stratechery": 2, "Zvi Mowshowitz": 2, "Timothy B. Lee": 2, "Hugging Face Blog": 4, "Google Research": 1, "Google DeepMind": 1, "NVIDIA": 1, "Microsoft": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
