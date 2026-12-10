@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T01:23:08+00:00",
+ "updated": "2026-12-10T13:18:56+00:00",
  "days": [
   {
    "date": "2026-12-10",
    "count": 21,
    "slots": {
-    "morning": 21
+    "evening": 21
    }
   },
   {
@@ -576,45 +576,45 @@
  ],
  "total": 3387,
  "last_run": {
-  "at": "2026-12-10T01:23:08+00:00",
-  "slot": "morning",
-  "candidates": 203,
-  "new": 117,
-  "stale": 82,
-  "judged": 86,
+  "at": "2026-12-10T13:18:56+00:00",
+  "slot": "evening",
+  "candidates": 155,
+  "new": 126,
+  "stale": 26,
+  "judged": 80,
   "selected": 21,
-  "mirrored": 19,
+  "mirrored": 18,
   "by_category": {
    "资讯": 11,
+   "技术": 4,
    "观点": 3,
-   "项目": 3,
-   "技术": 4
+   "项目": 3
   },
   "by_source": {
-   "HF Daily Papers": 14,
-   "arXiv 新论文": 60,
-   "Hacker News": 4,
-   "OpenAI": 6,
+   "HF Daily Papers": 29,
+   "Hacker News": 5,
+   "OpenAI": 4,
    "量子位": 10,
-   "极客公园": 8,
-   "IT之家": 18,
-   "爱范儿": 8,
+   "极客公园": 13,
+   "IT之家": 14,
+   "爱范儿": 9,
    "少数派": 2,
-   "雷峰网": 17,
-   "钛媒体": 4,
-   "InfoQ 中文": 16,
+   "雷峰网": 15,
+   "钛媒体": 1,
+   "InfoQ 中文": 13,
    "Simon Willison": 1,
    "Latent Space": 4,
    "Stratechery": 2,
+   "SemiAnalysis": 1,
    "Zvi Mowshowitz": 2,
    "Timothy B. Lee": 2,
-   "Hugging Face Blog": 4,
+   "科学空间": 1,
+   "Hugging Face Blog": 5,
    "Google Research": 1,
    "Google DeepMind": 1,
    "NVIDIA": 1,
-   "Microsoft": 1,
-   "GitHub Trending": 9,
-   "GitHub 新项目": 11
+   "GitHub Trending": 10,
+   "GitHub 新项目": 10
   },
   "llm": true,
   "translated": 0
