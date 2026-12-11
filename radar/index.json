@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T04:17:21+00:00",
+ "updated": "2026-12-11T13:56:16+00:00",
  "days": [
   {
    "date": "2026-12-11",
-   "count": 22,
+   "count": 21,
    "slots": {
-    "noon": 22
+    "evening": 21
    }
   },
   {
@@ -574,38 +574,37 @@
    }
   }
  ],
- "total": 3388,
+ "total": 3387,
  "last_run": {
-  "at": "2026-12-11T04:17:21+00:00",
-  "slot": "noon",
-  "candidates": 208,
-  "new": 173,
-  "stale": 31,
-  "judged": 93,
-  "selected": 22,
-  "mirrored": 21,
+  "at": "2026-12-11T13:56:16+00:00",
+  "slot": "evening",
+  "candidates": 166,
+  "new": 138,
+  "stale": 25,
+  "judged": 80,
+  "selected": 21,
+  "mirrored": 18,
   "by_category": {
    "资讯": 11,
    "技术": 4,
    "项目": 3,
-   "论文": 1,
    "观点": 3
   },
   "by_source": {
-   "HF Daily Papers": 20,
-   "Hacker News": 8,
-   "GitHub 新项目": 11,
+   "HF Daily Papers": 30,
+   "Hacker News": 13,
+   "GitHub 新项目": 10,
    "Google DeepMind": 2,
    "量子位": 10,
-   "极客公园": 11,
-   "IT之家": 8,
-   "爱范儿": 8,
+   "极客公园": 8,
+   "IT之家": 14,
+   "爱范儿": 7,
    "少数派": 2,
-   "雷峰网": 12,
-   "钛媒体": 5,
-   "InfoQ 中文": 13,
+   "雷峰网": 14,
+   "钛媒体": 3,
+   "InfoQ 中文": 14,
    "阮一峰": 1,
-   "Latent Space": 4,
+   "Latent Space": 3,
    "Stratechery": 2,
    "SemiAnalysis": 1,
    "Nathan Benaich": 1,
@@ -613,12 +612,11 @@
    "Zvi Mowshowitz": 2,
    "Timothy B. Lee": 1,
    "科学空间": 1,
-   "Hugging Face Blog": 8,
-   "OpenAI": 7,
+   "Hugging Face Blog": 10,
+   "OpenAI": 6,
    "NVIDIA": 1,
    "Anthropic": 1,
-   "arXiv 新论文": 60,
-   "GitHub Trending": 9
+   "GitHub Trending": 10
   },
   "llm": true,
   "translated": 0
