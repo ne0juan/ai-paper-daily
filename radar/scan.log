@@ -1,10 +1,11 @@
-2026-12-10 20:45:25,321 INFO source hf_daily           -> 31 items
-2026-12-10 20:45:25,609 INFO source hackernews         -> 11 items
-2026-12-10 20:46:00,548 INFO source rss                -> 102 items
-2026-12-10 20:46:02,365 INFO source html_lists         -> 0 items
-2026-12-10 20:46:02,365 INFO source x                  -> 0 items
-2026-12-10 20:46:02,808 INFO source arxiv_search       -> 53 items
-2026-12-10 20:46:13,934 INFO source github             -> 20 items
-2026-12-10 20:46:13,936 INFO candidates: 213 (stale dropped 99, new 110)
-2026-12-10 20:47:32,573 INFO llm judged 90/90 (calls=12)
-2026-12-10 20:49:17,163 INFO run done: {"at": "2026-12-10T20:45:24+00:00", "slot": "morning", "candidates": 213, "new": 110, "stale": 99, "judged": 90, "selected": 22, "mirrored": 21, "by_category": {"资讯": 11, "论文": 1, "项目": 3, "观点": 3, "技术": 4}, "by_source": {"HF Daily Papers": 31, "arXiv 新论文": 53, "Hacker News": 11, "GitHub 新项目": 11, "OpenAI": 5, "Google DeepMind": 2, "量子位": 10, "极客公园": 13, "IT之家": 10, "爱范儿": 9, "少数派": 2, "雷峰网": 13, "钛媒体": 1, "InfoQ 中文": 13, "Simon Willison": 1, "Latent Space": 3, "Stratechery": 2, "SemiAnalysis": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 3, "Timothy B. Lee": 1, "科学空间": 1, "Hugging Face Blog": 9, "Google Research": 1, "NVIDIA": 1, "GitHub Trending": 9}, "llm": true, "translated": 0}
+2026-12-11 04:17:21,873 INFO source hf_daily           -> 20 items
+2026-12-11 04:17:22,186 INFO source hackernews         -> 8 items
+2026-12-11 04:17:54,464 INFO source rss                -> 101 items
+2026-12-11 04:17:56,794 INFO source html_lists         -> 1 items
+2026-12-11 04:17:56,794 INFO source x                  -> 0 items
+2026-12-11 04:17:57,331 INFO source arxiv_search       -> 60 items
+2026-12-11 04:18:06,618 INFO source github             -> 20 items
+2026-12-11 04:18:06,620 INFO candidates: 208 (stale dropped 31, new 173)
+2026-12-11 04:19:32,104 INFO llm judged 93/100 (calls=13)
+2026-12-11 04:20:07,378 WARNING snapshot https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/: blocked or empty page
+2026-12-11 04:21:25,551 INFO run done: {"at": "2026-12-11T04:17:21+00:00", "slot": "noon", "candidates": 208, "new": 173, "stale": 31, "judged": 93, "selected": 22, "mirrored": 21, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "论文": 1, "观点": 3}, "by_source": {"HF Daily Papers": 20, "Hacker News": 8, "GitHub 新项目": 11, "Google DeepMind": 2, "量子位": 10, "极客公园": 11, "IT之家": 8, "爱范儿": 8, "少数派": 2, "雷峰网": 12, "钛媒体": 5, "InfoQ 中文": 13, "阮一峰": 1, "Latent Space": 4, "Stratechery": 2, "SemiAnalysis": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "科学空间": 1, "Hugging Face Blog": 8, "OpenAI": 7, "NVIDIA": 1, "Anthropic": 1, "arXiv 新论文": 60, "GitHub Trending": 9}, "llm": true, "translated": 0}
