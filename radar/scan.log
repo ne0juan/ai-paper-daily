@@ -1,13 +1,13 @@
-2026-12-11 13:56:16,865 INFO source hf_daily           -> 30 items
-2026-12-11 13:56:17,134 INFO source hackernews         -> 14 items
-2026-12-11 13:56:48,999 INFO source rss                -> 104 items
-2026-12-11 13:56:50,891 INFO source html_lists         -> 1 items
-2026-12-11 13:56:50,891 INFO source x                  -> 0 items
-2026-12-11 13:57:04,186 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-11 13:57:13,415 INFO source github             -> 20 items
-2026-12-11 13:57:13,416 INFO candidates: 166 (stale dropped 25, new 138)
-2026-12-11 13:58:13,455 INFO llm judged 80/80 (calls=10)
-2026-12-11 13:58:13,718 WARNING pdf arxiv-2612.17181: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.17181
-2026-12-11 13:58:35,729 WARNING snapshot https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants: blocked or empty page
-2026-12-11 13:58:37,899 WARNING snapshot https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/: blocked or empty page
-2026-12-11 13:59:54,580 INFO run done: {"at": "2026-12-11T13:56:16+00:00", "slot": "evening", "candidates": 166, "new": 138, "stale": 25, "judged": 80, "selected": 21, "mirrored": 18, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "观点": 3}, "by_source": {"HF Daily Papers": 30, "Hacker News": 13, "GitHub 新项目": 10, "Google DeepMind": 2, "量子位": 10, "极客公园": 8, "IT之家": 14, "爱范儿": 7, "少数派": 2, "雷峰网": 14, "钛媒体": 3, "InfoQ 中文": 14, "阮一峰": 1, "Latent Space": 3, "Stratechery": 2, "SemiAnalysis": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "科学空间": 1, "Hugging Face Blog": 10, "OpenAI": 6, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 10}, "llm": true, "translated": 0}
+2026-12-11 21:51:58,639 INFO source hf_daily           -> 31 items
+2026-12-11 21:51:59,009 INFO source hackernews         -> 13 items
+2026-12-11 21:52:35,161 INFO source rss                -> 106 items
+2026-12-11 21:52:36,930 INFO source html_lists         -> 1 items
+2026-12-11 21:52:36,930 INFO source x                  -> 0 items
+2026-12-11 21:52:37,268 INFO source arxiv_search       -> 60 items
+2026-12-11 21:52:46,364 INFO source github             -> 20 items
+2026-12-11 21:52:46,367 INFO candidates: 229 (stale dropped 111, new 115)
+2026-12-11 21:53:56,486 INFO llm judged 94/94 (calls=12)
+2026-12-11 21:54:45,520 WARNING snapshot https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/: blocked or empty page
+2026-12-11 21:55:34,931 WARNING pdf arxiv-2612.17071: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.17071
+2026-12-11 21:55:37,300 WARNING daily brief failed: Expecting property name enclosed in double quotes: line 23 column 5 (char 682)
+2026-12-11 21:55:37,373 INFO run done: {"at": "2026-12-11T21:51:58+00:00", "slot": "morning", "candidates": 229, "new": 115, "stale": 111, "judged": 94, "selected": 22, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 31, "arXiv 新论文": 60, "Hacker News": 13, "OpenAI": 6, "量子位": 10, "极客公园": 9, "IT之家": 14, "爱范儿": 7, "少数派": 2, "雷峰网": 13, "钛媒体": 3, "InfoQ 中文": 14, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 3, "SemiAnalysis": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 8, "Google Research": 1, "METR": 1, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}

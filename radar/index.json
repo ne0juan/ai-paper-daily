@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T13:56:16+00:00",
+ "updated": "2026-12-11T21:51:58+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "count": 21,
+   "date": "2026-12-12",
+   "count": 22,
    "slots": {
-    "evening": 21
+    "morning": 22
    }
   },
   {
@@ -574,49 +574,53 @@
    }
   }
  ],
- "total": 3387,
+ "total": 3388,
  "last_run": {
-  "at": "2026-12-11T13:56:16+00:00",
-  "slot": "evening",
-  "candidates": 166,
-  "new": 138,
-  "stale": 25,
-  "judged": 80,
-  "selected": 21,
-  "mirrored": 18,
+  "at": "2026-12-11T21:51:58+00:00",
+  "slot": "morning",
+  "candidates": 229,
+  "new": 115,
+  "stale": 111,
+  "judged": 94,
+  "selected": 22,
+  "mirrored": 20,
   "by_category": {
    "资讯": 11,
    "技术": 4,
+   "观点": 3,
    "项目": 3,
-   "观点": 3
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 30,
+   "HF Daily Papers": 31,
+   "arXiv 新论文": 60,
    "Hacker News": 13,
-   "GitHub 新项目": 10,
-   "Google DeepMind": 2,
+   "OpenAI": 6,
    "量子位": 10,
-   "极客公园": 8,
+   "极客公园": 9,
    "IT之家": 14,
    "爱范儿": 7,
    "少数派": 2,
-   "雷峰网": 14,
+   "雷峰网": 13,
    "钛媒体": 3,
    "InfoQ 中文": 14,
    "阮一峰": 1,
+   "Nathan Lambert": 1,
    "Latent Space": 3,
-   "Stratechery": 2,
+   "Stratechery": 3,
    "SemiAnalysis": 1,
    "Nathan Benaich": 1,
    "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
-   "Timothy B. Lee": 1,
    "科学空间": 1,
-   "Hugging Face Blog": 10,
-   "OpenAI": 6,
+   "Hugging Face Blog": 8,
+   "Google Research": 1,
+   "METR": 1,
+   "Google DeepMind": 3,
    "NVIDIA": 1,
    "Anthropic": 1,
-   "GitHub Trending": 10
+   "GitHub Trending": 9,
+   "GitHub 新项目": 11
   },
   "llm": true,
   "translated": 0
