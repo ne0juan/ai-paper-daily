@@ -1,13 +1,10 @@
-2026-12-11 21:51:58,639 INFO source hf_daily           -> 31 items
-2026-12-11 21:51:59,009 INFO source hackernews         -> 13 items
-2026-12-11 21:52:35,161 INFO source rss                -> 106 items
-2026-12-11 21:52:36,930 INFO source html_lists         -> 1 items
-2026-12-11 21:52:36,930 INFO source x                  -> 0 items
-2026-12-11 21:52:37,268 INFO source arxiv_search       -> 60 items
-2026-12-11 21:52:46,364 INFO source github             -> 20 items
-2026-12-11 21:52:46,367 INFO candidates: 229 (stale dropped 111, new 115)
-2026-12-11 21:53:56,486 INFO llm judged 94/94 (calls=12)
-2026-12-11 21:54:45,520 WARNING snapshot https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/: blocked or empty page
-2026-12-11 21:55:34,931 WARNING pdf arxiv-2612.17071: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.17071
-2026-12-11 21:55:37,300 WARNING daily brief failed: Expecting property name enclosed in double quotes: line 23 column 5 (char 682)
-2026-12-11 21:55:37,373 INFO run done: {"at": "2026-12-11T21:51:58+00:00", "slot": "morning", "candidates": 229, "new": 115, "stale": 111, "judged": 94, "selected": 22, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 31, "arXiv 新论文": 60, "Hacker News": 13, "OpenAI": 6, "量子位": 10, "极客公园": 9, "IT之家": 14, "爱范儿": 7, "少数派": 2, "雷峰网": 13, "钛媒体": 3, "InfoQ 中文": 14, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 3, "SemiAnalysis": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 8, "Google Research": 1, "METR": 1, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
+2026-12-12 04:02:50,242 INFO source hf_daily           -> 14 items
+2026-12-12 04:02:50,521 INFO source hackernews         -> 12 items
+2026-12-12 04:04:31,062 INFO source rss                -> 111 items
+2026-12-12 04:04:34,393 INFO source html_lists         -> 1 items
+2026-12-12 04:04:34,393 INFO source x                  -> 0 items
+2026-12-12 04:04:34,825 INFO source arxiv_search       -> 56 items
+2026-12-12 04:04:43,118 INFO source github             -> 20 items
+2026-12-12 04:04:43,299 INFO candidates: 212 (stale dropped 77, new 133)
+2026-12-12 04:06:09,582 INFO llm judged 94/94 (calls=12)
+2026-12-12 04:07:12,157 INFO run done: {"at": "2026-12-12T04:02:49+00:00", "slot": "noon", "candidates": 212, "new": 133, "stale": 77, "judged": 94, "selected": 22, "mirrored": 22, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "观点": 3, "论文": 1}, "by_source": {"HF Daily Papers": 14, "arXiv 新论文": 56, "Hacker News": 12, "OpenAI": 6, "量子位": 10, "极客公园": 9, "IT之家": 17, "爱范儿": 7, "少数派": 1, "雷峰网": 13, "钛媒体": 9, "InfoQ 中文": 15, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 3, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 5, "Google Research": 1, "METR": 1, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
