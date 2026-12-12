@@ -1,10 +1,11 @@
-2026-12-12 13:53:27,154 INFO source hf_daily           -> 17 items
-2026-12-12 13:53:27,429 INFO source hackernews         -> 7 items
-2026-12-12 13:54:13,108 INFO source rss                -> 100 items
-2026-12-12 13:54:16,641 INFO source html_lists         -> 1 items
-2026-12-12 13:54:16,642 INFO source x                  -> 0 items
-2026-12-12 13:54:44,322 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-12 13:54:52,964 INFO source github             -> 20 items
-2026-12-12 13:55:25,985 INFO candidates: 144 (stale dropped 26, new 117)
-2026-12-12 13:56:20,499 INFO llm judged 80/80 (calls=10)
-2026-12-12 13:57:27,071 INFO run done: {"at": "2026-12-12T13:53:26+00:00", "slot": "evening", "candidates": 144, "new": 117, "stale": 26, "judged": 80, "selected": 21, "mirrored": 21, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "观点": 3}, "by_source": {"HF Daily Papers": 17, "Hacker News": 7, "OpenAI": 4, "量子位": 10, "极客公园": 4, "IT之家": 14, "爱范儿": 5, "少数派": 2, "雷峰网": 15, "钛媒体": 5, "InfoQ 中文": 15, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Hugging Face Blog": 4, "Google Research": 1, "METR": 1, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
+2026-12-12 20:34:31,677 INFO source hf_daily           -> 17 items
+2026-12-12 20:34:32,170 INFO source hackernews         -> 5 items
+2026-12-12 20:35:07,693 INFO source rss                -> 85 items
+2026-12-12 20:35:09,961 INFO source html_lists         -> 1 items
+2026-12-12 20:35:09,961 INFO source x                  -> 0 items
+2026-12-12 20:35:11,938 INFO source arxiv_search       -> 0 items
+2026-12-12 20:35:21,055 INFO source github             -> 20 items
+2026-12-12 20:35:21,256 INFO candidates: 127 (stale dropped 60, new 67)
+2026-12-12 20:36:07,776 INFO llm judged 66/67 (calls=9)
+2026-12-12 20:36:10,389 WARNING snapshot https://stratechery.com/2026/apple-apps-and-ai/: blocked or empty page
+2026-12-12 20:37:14,612 INFO run done: {"at": "2026-12-12T20:34:31+00:00", "slot": "morning", "candidates": 127, "new": 67, "stale": 60, "judged": 66, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "观点": 3}, "by_source": {"HF Daily Papers": 17, "Hacker News": 5, "OpenAI": 2, "量子位": 10, "极客公园": 4, "IT之家": 11, "爱范儿": 5, "少数派": 2, "雷峰网": 15, "钛媒体": 5, "InfoQ 中文": 12, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Hugging Face Blog": 2, "Google Research": 1, "METR": 1, "Google DeepMind": 1, "Anthropic": 1, "GitHub 新项目": 13, "GitHub Trending": 7}, "llm": true, "translated": 0}
