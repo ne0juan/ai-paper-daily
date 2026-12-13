@@ -1,11 +1,11 @@
-2026-12-13 02:40:19,911 INFO source hf_daily           -> 0 items
-2026-12-13 02:40:20,771 INFO source hackernews         -> 3 items
-2026-12-13 02:41:41,525 INFO source rss                -> 83 items
-2026-12-13 02:41:43,908 INFO source html_lists         -> 1 items
-2026-12-13 02:41:43,908 INFO source x                  -> 0 items
-2026-12-13 02:41:44,497 INFO source arxiv_search       -> 0 items
-2026-12-13 02:41:53,287 INFO source github             -> 20 items
-2026-12-13 02:41:53,288 INFO candidates: 107 (stale dropped 33, new 74)
-2026-12-13 02:42:51,643 INFO llm judged 73/74 (calls=10)
-2026-12-13 02:43:05,275 WARNING snapshot https://stratechery.com/2026/apple-apps-and-ai/: blocked or empty page
-2026-12-13 02:44:25,124 INFO run done: {"at": "2026-12-13T02:40:19+00:00", "slot": "morning", "candidates": 107, "new": 74, "stale": 33, "judged": 73, "selected": 21, "mirrored": 18, "by_category": {"项目": 3, "资讯": 11, "观点": 3, "技术": 4}, "by_source": {"Hacker News": 3, "量子位": 10, "极客公园": 4, "IT之家": 19, "爱范儿": 4, "少数派": 2, "雷峰网": 14, "钛媒体": 2, "InfoQ 中文": 13, "Nathan Lambert": 1, "Latent Space": 2, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Google Research": 1, "METR": 1, "OpenAI": 1, "Google DeepMind": 1, "Anthropic": 1, "GitHub 新项目": 12, "GitHub Trending": 8}, "llm": true, "translated": 0}
+2026-12-13 11:57:34,165 INFO source hf_daily           -> 0 items
+2026-12-13 11:57:34,438 INFO source hackernews         -> 2 items
+2026-12-13 11:58:01,233 INFO source rss                -> 60 items
+2026-12-13 11:58:03,297 INFO source html_lists         -> 1 items
+2026-12-13 11:58:03,297 INFO source x                  -> 0 items
+2026-12-13 11:59:01,792 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-12-13 11:59:10,911 INFO source github             -> 20 items
+2026-12-13 11:59:10,912 INFO candidates: 83 (stale dropped 11, new 72)
+2026-12-13 12:00:07,629 INFO llm judged 72/72 (calls=9)
+2026-12-13 12:00:10,877 WARNING snapshot https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/: blocked or empty page
+2026-12-13 12:01:07,562 INFO run done: {"at": "2026-12-13T11:57:33+00:00", "slot": "evening", "candidates": 83, "new": 72, "stale": 11, "judged": 72, "selected": 20, "mirrored": 18, "by_category": {"项目": 3, "观点": 3, "资讯": 11, "技术": 3}, "by_source": {"Hacker News": 2, "量子位": 6, "极客公园": 3, "IT之家": 11, "爱范儿": 3, "少数派": 1, "雷峰网": 6, "钛媒体": 3, "InfoQ 中文": 13, "Nathan Lambert": 1, "Latent Space": 2, "Stratechery": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Google Research": 1, "OpenAI": 1, "Google DeepMind": 1, "Anthropic": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
