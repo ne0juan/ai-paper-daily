@@ -1,0 +1,1205 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "web-250fe17bbcbb",
+   "kind": "article",
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "pdf_url": "",
+   "abstract": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "authors": [],
+   "orgs": [
+    "OpenAI"
+   ],
+   "published": "2026-12-14T19:02:44Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=50895017",
+     "signal": "723 pts",
+     "metric": 723
+    },
+    {
+     "name": "OpenAI",
+     "authority": 0.9,
+     "url": "https://openai.com/index/meet-skydive",
+     "signal": "官方发布",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "en",
+   "who": "",
+   "title_zh": "OpenAI 发布 Skydive：ChatGPT 实时操控 Mac",
+   "summary_zh": "OpenAI 推出 Skydive，让 ChatGPT 实时查看并操作 Mac 桌面，用户可用文字或语音下达指令，并在执行过程中随时引导。",
+   "highlights_zh": [
+    "ChatGPT 从对话助手升级为可操作本地电脑的智能体",
+    "支持实时视觉感知与语音/文字混合指令",
+    "用户可在执行过程中介入引导，属于人机协作式操作"
+   ],
+   "why_zh": "这是 OpenAI 在电脑操作智能体方向的重要产品落地，标志着智能体从网页走向本地桌面。",
+   "tags": [
+    "智能体",
+    "多模态",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.9,
+   "score_llm": 9.0,
+   "score": 0.9,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-250fe17bbcbb.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=50895017"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-c75683e9a058",
+   "kind": "article",
+   "title": "QwenLM/Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "pdf_url": "",
+   "abstract": "README: 📖 Chinese | 🌐 English 🏠 Homepage | 📝 Blog | 📄 Paper ## Overview **A central challenge in multimodal intelligence is semantic alignment across modalities.** Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret. To bridge this semantic gap at its root, we need an explicit, unified, and interpretable representation. This motivates our proposal: **Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code.** - **Vision | Drawing with code 🎨** — Images and videos use ` ` to draw shapes, ` ` to depict light and shadow, and ` ` to set objects in motion. - **Language | Writing with code ✍️** — ` ` lays out multilingual text, while ` ` traces letterforms and calligraphic strokes. - **Audio | Synthesizing sound with code 🎵** — ` ` stores quantized cosine coefficients, and ` ` represents low-level noise. A JavaScript decoder uses both to reconstruct speech, sound effects, and music. ## One code file for visuals, text, and sound [![The generated code appears on the left. On the right, three panels show the character’s movements, the Chinese subtitles, and the reconstructed speech waveform.](https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/github/previews/fa222ed-20261209T",
+   "authors": [],
+   "orgs": [
+    "QwenLM"
+   ],
+   "published": "2026-12-14T22:15:46+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "signal": "★ 3,247（新项目）",
+     "metric": 3247
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Qwen-SVG：用统一代码表示生成视觉、语言与音频",
+   "summary_zh": "Qwen 提出用一套可解释的代码表示统一生成图像、视频、文字与音频，试图从根源上解决多模态语义对齐问题。",
+   "highlights_zh": [
+    "视觉、语言、音频共享同一套代码化表示，而非各自隐空间",
+    "图像用绘图指令、文字用排版指令、音频用余弦系数编码",
+    "JavaScript 解码器可重建语音、音效与音乐，表示更可解释"
+   ],
+   "why_zh": "探索跨模态统一表示的新范式，对多模态模型架构设计有参考价值。",
+   "tags": [
+    "多模态",
+    "大模型",
+    "理论"
+   ],
+   "relevant": true,
+   "score_rule": 0.7048,
+   "score_llm": 8.0,
+   "score": 0.7619,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-c75683e9a058.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-682e7faecb2c",
+   "kind": "article",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "pdf_url": "",
+   "abstract": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.\nREADME: ACE Music V1 Flash Loop Is All You Need for SOTA Music Generation English · [简体中文](docs/i18n/zh/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on [AA](https://artificialanalysis.ai/music/leaderboard/vocals). Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on [WSB](https://huggingface.co/datasets/m-a-p/WildSongBench) and [ASB](docs/RESULTS.md#ace-song-bench-asb). It is built on [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B-Base) modified into a [**looped transformer**](https://arxiv.org/abs/2610.23036), and it streams whole songs on your own machine faster than they play. Open source, free, local first. If you would rather not install anything, try it online at [acemusic.ai](https://acemusic.ai/acemusic-v1-flash/). Models · Install · Evaluation · Architecture · Docs ### Choose a model | Model | When to use it | | --- | --- | | **Flash** | The default for a wide range of genres, detailed prompts and experimental sounds. Listen as Flash generates. | | **YuE2** | Try Mandarin pop with melody and chords, melody alone or no ABC score. | | **ACE-Step 1.5** | For covers or new arrangements. Start with the 4B LM and XL SFT, or choose Turbo for fewer steps. | | **ACE-Step 1.0** | Generate directly from tags and lyrics, without a music language mo",
+   "authors": [],
+   "orgs": [
+    "ACE-Music"
+   ],
+   "published": "2026-12-14T22:15:46+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "signal": "★ 2,398（新项目） · Python",
+     "metric": 2398
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "ACE Music V1 Flash：本地整曲生成",
+   "summary_zh": "基于 Qwen3.5 2B 改造的循环 Transformer，配合 DiT 与音频解码器，可在本地以快于播放的速度流式生成整首歌。",
+   "highlights_zh": [
+    "循环 Transformer 架构，2B 参数即可生成整曲",
+    "支持 MLX、PyTorch/vLLM 与 C++ 多后端",
+    "在 WildSongBench 等基准上领先开源模型"
+   ],
+   "why_zh": "如果你在做本地音乐生成或音频流式推理，可参考其循环 Transformer 与流式解码设计。",
+   "tags": [
+    "多模态",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6141,
+   "score_llm": 8.0,
+   "score": 0.7256,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-682e7faecb2c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-930dd1342c71",
+   "kind": "article",
+   "title": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "pdf_url": "",
+   "abstract": "Star NousResearch / hermes-agent The agent that grows with you\nREADME: # Hermes Agent ☤ Hermes Agent | Hermes Desktop **The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity. A closed learning loop Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard. Scheduled automations Built-in cron scheduler wit",
+   "authors": [],
+   "orgs": [
+    "NousResearch"
+   ],
+   "published": "2026-12-14T22:15:46+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "signal": "★ 今日 +676 · Python",
+     "metric": 676
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Hermes Agent：自进化智能体",
+   "summary_zh": "Nous Research 开源自改进智能体，内置学习闭环：从经验中创建技能、在使用中自我优化、跨会话持久记忆。",
+   "highlights_zh": [
+    "自主技能创建与使用中自我改进",
+    "FTS5 会话检索与跨平台记忆连续性",
+    "支持 Telegram/Discord/Slack 等多网关接入"
+   ],
+   "why_zh": "如果你在搭长期运行的智能体，可用它的技能自创建与记忆闭环替代手写工具注册。",
+   "tags": [
+    "智能体",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.6073,
+   "score_llm": 8.0,
+   "score": 0.7229,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-930dd1342c71.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/NousResearch/hermes-agent"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ead5f9fa43e0",
+   "kind": "article",
+   "title": "AI Computers",
+   "url": "https://stratechery.com/2026/ai-computers/",
+   "pdf_url": "",
+   "abstract": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "authors": [
+    "Ben Thompson"
+   ],
+   "orgs": [
+    "Stratechery"
+   ],
+   "published": "2026-12-14T11:45:43+00:00",
+   "sources": [
+    {
+     "name": "Stratechery",
+     "authority": 0.8,
+     "url": "https://stratechery.com/2026/ai-computers/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Ben Thompson，科技战略分析",
+   "title_zh": "AI 计算机：从「一机多应用」到「一 AI 多设备」",
+   "summary_zh": "Ben Thompson 认为计算范式正在切换：上一个时代是一台设备装许多应用，新范式是一个 AI 连接许多设备，应用层与硬件层的价值分配将被重写。",
+   "highlights_zh": [
+    "旧范式：一台设备、多个应用；新范式：一个 AI、多台设备",
+    "AI 成为跨设备的统一入口，应用退居能力提供方",
+    "对硬件厂商与平台方的战略含义"
+   ],
+   "why_zh": "头部科技战略分析师对 AI 终端格局的框架性判断，值得对照豆包手机案例读。",
+   "tags": [
+    "产品与行业",
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.708,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://stratechery.com/2026/ai-computers/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ee9a46c1cdca",
+   "kind": "article",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "pdf_url": "",
+   "abstract": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6 , which was released on November 4th. Here's one of those reference images: I extracted the prompts it sent to the image generator into this markdown file . Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-",
+   "authors": [
+    "Simon Willison"
+   ],
+   "orgs": [
+    "Simon Willison"
+   ],
+   "published": "2026-12-13T22:16:51+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "authority": 0.8,
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Django 联合创始人，LLM 实践者",
+   "title_zh": "GPT-6.3 Astra 的视频与 3D 建模能力实测",
+   "summary_zh": "Simon Willison 实测发现 GPT-6.3 Astra 在 2D/3D 动画与建模上表现突出，其视频生成并非专用视频模型，而是靠代码加静态图像生成工具组合实现。",
+   "highlights_zh": [
+    "Sora 已退役，Astra 用代码 + 图像生成模型拼出动画视频",
+    "推理轨迹显示模型会先调用 image_gen 生成参考图再编排动画",
+    "作者认为这是 Astra 最令人印象深刻的能力之一"
+   ],
+   "why_zh": "揭示视频生成的新范式：通用模型用代码编排替代专用视频模型。",
+   "tags": [
+    "多模态",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-ee9a46c1cdca.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9dfd42f21d79",
+   "kind": "article",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "pdf_url": "",
+   "abstract": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+   "authors": [
+    "Florian Brand"
+   ],
+   "orgs": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-14T13:46:03+00:00",
+   "sources": [
+    {
+     "name": "Nathan Lambert",
+     "authority": 0.8,
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Ai2 研究员",
+   "title_zh": "开源模型周报：DeepSeek 新作、Thinking Machines 登顶与 Qwen 4",
+   "summary_zh": "Nathan Lambert 与 Florian Brand 梳理开源模型最新进展：DeepSeek 新模型发布、Thinking Machines 登顶榜单、Qwen 4 在监管不确定性中推出，另有 Kimi K3.1 Pro、Inkling-Small 与 Amazon Ergo。",
+   "highlights_zh": [
+    "DeepSeek 新模型与 Qwen 4 同期发布，开源阵营竞争加剧",
+    "Thinking Machines 登上开源模型榜首",
+    "开源模型面临监管不确定性，成为本周主线"
+   ],
+   "why_zh": "一份高密度的开源模型动态综述，快速掌握竞争格局变化。",
+   "tags": [
+    "大模型",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-9dfd42f21d79.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-968ab5f7e9e1",
+   "kind": "article",
+   "title": "GPT-6.3 冲击波，又让这几个行业开始震颤了",
+   "url": "http://www.geekpark.net/news/375371",
+   "pdf_url": "",
+   "abstract": "作者｜桦林舞王 编辑｜靖宇 只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈的一组实测。 同样的提示词、同样在 xhigh 档位下，竞争对手 Claude Fable 5.2 足足跑了 1 小时 45 分钟，消耗 1469 万 token，账单高达 19.70 美元。GPT-6.3 Astra 只用了 147 万 token，把时间和金钱成本同时砍掉了九成。 同题生成 3D 霸王龙，GPT-6.3 Astra 耗时 10 分 13 秒、花费 1.75 美元，成本不到 Claude Fable 5.2 的十分之一｜图片来源：网络社区实测 GPT-6.3 Astra 在 3D 方面超强的能力，再次让人担心，模型吞噬世界的步伐并没有停止。现在越来越可以看到， 通用大模型持续的能力外溢，正在系统性地动摇垂直模型和传统工业生产流程的价值根基。 01 高效低价 看懂这场冲击的前提，是拆开 GPT-6.3 Astra 生成霸王龙的黑盒。 它走的完全迥异于 Sora 那种像素级视频生成路线，也不同于直接吐出网格的原生 3D 生成模型。GPT-6.3 Astra 实质上扮演了一个不知疲倦的程序员。它在开源三维软件 Blender 里，通过编写 Python 脚本和调用工具，一根立柱、一片玻璃、一束光地从零建模、赋予材质、打光并渲染。 这种做法产出的结果，直接就是可继续编辑的标准 3D 资产，能无缝导出为 glTF 或 GLB 格式，接入 Three.js 甚至 Unreal 等主流引擎。 支撑这套复杂操作的，是 GPT-6.3 Astra 的两项底层进化。它支持原生音频与视频帧联合编码，视觉理解更快更便宜；同时引入了「持续模式」，能独立连续工作数小时甚至超过 24 小时，在试错中不断审视假设，利用前次经验自我迭代。 能力进化的同时，GPT-6.3 Astra 的价格维持不变。表面上看，GPT-6.3 Astra 的 API 定价维持了上一代 GPT-6.2 Astra 的标准，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元，与降价后的 Claude Fable 5.2 单价分毫不差。ChatGPT Plus、Pro 和 Business 用户的可用额度直接提到了上一代的 3 倍，API 速度还快了 25%。 GPT-6.3 Astra 凭借效率高，降低了自己的任务单价。在 OpenAI 官方公布的 9 项基准测试中，GPT-6.3 Astra 的单任务成本全部低于 Claude Fable 5.2。以衡量智能体编程能力的 Terminal-Bench 4.1 为例，GPT-6.3 Astra 拿下 67.3% 的高分，平均单任务成本仅为 4.40 美元。 GPT-6.3 Astra 与主流旗舰模型在 9 项基准测试中的得分与单任务成本对比｜图片来源：OpenAI 当长程推理的单次任务成本从几十美元骤降到几美元甚至一两美元，通用大模型调用专业软件干活，瞬间从「实验室炫技」变成了「商业上算得过账」。 这是否意味着专业 3D 模型和平台如 Meshy、VAST 旗下的 Tripo、影眸科技的 Rodin 或者腾讯混元已经被底层取代？ 客观答案是否定的。这些专用模型擅长从单张图片或提示词出发，快速直接生成高精度几何体、贴图和生产级拓扑资产。 相比之下，GPT-6.3 Astra ",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-14T15:14:30+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/375371",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "GPT-6.3 冲击波：通用模型外溢动摇垂直模型根基",
+   "summary_zh": "GPT-6.3 Astra 通过写脚本调用 Blender 生成 3D 资产，同题成本仅为竞品十分之一，通用模型能力外溢正冲击垂直模型与专业软件流程。",
+   "highlights_zh": [
+    "同题 3D 生成耗时 10 分钟、花费 1.75 美元，成本约为竞品十分之一",
+    "走写 Python 脚本调用 Blender 的路线，产出可编辑标准 3D 资产",
+    "支持持续模式，可连续工作数小时并自我迭代",
+    "单任务成本全面低于竞品，长程推理进入商业可算账阶段"
+   ],
+   "why_zh": "揭示通用大模型能力外溢对垂直赛道的系统性冲击，值得关注。",
+   "tags": [
+    "大模型",
+    "多模态",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-968ab5f7e9e1.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/375371"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2343536e741f",
+   "kind": "article",
+   "title": "豆包手机，没能扛过 2026",
+   "url": "http://www.geekpark.net/news/375362",
+   "pdf_url": "",
+   "abstract": "对今年的 AI Agent 手机来讲，可能最符合用户想象的实际使用体验，就是一句自然语言指令，就能让 AI 识别手机屏幕上的内容，代替人手去点击和滑动，帮用户在各个应用里办完一件事。 GUI Agent 技术是这个目标最具象化的实现路径，这一点也成了两代豆包手机最核心的卖点，同时也是重重争议的风暴中心。 12 月 14 日， 豆包手机助手团队发布公告，宣布「因功能调整」，将于当晚 22 时下线系统级智能体服务，其中就包括图形界面智能体（GUI Agent）等功能。 豆包手机助手团队的下线公告｜图片来源：微博用户 @白徵明 这次下线涉及两款机型，分别是去年年底少量发售的工程样机努比亚 M153，以及今年 9 月 16 日发布并开卖的努比亚 NaviX Ultra。后者起售价 5999 元，是第一款搭载豆包手机助手消费者版的手机。 努比亚 NaviX Ultra｜图片来源：中兴通讯 按照公告的说法，下线之后，这两款手机上的豆包 App 和语音助手仍可正常使用。但从 9 月 16 日正式开卖算起，到 12 月 14 日功能下线，一共只有 89 天。 公告里给出的下线理由只有「因功能调整」五个字。但如果把过去一年里发生的事情连起来看，GUI Agent 这个让 AI 替人点屏幕的功能，其实早就走不下去了。 AI 能点的越来越少 在这纸下线公告出来之前，豆包手机助手能替用户操作的地方，其实已经被一步步「收紧」了一整年。 2025 年 12 月 1 日，字节跳动发布了豆包手机助手技术预览版，搭载在售价 3499 元、不面向普通消费者的工程样机努比亚 M153 上。 但就在样机发布第二天，也就是 12 月 2 日起，就有多位购买了 M153 用户反映，在使用豆包手机助手时微信被强制下线，页面弹出提示称「你的微信登录环境存在异常」。 紧接着在 12 月 3 日，豆包正式下线了操作微信的功能。 此后淘宝、中国农业银行、中国建设银行等应用，也陆续出现了豆包手机助手无法登录、无法完成支付的情况。到了 12 月 5 日，豆包主动发公告称，计划规范化调整部分 AI 操作手机的能力，涉及刷分刷激励、金融类应用和游戏三类场景。 样机阶段试出来的阻力，到了今年秋季面向普通消费者卖手机时并没有消失。 今年 9 月 14 日，也就是 NaviX Ultra 发布前两天，豆包手机助手在开发者页面公布了一份规则，提出第三方应用可以声明是否允许 AI 助手在自己的应用里自动操作，拒绝的应用豆包就不去操作。 一个月后，根据豆包手机助手 10 月 14 日公示的清单，有超过 150 款应用拒绝豆包代替用户操作，中国智能手机用户日常最高频使用的巨头 App，包括微信、淘宝、美团都在其中。 豆包公示的拒绝操作清单节选｜图片来源：豆包手机助手 今年 9 月下旬，还有 NaviX Ultra 用户反映，在登录《王者荣耀》或者匹配对战时，被提示设备环境异常并强制踢下线。 豆包手机助手随后为此致歉，称「豆包手机助手全程未对腾讯游戏系统进行任何操作」，同时表示仍在与腾讯方面沟通，暂未收到明确回复。 被应用挡在门外的其实也不只豆包一家。据 21 世纪经济报道，在豆包手机助手出现之前，就已经有多家手机厂商的 AI 助手被应用屏蔽，动手屏蔽的应用里包括 B 站和微信。等到了真正下线这一天，手机里留给豆包去点的常用应用，本来也就没剩多少了。 应用生态关上大门 各家应用接连把 AI 助手拦在门外，最要紧的原因还是出在生意上。 今天中国大陆主流的电商、外卖和内容平台，核心收入大多来自页面上的广告位、推荐位以及交易佣金",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-14T09:48:36+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/375362",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "豆包手机助手下线：GUI Agent 的 89 天",
+   "summary_zh": "豆包手机助手宣布下线系统级 GUI Agent 服务，距首款消费者机型开卖仅 89 天；微信、淘宝、美团等 150+ 应用拒绝被 AI 代操作，暴露了 Agent 手机在生态授权上的根本障碍。",
+   "highlights_zh": [
+    "微信、淘宝、美团等 150+ 应用拒绝豆包代操作，金融与游戏场景被主动收紧",
+    "从工程样机到消费者版，应用屏蔽问题贯穿始终，非单一厂商困境",
+    "GUI Agent 的落地瓶颈不在模型能力，而在第三方应用的授权与风控"
+   ],
+   "why_zh": "GUI Agent 商业化受阻的第一手案例，看清 Agent 手机的真实天花板。",
+   "tags": [
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.648,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-2343536e741f.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/375362"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-5e154371e573",
+   "kind": "article",
+   "title": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\"",
+   "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
+   "pdf_url": "",
+   "abstract": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\" 12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%。他们明明已经意识到了问题，却还没来得及采取行动解决。 而这，正是今年德勤物理AI峰会的主题：物理AI如何从技术加速走向价值兑现？ 在德勤的框架里，物理AI指嵌入物理系统、能感知环境、实时决策并执行动作的人工智能，它能够在真实世界里完成\"感知—决策—行动\"的闭环。孙晓臻将其描述为连续的技术演进：起点是自动化，方向是自主化，差别在于中间那层\"预测与泛化\"做得有多深。传统自动化有感知和执行，但没有模型在中间做泛化；泛化只覆盖有限条件是一个层级，可复制、可迁移又是另一个层级。因此，物理AI眼下缺乏公认的分级与验收标准，而标准、验收、边界与监管，恰恰是行业最缺的底座。 落地方面，当前大量项目停留在POC阶段，很少做到端到端，通常只是产线上一个工位的改善，比如上下料、分拣或质检，单点有价值，离规模化与自主化都有距离。德勤梳理了17个典型场景：10个已实现规模化部署，但完全自主的案例一个也没有，最高只到\"可复制自治\"的A3级，代表是矿区无人驾驶与Robotaxi。规模与自治并不重合，规模最大不等于自治最高。今天的客户大多还在\"比产品\"而非\"比结果\"：考察哪家的机器人更令人印象深刻，而不是要完成什么任务、验收标准是什么。 那么谁有条件先行？按工信部的智能制造分级，在全国约七八万家制造业企业中，约15家达到领航级、500家左右达到卓越级。换言之，自动化与管理基础最扎实的500多家企业，构成了先行者的基本盘：自动化基础越好，向物理AI演进的障碍越小。但机器人放进工厂，不等于立刻能看到价值：物理AI需要一套运营体系来保障价值，先行者真正的护城河，是在应用中建立起来的运营机制，比如生产数据能否形成工艺闭环、业务流程如何重构、人的角色怎么变化。以手术机器人为例，没有一台完全自主操刀，医生始终在场、必要时介入，人机互补而非替代。多数场景要的正是这个方向；核电站巡检这类人不宜介入的高危场景，才是追求完全自主的例外。 这也解释了德勤在物理AI上的位置。德勤的价值在于帮客户想清楚，用了物理AI之后，管理与运营会发生什么转型，哪些旧体系需要改变。德勤把物理AI技术栈拆成七层——本体与部件、感知与边缘控制、仿真与数据、模型与认知、编排与集成、服务与运营，外加一层横贯的标准与验收。其中，仿真数据到服务运营几层由德勤与生态伙伴联手，标准与验收由德勤主导，本体与部件则交给更专业的伙伴。他们选择伙伴不看规模与营收，看技术栈是否开放、有没有与德勤一起服务全球客户的意愿。的确，物理AI面对的本来就是全球竞争格局，只盯着中国市场，是把这件事想小了。 雷峰网了解到，打法上，德勤也有明确的目标，即聚焦先进制造与实验室自动化这类高价值密度领域。其中，可复制性被孙晓臻称作物理AI最核心的商业问题，因为难的不是把一个场景做出来，而是做出来之后能不能复制一百遍；任务边界、异常代价、运行设计域、价值密度、系统接口、责任监管……每个变量都会决定复制的成败。而支撑它的关键技术是仿真到现实的迁移（sim-to-real）：机器人的\"大脑\"在虚拟空间完成训练，落到物理世界无需重新矫正即可自主执行；数字孪生把材料、光照等变量提前\"喂饱\"后，模型从一个客户迁移到下一个客户，只需最少的数据微调。这项能力的想象空间不",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-14T04:04:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "德勤：物理AI从加速走向兑现，核心是“可复制性”",
+   "summary_zh": "德勤孙晓臻认为仅5%企业认为物理AI在改变组织、3%完成整合；17个典型场景中无一完全自主，最高仅到“可复制自治”级，可复制性是最核心商业问题。",
+   "highlights_zh": [
+    "物理AI缺公认分级与验收标准，客户仍在“比产品”而非“比结果”",
+    "全国约500家卓越级制造企业构成先行者基本盘",
+    "德勤将技术栈拆为七层，标准与验收由其主导"
+   ],
+   "why_zh": "给出物理AI落地的量化现状与分级框架，对判断具身智能商业化节奏有参考价值。",
+   "tags": [
+    "机器人",
+    "产品与行业",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-5e154371e573.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e69b78d663dc",
+   "kind": "article",
+   "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+   "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "作者：Daniel Dominguez"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-14T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "亚马逊云科技推出 Greenlight：为 AI 智能体生成策略并形式化验证",
+   "summary_zh": "AWS 发布 Greenlight，可为 AI 智能体自动生成策略并做形式化验证，提升智能体行为的可证明安全性。",
+   "highlights_zh": [
+    "策略自动生成 + 形式化验证",
+    "面向智能体安全与合规",
+    "AWS 官方工具链集成"
+   ],
+   "why_zh": "智能体安全从经验约束走向可验证，值得关注其落地方式。",
+   "tags": [
+    "智能体",
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-e69b78d663dc.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-7b9cfd351e53",
+   "kind": "article",
+   "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+   "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "林绮蓓"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-14T11:32:10+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "JetBrains 复盘：IDE 退居二线，自研 Coding Agent 难敌 Claude Code",
+   "summary_zh": "JetBrains 复盘其 Coding Agent 败局：IDE 地位下降，自研产品难敌 Claude Code，并给出转型出路。",
+   "highlights_zh": [
+    "IDE 在 AI 编码时代的角色变化",
+    "自研 Agent 与 Claude Code 的差距分析",
+    "JetBrains 的应对策略"
+   ],
+   "why_zh": "头部工具厂商的失败复盘，对 AI 编码赛道判断很有参考价值。",
+   "tags": [
+    "代码",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 8.0,
+   "score": 0.632,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-7b9cfd351e53.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-91f25bb73689",
+   "kind": "article",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [],
+   "orgs": [
+    "Hugging Face Blog"
+   ],
+   "published": "2026-12-14T21:49:44+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Blog",
+     "authority": 0.75,
+     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "signal": "技术博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "程序化推理：把请求编译成可自验证的程序",
+   "summary_zh": "Hugging Face 提出把推理请求编译成可自验证程序，让模型输出附带可执行的校验逻辑，以提升推理可靠性。",
+   "highlights_zh": [
+    "将自然语言请求转为带自验证机制的程序",
+    "用可执行校验替代单纯依赖模型自述置信度",
+    "面向推理可靠性与可验证性的工程化思路"
+   ],
+   "why_zh": "对关注推理可靠性与智能体工程化的团队有参考价值。",
+   "tags": [
+    "推理",
+    "智能体",
+    "代码"
+   ],
+   "relevant": true,
+   "score_rule": 0.48,
+   "score_llm": 7.0,
+   "score": 0.612,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-91f25bb73689.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-804a76cbf42a",
+   "kind": "article",
+   "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+   "url": "https://www.qbitai.com/2026/12/517194.html",
+   "pdf_url": "",
+   "abstract": "“智效比”是模型落地的关键",
+   "authors": [
+    "一水"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-14T07:28:29+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517194.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "蚂蚁顾进杰：医疗模型的真正考场不在榜单",
+   "summary_zh": "蚂蚁顾进杰在 MEET2027 上认为，医疗模型落地关键在「智效比」，真实临床场景而非榜单才是检验标准。",
+   "highlights_zh": [
+    "提出「智效比」作为医疗模型落地核心指标",
+    "强调榜单成绩与真实临床价值之间的落差",
+    "来自头部公司医疗 AI 负责人的一线判断"
+   ],
+   "why_zh": "对垂直行业模型如何定义成功指标有直接启发。",
+   "tags": [
+    "产品与行业",
+    "数据与评测",
+    "科学AI"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-804a76cbf42a.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517194.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-67ac47614e29",
+   "kind": "article",
+   "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+   "url": "https://www.qbitai.com/2026/12/517135.html",
+   "pdf_url": "",
+   "abstract": "Infra要从GPU Maxxing转向Token Maxxing",
+   "authors": [
+    "henry"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-14T07:10:12+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517135.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "无问芯穹：算力底座也要从人优化系统走向系统优化系统",
+   "summary_zh": "无问芯穹在 MEET2027 提出，AI 基础设施要从 GPU Maxxing 转向 Token Maxxing，让系统自我优化以提升单位算力的有效产出。",
+   "highlights_zh": [
+    "提出 Infra 从 GPU Maxxing 转向 Token Maxxing 的新范式",
+    "RSI 概念从模型层延伸到算力底座层",
+    "强调系统优化系统，减少人工调优依赖"
+   ],
+   "why_zh": "算力效率正成为大模型竞争的关键变量，值得关注 Infra 层的范式转变。",
+   "tags": [
+    "效率与系统",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-67ac47614e29.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517135.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-1d702b56ba81",
+   "kind": "article",
+   "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+   "url": "https://www.qbitai.com/2026/12/517036.html",
+   "pdf_url": "",
+   "abstract": "让Agent主动适应人的习惯",
+   "authors": [
+    "梦瑶"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-14T04:51:49+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517036.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "网易有道张艺：AI 产品竞争向意图入口前移，语音交互迎拐点",
+   "summary_zh": "网易有道张艺认为，AI 产品竞争正从功能层前移到意图入口，语音交互将在未来两三年迎来关键拐点，Agent 应主动适应人的习惯。",
+   "highlights_zh": [
+    "竞争焦点从功能转向意图入口",
+    "语音交互未来两三年迎关键拐点",
+    "Agent 应主动适应人的习惯而非反之"
+   ],
+   "why_zh": "头部产品负责人对交互入口的判断，对产品方向有参考价值。",
+   "tags": [
+    "语音",
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-1d702b56ba81.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517036.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-7008a95bcdb2",
+   "kind": "article",
+   "title": "从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产",
+   "url": "http://www.geekpark.net/news/375370",
+   "pdf_url": "",
+   "abstract": "作者｜汤一涛 编辑｜靖宇 一年前，AI 漫剧还被当作微短剧里的一个细分品类。眼下，AI 剧已经成了短剧行业绕不开的主角。 8 月上线的 AI 短剧《持械入宋》，全网播放量突破了 180 亿。做出它的，是 6 个分散在全国各地、从没见过面的非科班创作者。 这一年里，AI 影像生成赛道，改变发生在何处？ 在极客公园创新大会 2027，和即梦联合推出的 Al 创作专场，娱乐资本论创始人郑道森和两位即梦创作者进行了深谈：一位是 OST 传媒 AIGC 负责人李振杰，一位是《持械入宋》总制片、总编李朝华。 这两位即梦创作者代表了 Al 影像的两种做法。 OST 是一家传统 MCN 机构，今年 5 月起全员转向 AI 生产，自产内容 80% 以上由 AI 完成，靠的是标准化的 SOP 和对抖音的理解。《持械入宋》团队不发工资、不统计废片率，6 个人各自承担算力成本，每个主创都承担全链路的创作，追求的是一季比一季好。 但说到工具，两人的判断高度一致：模型会解决越来越多「术」层面的问题，人最终要守住的，是判断、取舍和情感。 以下为对谈实录，经极客公园整理： 李振杰（左）、李朝华（中）、郑道森（右）｜图片来源：极客公园 01 AI 漫剧这一年： 渗透率和加速度 郑道森：先请两位用一句话介绍一下自己在做的事，再给一个今年最有体感的数字，可以是播放量、人数、周期或者成本。 李振杰： 我们不算 AI 剧赛道的参与者，我们的主营业务是 AI 短视频，主战场在抖音。 说数字的话，我觉得是渗透率。今年从 5 月开始，AIGC 的渗透率第一是很高，第二是加速度超乎想象。从大盘的商业渗透率来讲，AI 内容已经和真人内容形成了此消彼长的态势。马上就 2027 年了，我们预测，2027 年 AI 作为工作流和生产工具，会全面进入所有生产环节，形成一个基本的模式。 我说的渗透率，是指 AI 影像在短视频里的渗透率。就我们一家机构来讲，所有自产内容里，能用 AI 转换的，已经全部用 AI 了。 郑道森：你们机构内部 AI 内容的占比是多少？ 李振杰： 自产内容已经到了 80% 以上。 我们从 5 月开始，几乎全面重塑了 AI 生产工作流，内部所有员工都必须参加 AI 培训。不管你能不能做出好视频，但你必须能做出一条片子，可以在互联网上没有流量，但必须了解流程。这是硬性要求，所以我们整个自产内容至少 80% 是 AI 做的。 郑道森：这个数字很震撼。李朝华老师，您也介绍一下自己，再给一个数字？ 李朝华： 大家好，我是 AI 短剧《持械入宋》的总制片、总编辑李朝华。 因为 AI 技术重构了生产。我在做的事，就是思考在这种重构之下，什么样的组织形式才能创作出更好的作品？ 另外，故事会重构价值，我们做的 AI 短剧它的价值在哪里，这也是我需要思考的问题。 第三，我也在思考 AI 短剧的创作边界在哪里，它能产生什么样的社会效应和经济价值？ 数字的话，《持械入宋》8 月上线以来，目前全网播放量达到了 180 亿次。从制作数量看，我们今年做了几十部剧，这在以前是不可能的。去年我们一年只能做出几部剧，今年能做出十倍、几十倍的数量。 从今年 8 月上线以来，《持械入宋》全网播放量达到 180 亿次，成为现象级 AI 漫剧｜图片来源：豆瓣 郑道森：这个行业确实发生了巨大的变化。我们先看一段视频。这是 OST 的一个片子，李振杰老师介绍一下，这是什么片子，为什么要做？ 李振杰： 这个故事叫《漂亮的恶意》，是我们 AIGC 业务在 IP 上的探索。 我们把 IP 分成两条路线，一条是故事 IP，一条是故事里虚拟",
+   "authors": [],
+   "orgs": [
+    "极客公园"
+   ],
+   "published": "2026-12-14T15:10:10+00:00",
+   "sources": [
+    {
+     "name": "极客公园",
+     "authority": 0.8,
+     "url": "http://www.geekpark.net/news/375370",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "AI 影像这一年：重构生产，也重构谁来生产",
+   "summary_zh": "AI 短剧《持械入宋》全网播放 180 亿，6 名非科班创作者完成；从业者称 AI 已占自产内容 80% 以上，人应守住判断与情感。",
+   "highlights_zh": [
+    "《持械入宋》由 6 名分散各地的非科班创作者完成，播放 180 亿",
+    "传统 MCN 自产内容 AI 占比超 80%，全员强制 AI 培训",
+    "工具解决术的问题，人守住判断、取舍与情感"
+   ],
+   "why_zh": "AI 影像生产组织方式的真实案例，反映内容行业结构性变化。",
+   "tags": [
+    "多模态",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.588,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-7008a95bcdb2.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "http://www.geekpark.net/news/375370"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-fd868b19649e",
+   "kind": "article",
+   "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+   "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+   "pdf_url": "",
+   "abstract": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。 围绕这一需求，光鉴科技正式发布 Nova 第一人称具身数据系统 。不同于以采集数据为主的常规Ego 设备，Nova 从机器人本体的数据需求 出发，在 光学参数、轨迹精度、复杂场景识别及多传感器扩展 等方面形成系统优势，让训练数据从采集源头对齐本体。 Nova 采用 头环、双腕环与随身背包 组成的可穿戴形态，整机配置 10 路 相机：头环 6 颗相机记录第一人称视角画面与周围环境；双腕各 2 颗组成双目，紧贴双手捕捉近距离操作细节；电路与扩展接口集中于随身背包内，一次采集即可同步输出 RGB 画面、深度信息及头手运动轨迹与位姿 三路同源数据。 为什么采集的数据难以直接用于具身本体训练？ 随着具身智能模型对操作精细度要求不断提高，仅满足基础记录的通用示范数据已难以支撑大规模真机训练，行业更需要能够 直接服务于机器人本体训练的高质量数据 。这也使得传统数据采集方式在实际落地中的短板日益凸显。 首先，采集设备与机器人本体相机在 光学参数与技术路线 上普遍存在差异，采集的数据往往需要额外投入人力与云端算力进行数据转换、重标定与视角换算，难以直接投入真机训练。 其次，不少设备因结构设计与标定保障不足，长期佩戴后相机内外参容易发生偏移，造成 不同批次数据质量波动 。此外，面对真实场景中常见的 透明、黑色、不锈钢、镜面金属 等高低反材质，传统双目立体匹配又高度依赖局部纹理，极易产生深度空洞与边缘噪点，导致抓取训练与真实物理环境脱节。 最后，真实作业涵盖 裸手、灵巧手与数据手套 等多种操作方式，封闭式硬件常需按场景更换设备，难以灵活扩展；同时，依赖无线协议的软件同步在长时段运行中易受信号波动影响，容易 出现画面掉帧与时间戳漂移 ，导致多路数据难以精准对齐。 针对上述痛点，Nova从 本体视觉对齐、轨迹精度、仿生双目算法与开放式硬件架构 四个维度，给出了面向机器人本体需求的系统解法。 同源同构，从源头降低数据适配成本 实现采集端与本体端的真正对齐，前提是同时掌握机器人本体视觉与数据采集的 底层软硬件研发能力 。依托在机器人3D 视觉领域的长期量产积累，光鉴科技将Nova 采集系统与Libra 3000 系列具身本体模组 同源同构 ，在 视场角、双目基线、分辨率 等关键光学参数上保持一致，并搭载同源的 AI 双目深度技术 。 当操作人员完成一次抓取示范时，Nova 采集到的数据内容与具身本体感知到的视觉信息保持高度一致。这大幅减少了采集端与本体之间的视觉差异， 有效降低数据转换、重标定与模型迁移 成本，让数据从采集源头即可直接服务于机器人本体训练。 5mm 轨迹精度，精准还原精细操作 精细抓取与复杂装配任务，对头部视角与手腕运动轨迹的空间还原度要求极高。Nova 融合视觉与惯性信息解算空间运动，支持 头部及腕部轨迹 高精度还原。以光学动捕系统为基准，系统 轨迹精度达 5mm ，能够清晰还原手腕 接近、抓取、移动与放置 的完整空间过程，为复杂任务训练提供准确的数据参考。 更重要的是设备的稳定采集，依托光鉴科技在 感知硬件结构与标定体系 上的深厚经验，Nova 具备严格的出厂标定流程，在长期佩戴与高频作业中有效防止相机内外参发生偏移，避免 不同时间、不同设备 的数据出现质量波动。 自研仿生双目算法，兼顾高质量深度与低算力 真实作业环",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-14T06:41:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "光鉴科技发布Nova第一人称具身数据采集系统",
+   "summary_zh": "光鉴科技推出Nova可穿戴具身数据系统，10路相机同步输出RGB、深度与头手轨迹，光学参数与自家机器人本体模组同源，轨迹精度5mm。",
+   "highlights_zh": [
+    "头环6相机+双腕双目+背包，一次采集输出三路同源数据",
+    "与Libra 3000本体模组同源同构，降低数据转换与重标定成本",
+    "轨迹精度5mm，可还原接近、抓取、移动、放置全过程"
+   ],
+   "why_zh": "具身智能瓶颈正从决策转向数据源头，该方案代表“采集端对齐本体”的新思路。",
+   "tags": [
+    "机器人",
+    "数据与评测",
+    "视觉"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-fd868b19649e.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-6b22a96048ef",
+   "kind": "article",
+   "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+   "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+   "pdf_url": "",
+   "abstract": "AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。 元材新界致力于构建面向真实物理世界的材料智能引擎，通过融合跨尺度材料基础模型、科学计算与仿真、实验验证及产业数据，打通从材料设计、工艺开发到工业制造的研发链路。公司的长期愿景是构建跨尺度材料模型，让AI对材料物理行为的理解转化为可验证、可制造的工程解决方案。 此前，元材新界联合清华大学、北京大学、中国科学技术大学、上海交通大学、西安交通大学、哈尔滨工业大学、北京航空航天大学、同济大学、西北工业大学、武汉理工大学、新加坡南洋理工大学等高校的科研团队，以及来自科研院所和产业界的合作伙伴，共同发布了材料大模型评测基准FrontierMat（arXiv:2610.41162）。在该基准的参评模型中，公司自研的跨尺度多材料基础模型以55.4分位列第一，同场参评的GPT-6 Astra得分为53.7，Claude Opus 5.5、DeepSeek V4 Pro等模型亦参与评测。 通用大模型正在快速突破语言与知识推理的边界，但材料研发要求AI不仅掌握现有科学知识，还能关联不同尺度的物理行为，并对未被公开文献记录的实验现象作出判断。FrontierMat的330道题取自航空航天、半导体、具身智能、核聚变等领域的研发一线，包含尚未公开发表的一手实验结果，所有题目均由高校与产业专家逐题确认，以实验实测结果作为评判依据。 在近四成题目上，五个主流通用大模型均未能完全答对，且跨尺度题得分明显低于单尺度题。一个典型失误是，通用大模型在选出实验支持的结论后，却又选入理论上合理、但未被该次实验观察到的结果。对于工程师而言，这种差异可能影响下一轮实验的参数选择。FrontierMat既用于检验模型能力，也为学术界与产业界探索衡量材料科研和工程推理能力提供共同尺度。 十年磨剑，团队启航 早在2017年，联合创始人兼CEO汤碧珺就在南洋理工大学开展博士研究，并引领团队围绕AI驱动的材料研发开展长期探索。例如二维材料的合成，涉及前驱体、温度、流速、反应时间等十多个参数。团队系统记录实验条件与结果，保留失败部分，并通过主动学习选择下一轮实验方向。这种以真实实验反馈驱动模型迭代的研究思路，成为元材新界的技术基础，也延续到跨尺度多材料基础模型的研发中。 依托与高校及产业伙伴的合作，团队引入实验与表征、多尺度计算与仿真、工程与研发过程三类专有数据，结合数百万篇材料领域文献，完成超100亿Token的继续预训练。针对跨尺度推理，团队采用尺度模块化自蒸馏，分别为微观、介观、宏观设置专用模块，再融合各尺度的输出。元材新界的技术路线以领域语言模型训练为起点，还将进一步结合模型与科学计算、实验验证及产业研发流程，逐步建立由真实物理世界反馈驱动的持续学习闭环。 如今，联合创始人兼CEO汤碧珺博士，与联合创始人兼首席科学家刘政教授、CTO肖玉善博士及创始AI合伙人安波教授共同组建了一支跨学科团队，成员覆盖材料科学、人工智能、多尺度仿真与工程研发等领域。刘政是南洋理工大学材料科学与工程学院讲席教授，连续九年入选科睿唯安（Clarivate Analytics）全球高被引科学家。 元材新界AI负责人陈烽，曾参与字节跳动Seed团队旗舰推理模型Seed1.5-Thi",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-14T04:35:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "元材新界两月连融两轮，发布材料大模型评测基准FrontierMat",
+   "summary_zh": "材料AI公司元材新界完成近亿元种子+轮融资，并联合多所高校发布FrontierMat基准，其跨尺度材料模型55.4分居首，超过GPT-6 Astra的53.7分。",
+   "highlights_zh": [
+    "FrontierMat含330道一线研发真题，部分为未发表实验结果",
+    "近四成题目五个主流通用大模型均未完全答对，跨尺度题明显更难",
+    "采用尺度模块化自蒸馏，微观/介观/宏观分模块再融合"
+   ],
+   "why_zh": "科学AI评测基准稀缺，FrontierMat揭示通用大模型在材料跨尺度推理上的短板。",
+   "tags": [
+    "科学AI",
+    "数据与评测",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "pdf/web-6b22a96048ef.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9b9503cb8aac",
+   "kind": "article",
+   "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+   "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "AICon 全球人工智能开发与应用大会"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-14T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "AI Harness 驱动的 AI 原生架构治理",
+   "summary_zh": "AICon 演讲介绍用 AI Harness 驱动 AI 原生架构治理，让系统从「能跑」走向「可控」。",
+   "highlights_zh": [
+    "Harness 作为架构治理抓手",
+    "AI 原生系统的可控性设计",
+    "工程落地经验分享"
+   ],
+   "why_zh": "关注智能体脚手架与治理设计的团队可借鉴其思路。",
+   "tags": [
+    "智能体",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ec9f6f27872a",
+   "kind": "article",
+   "title": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "AICon 全球人工智能开发与应用大会"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-14T12:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 实践",
+   "summary_zh": "AICon 分享用 LoRA 微调加 Model-as-a-Harness 方式构建个人专属 Agent 的工程实践。",
+   "highlights_zh": [
+    "LoRA 个性化微调路径",
+    "Model-as-a-Harness 的设计取舍",
+    "个人 Agent 的成本与效果"
+   ],
+   "why_zh": "想做定制化个人智能体的开发者可直接参考其方案。",
+   "tags": [
+    "智能体",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-15",
+   "slot": "morning",
+   "selected_at": "2026-12-14T22:15:46+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  }
+ ],
+ "brief": [
+  {
+   "trend": "通用模型能力外溢，垂直模型与专业软件护城河被压缩",
+   "why": "GPT-6.3 Astra 靠写脚本调用 Blender 生成 3D 资产，成本仅为竞品十分之一，直接冲击垂直流程。",
+   "refs": [
+    "web-968ab5f7e9e1",
+    "web-ee9a46c1cdca"
+   ]
+  },
+  {
+   "trend": "Agent 竞争从功能层前移到意图入口与系统级操控权",
+   "why": "豆包 GUI Agent 因 150+ 应用拒绝授权 89 天下线，而 OpenAI 直接让 ChatGPT 操控 Mac 桌面。",
+   "refs": [
+    "web-2343536e741f",
+    "web-250fe17bbcbb",
+    "web-1d702b56ba81"
+   ]
+  },
+  {
+   "trend": "评测范式转向可验证与真实场景，榜单让位于可复制性",
+   "why": "程序化推理要求输出可自验证，医疗模型强调智效比，物理 AI 最高仅到可复制自治级。",
+   "refs": [
+    "web-91f25bb73689",
+    "web-804a76cbf42a",
+    "web-5e154371e573",
+    "web-e69b78d663dc"
+   ]
+  },
+  {
+   "trend": "多模态走向统一代码表示，生成与推理边界开始融合",
+   "why": "Qwen-SVG 用一套可解释代码统一生成图文音视频，GPT-6.3 视频能力也靠代码加静态图像组合实现。",
+   "refs": [
+    "web-c75683e9a058",
+    "web-ee9a46c1cdca"
+   ]
+  },
+  {
+   "trend": "自进化 Agent 与系统自我优化成为基础设施新主线",
+   "why": "Hermes 内置学习闭环实现跨会话自改进，无问芯穹提出从人优化系统转向系统优化系统。",
+   "refs": [
+    "web-930dd1342c71",
+    "web-67ac47614e29",
+    "web-9b9503cb8aac"
+   ]
+  }
+ ]
+}
