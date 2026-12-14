@@ -1,13 +1,13 @@
-2026-12-13 19:51:44,533 INFO source hf_daily           -> 0 items
-2026-12-13 19:51:44,794 INFO source hackernews         -> 1 items
-2026-12-13 19:52:07,175 INFO source rss                -> 46 items
-2026-12-13 19:52:08,826 INFO source html_lists         -> 1 items
-2026-12-13 19:52:08,826 INFO source x                  -> 0 items
-2026-12-13 19:52:09,201 INFO source arxiv_search       -> 0 items
-2026-12-13 19:52:17,726 INFO source github             -> 20 items
-2026-12-13 19:52:17,726 INFO candidates: 68 (stale dropped 21, new 47)
-2026-12-13 19:52:46,759 INFO llm judged 44/47 (calls=6)
-2026-12-13 19:52:49,642 WARNING snapshot https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98: blocked or empty page
-2026-12-13 19:52:51,735 WARNING snapshot https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7/: blocked or empty page
-2026-12-13 19:53:27,921 WARNING snapshot https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/: blocked or empty page
-2026-12-13 19:54:45,245 INFO run done: {"at": "2026-12-13T19:51:44+00:00", "slot": "morning", "candidates": 68, "new": 47, "stale": 21, "judged": 44, "selected": 17, "mirrored": 13, "by_category": {"项目": 3, "资讯": 11, "观点": 3}, "by_source": {"Hacker News": 1, "量子位": 10, "极客公园": 2, "IT之家": 5, "爱范儿": 3, "少数派": 1, "雷峰网": 5, "钛媒体": 3, "InfoQ 中文": 8, "Latent Space": 2, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Anthropic": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
+2026-12-14 02:23:54,424 INFO hf_daily 2026-12-14: 400 for https://huggingface.co/api/daily_papers
+2026-12-14 02:23:54,686 INFO source hf_daily           -> 0 items
+2026-12-14 02:23:55,128 INFO source hackernews         -> 3 items
+2026-12-14 02:24:44,341 INFO source rss                -> 57 items
+2026-12-14 02:24:46,246 INFO source html_lists         -> 1 items
+2026-12-14 02:24:46,246 INFO source x                  -> 0 items
+2026-12-14 02:24:56,394 INFO source arxiv_search       -> 0 items
+2026-12-14 02:25:05,625 INFO source github             -> 20 items
+2026-12-14 02:25:05,625 INFO candidates: 81 (stale dropped 17, new 64)
+2026-12-14 02:25:55,149 INFO llm judged 64/64 (calls=8)
+2026-12-14 02:25:58,163 WARNING snapshot https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98: blocked or empty page
+2026-12-14 02:26:00,289 WARNING snapshot https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7/: blocked or empty page
+2026-12-14 02:26:39,332 INFO run done: {"at": "2026-12-14T02:23:54+00:00", "slot": "morning", "candidates": 81, "new": 64, "stale": 17, "judged": 64, "selected": 17, "mirrored": 15, "by_category": {"项目": 3, "资讯": 11, "观点": 3}, "by_source": {"Hacker News": 3, "量子位": 10, "极客公园": 1, "IT之家": 14, "爱范儿": 2, "少数派": 2, "雷峰网": 5, "钛媒体": 5, "InfoQ 中文": 9, "Simon Willison": 1, "Latent Space": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 2, "科学空间": 1, "Sebastian Raschka": 1, "Anthropic": 1, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
