@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T02:23:54+00:00",
+ "updated": "2026-12-14T12:46:51+00:00",
  "days": [
   {
    "date": "2026-12-14",
-   "count": 17,
+   "count": 18,
    "slots": {
-    "morning": 17
+    "evening": 18
    }
   },
   {
@@ -574,41 +574,40 @@
    }
   }
  ],
- "total": 3383,
+ "total": 3384,
  "last_run": {
-  "at": "2026-12-14T02:23:54+00:00",
-  "slot": "morning",
-  "candidates": 81,
-  "new": 64,
-  "stale": 17,
-  "judged": 64,
-  "selected": 17,
-  "mirrored": 15,
+  "at": "2026-12-14T12:46:51+00:00",
+  "slot": "evening",
+  "candidates": 101,
+  "new": 86,
+  "stale": 13,
+  "judged": 80,
+  "selected": 18,
+  "mirrored": 13,
   "by_category": {
+   "观点": 4,
    "项目": 3,
-   "资讯": 11,
-   "观点": 3
+   "资讯": 10,
+   "技术": 1
   },
   "by_source": {
-   "Hacker News": 3,
-   "量子位": 10,
-   "极客公园": 1,
-   "IT之家": 14,
-   "爱范儿": 2,
-   "少数派": 2,
-   "雷峰网": 5,
+   "HF Daily Papers": 11,
+   "Hacker News": 1,
+   "量子位": 7,
+   "极客公园": 3,
+   "IT之家": 19,
+   "爱范儿": 7,
+   "少数派": 1,
+   "雷峰网": 11,
    "钛媒体": 5,
-   "InfoQ 中文": 9,
+   "InfoQ 中文": 10,
    "Simon Willison": 1,
-   "Latent Space": 1,
-   "SemiAnalysis": 1,
-   "Azeem Azhar": 2,
+   "Stratechery": 1,
+   "Azeem Azhar": 1,
    "Zvi Mowshowitz": 2,
-   "科学空间": 1,
-   "Sebastian Raschka": 1,
    "Anthropic": 1,
-   "GitHub Trending": 9,
-   "GitHub 新项目": 11
+   "GitHub Trending": 8,
+   "GitHub 新项目": 12
   },
   "llm": true,
   "translated": 0
