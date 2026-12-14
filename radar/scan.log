@@ -1,13 +1,11 @@
-2026-12-14 12:46:52,014 INFO source hf_daily           -> 11 items
-2026-12-14 12:46:52,294 INFO source hackernews         -> 1 items
-2026-12-14 12:47:11,489 INFO source rss                -> 68 items
-2026-12-14 12:47:13,415 INFO source html_lists         -> 1 items
-2026-12-14 12:47:13,415 INFO source x                  -> 0 items
-2026-12-14 12:47:13,928 INFO source arxiv_search       -> 0 items
-2026-12-14 12:47:23,150 INFO source github             -> 20 items
-2026-12-14 12:47:23,151 INFO candidates: 101 (stale dropped 13, new 86)
-2026-12-14 12:48:29,752 INFO llm judged 80/80 (calls=10)
-2026-12-14 12:48:32,449 WARNING snapshot https://stratechery.com/2026/ai-computers/: blocked or empty page
-2026-12-14 12:48:39,992 WARNING snapshot https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7/: blocked or empty page
-2026-12-14 12:48:54,015 WARNING snapshot https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/: blocked or empty page
-2026-12-14 12:51:06,056 INFO run done: {"at": "2026-12-14T12:46:51+00:00", "slot": "evening", "candidates": 101, "new": 86, "stale": 13, "judged": 80, "selected": 18, "mirrored": 13, "by_category": {"观点": 4, "项目": 3, "资讯": 10, "技术": 1}, "by_source": {"HF Daily Papers": 11, "Hacker News": 1, "量子位": 7, "极客公园": 3, "IT之家": 19, "爱范儿": 7, "少数派": 1, "雷峰网": 11, "钛媒体": 5, "InfoQ 中文": 10, "Simon Willison": 1, "Stratechery": 1, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "Anthropic": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
+2026-12-14 22:15:47,343 INFO source hf_daily           -> 13 items
+2026-12-14 22:15:47,633 INFO source hackernews         -> 4 items
+2026-12-14 22:16:22,036 INFO source rss                -> 84 items
+2026-12-14 22:16:24,461 INFO source html_lists         -> 1 items
+2026-12-14 22:16:24,461 INFO source x                  -> 0 items
+2026-12-14 22:16:24,854 INFO source arxiv_search       -> 0 items
+2026-12-14 22:16:34,008 INFO source github             -> 20 items
+2026-12-14 22:16:34,009 INFO candidates: 121 (stale dropped 20, new 99)
+2026-12-14 22:17:24,543 INFO llm judged 80/80 (calls=10)
+2026-12-14 22:17:50,831 WARNING snapshot https://stratechery.com/2026/ai-computers/: blocked or empty page
+2026-12-14 22:19:44,562 INFO run done: {"at": "2026-12-14T22:15:46+00:00", "slot": "morning", "candidates": 121, "new": 99, "stale": 20, "judged": 80, "selected": 21, "mirrored": 18, "by_category": {"资讯": 11, "项目": 3, "观点": 3, "技术": 4}, "by_source": {"HF Daily Papers": 13, "Hacker News": 4, "OpenAI": 4, "量子位": 10, "极客公园": 5, "IT之家": 20, "爱范儿": 8, "少数派": 1, "雷峰网": 10, "钛媒体": 5, "InfoQ 中文": 10, "Simon Willison": 1, "Nathan Lambert": 1, "Stratechery": 1, "Azeem Azhar": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 1, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
