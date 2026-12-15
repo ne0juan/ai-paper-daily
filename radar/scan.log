@@ -1,11 +1,11 @@
-2026-12-14 22:15:47,343 INFO source hf_daily           -> 13 items
-2026-12-14 22:15:47,633 INFO source hackernews         -> 4 items
-2026-12-14 22:16:22,036 INFO source rss                -> 84 items
-2026-12-14 22:16:24,461 INFO source html_lists         -> 1 items
-2026-12-14 22:16:24,461 INFO source x                  -> 0 items
-2026-12-14 22:16:24,854 INFO source arxiv_search       -> 0 items
-2026-12-14 22:16:34,008 INFO source github             -> 20 items
-2026-12-14 22:16:34,009 INFO candidates: 121 (stale dropped 20, new 99)
-2026-12-14 22:17:24,543 INFO llm judged 80/80 (calls=10)
-2026-12-14 22:17:50,831 WARNING snapshot https://stratechery.com/2026/ai-computers/: blocked or empty page
-2026-12-14 22:19:44,562 INFO run done: {"at": "2026-12-14T22:15:46+00:00", "slot": "morning", "candidates": 121, "new": 99, "stale": 20, "judged": 80, "selected": 21, "mirrored": 18, "by_category": {"资讯": 11, "项目": 3, "观点": 3, "技术": 4}, "by_source": {"HF Daily Papers": 13, "Hacker News": 4, "OpenAI": 4, "量子位": 10, "极客公园": 5, "IT之家": 20, "爱范儿": 8, "少数派": 1, "雷峰网": 10, "钛媒体": 5, "InfoQ 中文": 10, "Simon Willison": 1, "Nathan Lambert": 1, "Stratechery": 1, "Azeem Azhar": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 1, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
+2026-12-15 08:26:34,592 INFO source hf_daily           -> 18 items
+2026-12-15 08:26:34,865 INFO source hackernews         -> 6 items
+2026-12-15 08:26:40,533 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-15 08:27:05,100 INFO source rss                -> 93 items
+2026-12-15 08:27:06,454 INFO source html_lists         -> 0 items
+2026-12-15 08:27:06,454 INFO source x                  -> 0 items
+2026-12-15 08:27:06,824 INFO source arxiv_search       -> 60 items
+2026-12-15 08:27:16,285 INFO source github             -> 20 items
+2026-12-15 08:27:16,286 INFO candidates: 195 (stale dropped 20, new 159)
+2026-12-15 08:28:31,555 INFO llm judged 100/100 (calls=13)
+2026-12-15 08:31:15,795 INFO run done: {"at": "2026-12-15T08:26:34+00:00", "slot": "noon", "candidates": 195, "new": 159, "stale": 20, "judged": 100, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 18, "Hacker News": 6, "OpenAI": 7, "Simon Willison": 1, "量子位": 10, "IT之家": 18, "爱范儿": 15, "少数派": 1, "雷峰网": 14, "钛媒体": 4, "InfoQ 中文": 12, "Nathan Lambert": 1, "Latent Space": 1, "Stratechery": 1, "Azeem Azhar": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 1, "NVIDIA": 1, "arXiv 新论文": 60, "GitHub Trending": 9, "GitHub 新项目": 11}, "llm": true, "translated": 0}
