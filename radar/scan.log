@@ -1,11 +1,12 @@
-2026-12-15 18:37:11,464 INFO source hf_daily           -> 22 items
-2026-12-15 18:37:12,904 INFO source hackernews         -> 6 items
-2026-12-15 18:37:15,261 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-15 18:37:33,484 INFO source rss                -> 115 items
-2026-12-15 18:37:36,475 INFO source html_lists         -> 1 items
-2026-12-15 18:37:36,475 INFO source x                  -> 0 items
-2026-12-15 18:38:18,871 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-15 18:38:25,938 INFO source github             -> 20 items
-2026-12-15 18:38:25,940 INFO candidates: 162 (stale dropped 39, new 117)
-2026-12-15 18:39:18,446 INFO llm judged 80/80 (calls=10)
-2026-12-15 18:41:39,906 INFO run done: {"at": "2026-12-15T18:37:11+00:00", "slot": "morning", "candidates": 162, "new": 117, "stale": 39, "judged": 80, "selected": 20, "mirrored": 18, "by_category": {"观点": 3, "资讯": 11, "项目": 3, "技术": 3}, "by_source": {"HF Daily Papers": 22, "Hacker News": 6, "OpenAI": 11, "Simon Willison": 1, "量子位": 10, "IT之家": 17, "爱范儿": 17, "少数派": 1, "雷峰网": 16, "钛媒体": 7, "InfoQ 中文": 17, "Nathan Lambert": 2, "Latent Space": 1, "Stratechery": 1, "Azeem Azhar": 1, "Tomasz Tunguz": 2, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 5, "Google DeepMind": 2, "NVIDIA": 1, "Anthropic": 1, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
+2026-12-16 01:00:59,668 INFO hf_daily 2026-12-16: 400 for https://huggingface.co/api/daily_papers
+2026-12-16 01:01:00,000 INFO source hf_daily           -> 11 items
+2026-12-16 01:01:08,080 INFO source hackernews         -> 4 items
+2026-12-16 01:01:10,820 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-16 01:01:58,060 INFO source rss                -> 122 items
+2026-12-16 01:02:00,020 INFO source html_lists         -> 2 items
+2026-12-16 01:02:00,020 INFO source x                  -> 0 items
+2026-12-16 01:02:42,269 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-16 01:02:47,716 INFO source github             -> 20 items
+2026-12-16 01:02:47,718 INFO candidates: 158 (stale dropped 20, new 132)
+2026-12-16 01:04:23,322 INFO llm judged 80/80 (calls=10)
+2026-12-16 01:05:30,637 INFO run done: {"at": "2026-12-16T01:00:59+00:00", "slot": "morning", "candidates": 158, "new": 132, "stale": 20, "judged": 80, "selected": 21, "mirrored": 21, "by_category": {"技术": 4, "观点": 3, "项目": 3, "资讯": 11}, "by_source": {"HF Daily Papers": 11, "Hacker News": 4, "OpenAI": 8, "量子位": 10, "IT之家": 26, "爱范儿": 17, "雷峰网": 16, "钛媒体": 8, "InfoQ 中文": 16, "Nathan Lambert": 2, "Latent Space": 2, "Stratechery": 1, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 5, "Google Research": 1, "METR": 1, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 2, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
