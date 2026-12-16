@@ -1,13 +1,12 @@
-2026-12-16 11:11:30,322 INFO source hf_daily           -> 17 items
-2026-12-16 11:11:30,618 INFO source hackernews         -> 7 items
-2026-12-16 11:11:32,925 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-16 11:11:51,069 INFO source rss                -> 111 items
-2026-12-16 11:11:53,462 INFO source html_lists         -> 2 items
-2026-12-16 11:11:53,462 INFO source x                  -> 0 items
-2026-12-16 11:13:19,918 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
-2026-12-16 11:13:31,396 INFO source github             -> 20 items
-2026-12-16 11:13:31,398 INFO candidates: 157 (stale dropped 21, new 134)
-2026-12-16 11:14:35,691 INFO llm judged 80/80 (calls=10)
-2026-12-16 11:14:43,515 WARNING snapshot https://thezvi.wordpress.com/2026/12/15/almost-everybody-likes-astra-6-3/: blocked or empty page
-2026-12-16 11:14:57,859 WARNING snapshot https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/: blocked or empty page
-2026-12-16 11:15:09,737 INFO run done: {"at": "2026-12-16T11:11:29+00:00", "slot": "evening", "candidates": 157, "new": 134, "stale": 21, "judged": 80, "selected": 21, "mirrored": 19, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3}, "by_source": {"HF Daily Papers": 17, "Hacker News": 7, "量子位": 10, "IT之家": 17, "爱范儿": 16, "少数派": 2, "雷峰网": 14, "钛媒体": 5, "InfoQ 中文": 15, "Nathan Lambert": 2, "Latent Space": 3, "Stratechery": 2, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Dean Ball": 1, "Hugging Face Blog": 5, "Google Research": 1, "METR": 1, "OpenAI": 9, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 2, "GitHub Trending": 6, "GitHub 新项目": 14}, "llm": true, "translated": 0}
+2026-12-16 15:54:36,979 INFO source hf_daily           -> 18 items
+2026-12-16 15:54:37,277 INFO source hackernews         -> 9 items
+2026-12-16 15:54:39,473 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-16 15:54:54,347 INFO source rss                -> 107 items
+2026-12-16 15:54:56,949 INFO source html_lists         -> 2 items
+2026-12-16 15:54:56,950 INFO source x                  -> 0 items
+2026-12-16 15:54:57,461 INFO source arxiv_search       -> 60 items
+2026-12-16 15:55:15,976 INFO source github             -> 20 items
+2026-12-16 15:55:15,979 INFO candidates: 216 (stale dropped 15, new 199)
+2026-12-16 15:56:31,556 INFO llm judged 100/100 (calls=13)
+2026-12-16 15:56:36,669 WARNING snapshot https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/: blocked or empty page
+2026-12-16 15:57:21,634 INFO run done: {"at": "2026-12-16T15:54:36+00:00", "slot": "evening", "candidates": 216, "new": 199, "stale": 15, "judged": 100, "selected": 22, "mirrored": 21, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 18, "Hacker News": 9, "量子位": 10, "IT之家": 16, "爱范儿": 14, "少数派": 2, "雷峰网": 14, "钛媒体": 5, "InfoQ 中文": 15, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 3, "Dean Ball": 1, "Hugging Face Blog": 7, "Google Research": 1, "METR": 1, "OpenAI": 8, "Google DeepMind": 3, "NVIDIA": 1, "Anthropic": 2, "arXiv 新论文": 60, "GitHub Trending": 5, "GitHub 新项目": 15}, "llm": true, "translated": 0}
