@@ -1,12 +1,15 @@
-2026-12-17 04:52:59,877 INFO source hf_daily           -> 9 items
-2026-12-17 04:53:00,302 INFO source hackernews         -> 14 items
-2026-12-17 04:53:04,248 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-17 04:53:42,976 INFO source rss                -> 108 items
-2026-12-17 04:53:45,691 INFO source html_lists         -> 3 items
-2026-12-17 04:53:45,691 INFO source x                  -> 0 items
-2026-12-17 04:55:13,403 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
-2026-12-17 04:55:21,286 INFO source github             -> 20 items
-2026-12-17 04:55:21,395 INFO candidates: 153 (stale dropped 28, new 124)
-2026-12-17 04:56:18,216 INFO llm judged 80/80 (calls=10)
-2026-12-17 04:56:20,842 WARNING snapshot https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks/: blocked or empty page
-2026-12-17 04:57:15,284 INFO run done: {"at": "2026-12-17T04:52:59+00:00", "slot": "noon", "candidates": 153, "new": 124, "stale": 28, "judged": 80, "selected": 19, "mirrored": 18, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 2}, "by_source": {"HF Daily Papers": 9, "Hacker News": 14, "GitHub 新项目": 14, "量子位": 10, "IT之家": 20, "爱范儿": 10, "少数派": 3, "雷峰网": 14, "钛媒体": 5, "InfoQ 中文": 17, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 5, "Google Research": 2, "METR": 1, "OpenAI": 6, "Google DeepMind": 5, "Anthropic": 3, "GitHub Trending": 6}, "llm": true, "translated": 0}
+2026-12-17 11:33:36,097 INFO source hf_daily           -> 16 items
+2026-12-17 11:33:36,368 INFO source hackernews         -> 13 items
+2026-12-17 11:33:38,968 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-17 11:34:23,868 INFO source rss                -> 98 items
+2026-12-17 11:34:27,046 INFO source html_lists         -> 3 items
+2026-12-17 11:34:27,046 INFO source x                  -> 0 items
+2026-12-17 11:34:27,611 INFO source arxiv_search       -> 60 items
+2026-12-17 11:34:35,921 INFO source github             -> 20 items
+2026-12-17 11:34:36,000 INFO candidates: 208 (stale dropped 21, new 186)
+2026-12-17 11:35:44,577 INFO llm judged 100/100 (calls=13)
+2026-12-17 11:35:45,032 WARNING pdf arxiv-2612.26709: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.26709
+2026-12-17 11:35:46,632 WARNING pdf arxiv-2612.25958: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.25958
+2026-12-17 11:35:47,965 WARNING pdf arxiv-2612.26075: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.26075
+2026-12-17 11:35:50,750 WARNING snapshot https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/: blocked or empty page
+2026-12-17 11:36:10,262 INFO run done: {"at": "2026-12-17T11:33:35+00:00", "slot": "evening", "candidates": 208, "new": 186, "stale": 21, "judged": 100, "selected": 22, "mirrored": 18, "by_category": {"技术": 4, "资讯": 11, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 16, "arXiv 新论文": 60, "Hacker News": 13, "GitHub 新项目": 11, "量子位": 9, "IT之家": 13, "爱范儿": 9, "少数派": 4, "雷峰网": 16, "钛媒体": 3, "InfoQ 中文": 17, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 5, "Google Research": 2, "OpenAI": 5, "Google DeepMind": 4, "Anthropic": 3, "GitHub Trending": 9}, "llm": true, "translated": 0}
