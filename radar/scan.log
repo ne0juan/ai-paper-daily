@@ -1,12 +1,12 @@
-2026-12-17 17:10:47,907 INFO source hf_daily           -> 18 items
-2026-12-17 17:10:48,386 INFO source hackernews         -> 12 items
-2026-12-17 17:10:51,225 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-17 17:11:10,454 INFO source rss                -> 98 items
-2026-12-17 17:11:13,464 INFO source html_lists         -> 3 items
-2026-12-17 17:11:13,464 INFO source x                  -> 0 items
-2026-12-17 17:11:13,874 INFO source arxiv_search       -> 60 items
-2026-12-17 17:11:22,002 INFO source github             -> 20 items
-2026-12-17 17:11:22,199 INFO candidates: 209 (stale dropped 101, new 107)
-2026-12-17 17:12:26,243 INFO llm judged 90/90 (calls=12)
-2026-12-17 17:12:32,668 WARNING snapshot https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/: blocked or empty page
-2026-12-17 17:14:54,102 INFO run done: {"at": "2026-12-17T17:10:47+00:00", "slot": "morning", "candidates": 209, "new": 107, "stale": 101, "judged": 90, "selected": 21, "mirrored": 20, "by_category": {"项目": 3, "资讯": 11, "观点": 3, "技术": 4}, "by_source": {"HF Daily Papers": 18, "arXiv 新论文": 60, "Hacker News": 12, "GitHub 新项目": 11, "量子位": 8, "IT之家": 11, "爱范儿": 9, "少数派": 4, "雷峰网": 15, "钛媒体": 3, "InfoQ 中文": 17, "Latent Space": 6, "Stratechery": 2, "SemiAnalysis": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 5, "Google Research": 2, "Hamel Husain": 1, "OpenAI": 5, "Google DeepMind": 4, "NVIDIA": 1, "Anthropic": 3, "GitHub Trending": 9}, "llm": true, "translated": 0}
+2026-12-18 04:12:07,116 INFO source hf_daily           -> 11 items
+2026-12-18 04:12:07,451 INFO source hackernews         -> 6 items
+2026-12-18 04:12:09,424 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-18 04:12:25,894 INFO source rss                -> 106 items
+2026-12-18 04:12:28,933 INFO source html_lists         -> 4 items
+2026-12-18 04:12:28,933 INFO source x                  -> 0 items
+2026-12-18 04:13:56,502 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2026-12-18 04:14:05,171 INFO source github             -> 20 items
+2026-12-18 04:14:05,172 INFO candidates: 146 (stale dropped 20, new 126)
+2026-12-18 04:15:10,972 INFO llm judged 80/80 (calls=10)
+2026-12-18 04:15:19,629 WARNING snapshot https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/: blocked or empty page
+2026-12-18 04:16:40,361 INFO run done: {"at": "2026-12-18T04:12:06+00:00", "slot": "noon", "candidates": 146, "new": 126, "stale": 20, "judged": 80, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 11, "Hacker News": 6, "Mistral": 1, "量子位": 10, "IT之家": 20, "爱范儿": 11, "少数派": 3, "雷峰网": 16, "钛媒体": 3, "InfoQ 中文": 16, "阮一峰": 1, "Latent Space": 6, "Stratechery": 2, "SemiAnalysis": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "科学空间": 1, "Hugging Face Blog": 6, "Google Research": 1, "Hamel Husain": 1, "OpenAI": 2, "Google DeepMind": 2, "NVIDIA": 1, "Anthropic": 3, "GitHub 新项目": 10, "GitHub Trending": 10}, "llm": true, "translated": 0}
