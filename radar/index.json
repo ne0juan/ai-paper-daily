@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T04:12:06+00:00",
+ "updated": "2026-12-18T11:06:12+00:00",
  "days": [
   {
    "date": "2026-12-18",
-   "count": 21,
+   "count": 22,
    "slots": {
-    "noon": 21
+    "evening": 22
    }
   },
   {
@@ -581,35 +581,37 @@
    }
   }
  ],
- "total": 3408,
+ "total": 3409,
  "last_run": {
-  "at": "2026-12-18T04:12:06+00:00",
-  "slot": "noon",
-  "candidates": 146,
-  "new": 126,
+  "at": "2026-12-18T11:06:12+00:00",
+  "slot": "evening",
+  "candidates": 203,
+  "new": 183,
   "stale": 20,
-  "judged": 80,
-  "selected": 21,
+  "judged": 100,
+  "selected": 22,
   "mirrored": 20,
   "by_category": {
    "资讯": 11,
    "观点": 3,
+   "技术": 4,
    "项目": 3,
-   "技术": 4
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 11,
-   "Hacker News": 6,
+   "HF Daily Papers": 22,
+   "arXiv 新论文": 60,
+   "Hacker News": 4,
    "Mistral": 1,
    "量子位": 10,
-   "IT之家": 20,
+   "IT之家": 14,
    "爱范儿": 11,
    "少数派": 3,
-   "雷峰网": 16,
+   "雷峰网": 14,
    "钛媒体": 3,
-   "InfoQ 中文": 16,
+   "InfoQ 中文": 14,
    "阮一峰": 1,
-   "Latent Space": 6,
+   "Latent Space": 5,
    "Stratechery": 2,
    "SemiAnalysis": 1,
    "Tomasz Tunguz": 1,
@@ -622,8 +624,8 @@
    "Google DeepMind": 2,
    "NVIDIA": 1,
    "Anthropic": 3,
-   "GitHub 新项目": 10,
-   "GitHub Trending": 10
+   "GitHub Trending": 8,
+   "GitHub 新项目": 12
   },
   "llm": true,
   "translated": 0
