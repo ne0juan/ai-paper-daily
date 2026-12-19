@@ -1,11 +1,11 @@
-2026-12-19 10:36:47,176 INFO source hf_daily           -> 14 items
-2026-12-19 10:36:47,521 INFO source hackernews         -> 9 items
-2026-12-19 10:36:51,892 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-19 10:37:11,554 INFO source rss                -> 93 items
-2026-12-19 10:37:14,866 INFO source html_lists         -> 5 items
-2026-12-19 10:37:14,866 INFO source x                  -> 0 items
-2026-12-19 10:37:15,417 INFO source arxiv_search       -> 56 items
-2026-12-19 10:37:24,026 INFO source github             -> 20 items
-2026-12-19 10:37:24,027 INFO candidates: 192 (stale dropped 58, new 134)
-2026-12-19 10:38:39,158 INFO llm judged 100/100 (calls=13)
-2026-12-19 10:39:14,600 INFO run done: {"at": "2026-12-19T10:36:46+00:00", "slot": "evening", "candidates": 192, "new": 134, "stale": 58, "judged": 100, "selected": 22, "mirrored": 22, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 14, "arXiv 新论文": 56, "Hacker News": 9, "GitHub 新项目": 12, "Anthropic": 4, "OpenAI": 8, "量子位": 9, "IT之家": 15, "爱范儿": 8, "少数派": 1, "雷峰网": 12, "钛媒体": 5, "InfoQ 中文": 13, "阮一峰": 1, "Latent Space": 6, "Stratechery": 3, "SemiAnalysis": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Hugging Face Blog": 4, "Google Research": 3, "NVIDIA": 1, "Mistral": 1, "GitHub Trending": 8}, "llm": true, "translated": 0}
+2026-12-19 15:45:59,559 INFO source hf_daily           -> 15 items
+2026-12-19 15:45:59,787 INFO source hackernews         -> 8 items
+2026-12-19 15:46:06,539 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-19 15:46:23,062 INFO source rss                -> 81 items
+2026-12-19 15:46:25,570 INFO source html_lists         -> 5 items
+2026-12-19 15:46:25,570 INFO source x                  -> 0 items
+2026-12-19 15:46:25,913 INFO source arxiv_search       -> 21 items
+2026-12-19 15:46:33,479 INFO source github             -> 20 items
+2026-12-19 15:46:33,481 INFO candidates: 145 (stale dropped 13, new 132)
+2026-12-19 15:47:51,375 INFO llm judged 99/99 (calls=13)
+2026-12-19 15:49:14,958 INFO run done: {"at": "2026-12-19T15:45:59+00:00", "slot": "evening", "candidates": 145, "new": 132, "stale": 13, "judged": 99, "selected": 22, "mirrored": 22, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 15, "arXiv 新论文": 21, "Hacker News": 8, "GitHub 新项目": 14, "Anthropic": 4, "OpenAI": 8, "量子位": 6, "IT之家": 10, "爱范儿": 7, "少数派": 1, "雷峰网": 11, "钛媒体": 5, "InfoQ 中文": 13, "阮一峰": 1, "Nathan Lambert": 1, "Latent Space": 4, "Stratechery": 2, "Azeem Azhar": 1, "Zvi Mowshowitz": 1, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Hugging Face Blog": 4, "Google Research": 3, "NVIDIA": 1, "Mistral": 1, "GitHub Trending": 6}, "llm": true, "translated": 0}
