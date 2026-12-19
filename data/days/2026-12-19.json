@@ -1,0 +1,1423 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "web-64dacc568130",
+   "kind": "article",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "pdf_url": "",
+   "abstract": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "authors": [],
+   "orgs": [
+    "Anthropic"
+   ],
+   "published": "2026-12-19T01:45:19Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=50960304",
+     "signal": "624 pts",
+     "metric": 624
+    },
+    {
+     "name": "Anthropic",
+     "authority": 0.9,
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "signal": "官方",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Anthropic 收紧 AI 研究安全护栏",
+   "summary_zh": "Anthropic 宣布将阻止对下一代 Opus 模型开展预训练研究，并放缓 Claude 在 LLM 研发上的能力提升速度，以控制递归自我改进风险。",
+   "highlights_zh": [
+    "Responsible Scaling Officer Sam McCandlish 亲自解释政策动因",
+    "首次明确限制预训练研究，而非仅限部署阶段",
+    "主动放缓模型在 AI 研发任务上的进步速度"
+   ],
+   "why_zh": "头部实验室首次以安全为由主动限制自身研发节奏，是行业治理风向标。",
+   "tags": [
+    "对齐与安全",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.9,
+   "score_llm": 9.0,
+   "score": 0.9,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-64dacc568130.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=50960304"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "arxiv-2612.29393",
+   "kind": "paper",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "url": "https://arxiv.org/abs/2612.29393",
+   "pdf_url": "https://arxiv.org/pdf/2612.29393",
+   "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+   "authors": [
+    "Boyang Deng",
+    "Carl Vondrick",
+    "Raja Giryes",
+    "Santhosh Kumar Ramakrishnan",
+    "Kevin Chen",
+    "Gordon Wetzstein",
+    "Philipp Krähenbühl",
+    "Vladlen Koltun"
+   ],
+   "orgs": [
+    "Apple"
+   ],
+   "published": "2026-12-17T18:51:00.000Z",
+   "sources": [
+    {
+     "name": "HF Daily Papers",
+     "authority": 0.7,
+     "url": "https://huggingface.co/papers/2612.29393",
+     "signal": "▲ 8",
+     "metric": 8
+    },
+    {
+     "name": "arXiv 新论文",
+     "authority": 0.55,
+     "url": "https://arxiv.org/abs/2612.29393",
+     "signal": "arXiv",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Flint：具身流体智能评测基准",
+   "summary_zh": "Apple 提出 Flint 基准，含 283 个第一人称 3D 物理谜题，要求 Agent 仅凭视觉推断目标并操作环境；前沿模型成功率半年内从 25.6% 升至 98.1%，超过人类 92.9%。",
+   "highlights_zh": [
+    "无特权信息，Agent 需从环境外观自行推断任务目标",
+    "前沿模型失败率六个月下降 39 倍，已超越人类平均",
+    "提供大量分析，指出具身流体智能的下一步机会"
+   ],
+   "why_zh": "新基准揭示具身推理能力正快速饱和，是评估视觉 Agent 的重要参照。",
+   "tags": [
+    "数据与评测",
+    "视觉",
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.6514,
+   "score_llm": 8.0,
+   "score": 0.7406,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/arxiv-2612.29393.pdf",
+   "mirror_kind": "pdf",
+   "links": [
+    {
+     "label": "中文全文（幻觉翻译）",
+     "url": "https://hjfy.top/arxiv/2612.29393"
+    },
+    {
+     "label": "中文解读（Cool Papers）",
+     "url": "https://papers.cool/arxiv/2612.29393"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29393"
+    },
+    {
+     "label": "arXiv PDF",
+     "url": "https://arxiv.org/pdf/2612.29393"
+    },
+    {
+     "label": "alphaXiv 讨论",
+     "url": "https://www.alphaxiv.org/abs/2612.29393"
+    },
+    {
+     "label": "HF Papers",
+     "url": "https://huggingface.co/papers/2612.29393"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/apple-aiml-research/ml-flint"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "arxiv-2612.29160",
+   "kind": "paper",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "pdf_url": "https://arxiv.org/pdf/2612.29160",
+   "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
+   "authors": [
+    "Zhixuan Liu",
+    "Ziyue Xu",
+    "Yixing Zhang",
+    "Zhuoyu Wu",
+    "Yufan Deng",
+    "Ruiyang Si",
+    "Kewei Zhang",
+    "Zhen Dong",
+    "Yuqi Su",
+    "Daquan Zhou"
+   ],
+   "orgs": [
+    "DAGroup-PKU"
+   ],
+   "published": "2026-12-17T17:08:15.000Z",
+   "sources": [
+    {
+     "name": "HF Daily Papers",
+     "authority": 0.7,
+     "url": "https://huggingface.co/papers/2612.29160",
+     "signal": "▲ 64",
+     "metric": 64
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "ESPA：消费级设备上运行万亿参数模型的个人助手",
+   "summary_zh": "ESPA 通过分块输入、跨内存层级分布权重、增量复用上下文和融合检索，让消费级设备运行 1.6T 参数模型，并保证数据沙箱隔离。",
+   "highlights_zh": [
+    "LUMI 分层专家缓存实现超出设备内存的位精确推理",
+    "Log-Structured Context 消除重复上下文处理",
+    "FusedSearch 将多轮检索合并为单次有界操作"
+   ],
+   "why_zh": "它探索了本地运行超大模型的新路径，对隐私敏感的个人助手场景有参考价值。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6296,
+   "score_llm": 8.0,
+   "score": 0.7318,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/arxiv-2612.29160.pdf",
+   "mirror_kind": "pdf",
+   "links": [
+    {
+     "label": "中文全文（幻觉翻译）",
+     "url": "https://hjfy.top/arxiv/2612.29160"
+    },
+    {
+     "label": "中文解读（Cool Papers）",
+     "url": "https://papers.cool/arxiv/2612.29160"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+     "label": "arXiv PDF",
+     "url": "https://arxiv.org/pdf/2612.29160"
+    },
+    {
+     "label": "alphaXiv 讨论",
+     "url": "https://www.alphaxiv.org/abs/2612.29160"
+    },
+    {
+     "label": "HF Papers",
+     "url": "https://huggingface.co/papers/2612.29160"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/DAGroup-PKU/ESPA"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "arxiv-2612.29238",
+   "kind": "paper",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "pdf_url": "https://arxiv.org/pdf/2612.29238",
+   "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+   "authors": [
+    "Juanxi Tian",
+    "Jiadong Hou",
+    "Xin Lin",
+    "Baiang Li",
+    "Boxue Yang",
+    "Hanqing Wang",
+    "Zhenhao Zhang",
+    "Haitian Zheng",
+    "Zhifei Zhang",
+    "Truong Nguyen",
+    "Jianfei Yang",
+    "Yeying Jin",
+    "Ming-Hsuan Yang",
+    "Felix Heide",
+    "Wei Xiong",
+    "Enze Xie",
+    "Wanhua Li"
+   ],
+   "orgs": [
+    "OpenEnvision"
+   ],
+   "published": "2026-12-17T17:43:42.000Z",
+   "sources": [
+    {
+     "name": "HF Daily Papers",
+     "authority": 0.7,
+     "url": "https://huggingface.co/papers/2612.29238",
+     "signal": "▲ 57",
+     "metric": 57
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "WorldAtlas：世界生成统一评测基准",
+   "summary_zh": "WorldAtlas 用统一协议和 5000 条规格，把视频生成、3D/4D 生成和交互式世界模型放到同一基准上比较，发现视觉质量高往往伴随控制弱、物理不合理。",
+   "highlights_zh": [
+    "覆盖 44 个模型或变体、113 次榜单运行",
+    "统一评估生成质量、时空一致性、物理合理性与可控性",
+    "新增长时重访测试，检验世界记忆"
+   ],
+   "why_zh": "它首次让不同范式的世界模型可以横向比较，是评估世界模型能力的重要参考。",
+   "tags": [
+    "多模态",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.6228,
+   "score_llm": 8.0,
+   "score": 0.7291,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/arxiv-2612.29238.pdf",
+   "mirror_kind": "pdf",
+   "links": [
+    {
+     "label": "中文全文（幻觉翻译）",
+     "url": "https://hjfy.top/arxiv/2612.29238"
+    },
+    {
+     "label": "中文解读（Cool Papers）",
+     "url": "https://papers.cool/arxiv/2612.29238"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29238"
+    },
+    {
+     "label": "arXiv PDF",
+     "url": "https://arxiv.org/pdf/2612.29238"
+    },
+    {
+     "label": "alphaXiv 讨论",
+     "url": "https://www.alphaxiv.org/abs/2612.29238"
+    },
+    {
+     "label": "HF Papers",
+     "url": "https://huggingface.co/papers/2612.29238"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/OpenEnvision/WorldAtlas"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "arxiv-2612.29408",
+   "kind": "paper",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "pdf_url": "https://arxiv.org/pdf/2612.29408",
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+   "authors": [
+    "Hanoona Rasheed",
+    "Mohammed Irfan Kurpath",
+    "Mohamed Atef Abouelhadid",
+    "Ankan Deria",
+    "Diaa Addeen Abuhani",
+    "Mazen Hany",
+    "Jaseel Muhammad",
+    "Fadillah Adamsyah Maani",
+    "Md Haider Zama",
+    "Bin Ren",
+    "Mubarak Shah",
+    "Ming-Hsuan Yang",
+    "Hisham Cholakkal",
+    "Fahad Shahbaz Khan",
+    "Salman Khan"
+   ],
+   "orgs": [
+    "Mohamed Bin Zayed University of Artificial Intelligence"
+   ],
+   "published": "2026-12-17T18:54:49.000Z",
+   "sources": [
+    {
+     "name": "HF Daily Papers",
+     "authority": 0.7,
+     "url": "https://huggingface.co/papers/2612.29408",
+     "signal": "▲ 43",
+     "metric": 43
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "AutoCV-Bench：前沿模型能否自主完成计算机视觉工程",
+   "summary_zh": "提出 46 个应用级视觉任务基准，考察前沿模型自主搭建可部署视觉系统的能力；模型平均达到人类参考水平，但排名随设定变化，委派可降 59% token 成本。",
+   "highlights_zh": [
+    "覆盖六大领域、含人类专家参考与算力预算",
+    "独立智能体与专家指导两种设定下模型排名不同",
+    "失败多源于问题建模、视觉表征与空间分解，而非选错模型族"
+   ],
+   "why_zh": "揭示前沿模型的新角色：不是替代专用视觉模型，而是自主构建更好的视觉系统。",
+   "tags": [
+    "数据与评测",
+    "智能体",
+    "视觉"
+   ],
+   "relevant": true,
+   "score_rule": 0.6063,
+   "score_llm": 8.0,
+   "score": 0.7225,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/arxiv-2612.29408.pdf",
+   "mirror_kind": "pdf",
+   "links": [
+    {
+     "label": "中文全文（幻觉翻译）",
+     "url": "https://hjfy.top/arxiv/2612.29408"
+    },
+    {
+     "label": "中文解读（Cool Papers）",
+     "url": "https://papers.cool/arxiv/2612.29408"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29408"
+    },
+    {
+     "label": "arXiv PDF",
+     "url": "https://arxiv.org/pdf/2612.29408"
+    },
+    {
+     "label": "alphaXiv 讨论",
+     "url": "https://www.alphaxiv.org/abs/2612.29408"
+    },
+    {
+     "label": "HF Papers",
+     "url": "https://huggingface.co/papers/2612.29408"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/mbzuai-oryx/autocv-bench"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-947910fc3df9",
+   "kind": "article",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "pdf_url": "",
+   "abstract": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "orgs": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-19T14:24:43+00:00",
+   "sources": [
+    {
+     "name": "Nathan Lambert",
+     "authority": 0.8,
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Ai2 研究员",
+   "title_zh": "Anthropic 的护栏正在加剧 AI 风险",
+   "summary_zh": "Ai2 研究员 Nathan Lambert 认为，Anthropic 以安全为由限制开放科学，反而会推高整体 AI 风险；安全无法由一家公司独自解决。",
+   "highlights_zh": [
+    "批评 Anthropic 对开放研究的护栏政策",
+    "主张知识共享比集中掌控更安全",
+    "呼吁安全治理走向开放协作"
+   ],
+   "why_zh": "理解头部实验室开放与安全之争的关键观点，适合关注 AI 治理的从业者。",
+   "tags": [
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 8.0,
+   "score": 0.708,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-947910fc3df9.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-1222a7e2b195",
+   "kind": "article",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "url": "https://latent.space/p/ainews-claude-conjectures/",
+   "pdf_url": "",
+   "abstract": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "authors": [
+    "swyx .ai"
+   ],
+   "orgs": [
+    "Latent Space"
+   ],
+   "published": "2026-12-18T03:39:31+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "authority": 0.75,
+     "url": "https://latent.space/p/ainews-claude-conjectures/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 工程师社区",
+   "title_zh": "Anthropic 悬赏 1 亿美元验证 AI 生成的研究假设",
+   "summary_zh": "Anthropic 从 230 万条 AI 生成的研究线索中筛出数百个假设，投入最高 1 亿美元资助外部验证，并披露四项初步实验结果。",
+   "highlights_zh": [
+    "用 AI 大规模生成研究假设，再以真金白银资助实验验证",
+    "最高 1 亿美元规模，探索 AI 辅助科研的新范式",
+    "文中提及 Anthropic 未发布的 Model 7 线索"
+   ],
+   "why_zh": "AI 从「提假设」走向「被验证」的产业化尝试，值得关注科研自动化路径。",
+   "tags": [
+    "科学AI",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 8.0,
+   "score": 0.7,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-1222a7e2b195.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://latent.space/p/ainews-claude-conjectures/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9846d6d6f7aa",
+   "kind": "article",
+   "title": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "pdf_url": "",
+   "abstract": "Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions\nREADME: # Gemini API skills A library of skills for the Gemini API, SDK and model interactions. ## About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like [thought circulation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK changes. [Skills](https://agentskills.io/) are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API. ### Performance Our evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: [Closing the knowledge gap with agent skills](https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/). ## Skills in this repo > [!IMPORTANT] > The `vertex-ai-api-dev` skill has moved to > [skills/cloud/gemini-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-api). | Skill | Description | | :--- | :--- | | [`gemini-api-dev`](skills/gemini-api-dev) | Skill for building apps with the [Gemini API](https://aistudio.google.com/docs/i",
+   "authors": [],
+   "orgs": [
+    "google-gemini"
+   ],
+   "published": "2026-12-19T15:45:59+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "signal": "★ 今日 +464 · Python",
+     "metric": 464
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Gemini API 官方 Agent Skills 库",
+   "summary_zh": "Google 开源 Gemini API 的 Skills 库，为 Agent 补充 SDK 与最佳实践上下文，官方评测称正确生成 API 代码率提升至 87%–96%。",
+   "highlights_zh": [
+    "用轻量 Skills 机制弥补模型训练截止后的知识缺口",
+    "覆盖 Gemini API、SDK 与模型/Agent 交互",
+    "官方给出 Gemini 3 Flash 87%、3.1 Pro 96% 的评测数据"
+   ],
+   "why_zh": "如果你在用 Gemini API 写 Agent，装上这套 Skills 可显著减少 API 调用写错。",
+   "tags": [
+    "智能体",
+    "代码"
+   ],
+   "relevant": true,
+   "score_rule": 0.6719,
+   "score_llm": 7.0,
+   "score": 0.6888,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-9846d6d6f7aa.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-skills"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-174d15656c2d",
+   "kind": "article",
+   "title": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "pdf_url": "",
+   "abstract": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.\nREADME: # DeskDive **Native Rust open-source desktop control for Linux, macOS, and Windows.** **Any model. One ~14–18 MB binary. Instant physical takeover and local confirmation.** Upgrading from v0.3? Read the v0.4.0 upgrade and architecture guide in Discussions . English | 简体中文 | 日本語 | 한국어 | Español | Português Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from frames, explicit `Confirm action?` gate on canvas reset, `10.74 ms` Stop ack, and `15.89 ms` Cancel ack. DeskDive gives any AI model (or existing coding agent) low-latency screen observation, pointer/keyboard control, and click-through overlays with no Electron shell and no CUDA requirement. Physical mouse or keyboard input pauses execution immediately, and risky actions wait for a local `Confirm` click that external MCP clients cannot approve or bypass. --- ## Install ### Set up with your coding agent Paste this into Claude Code, Codex, OpenCode, or Cursor (or add the skill directly with `npx skills add lymvista/DeskDive`): ```text Read https://raw.githubusercontent.com/lymvista/DeskDive/main/skills/deskdive/SKILL.md and set up DeskDive for me. Install the binary, run `deskdive doctor --json`, and register it with `deskdive connect ` without changing existing providers or environment variables. ``` ### Install directly ```sh # Linux or macOS (Linux release archives include Wayland support) curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh # From sou",
+   "authors": [],
+   "orgs": [
+    "lymvista"
+   ],
+   "published": "2026-12-19T15:45:59+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/lymvista/DeskDive",
+     "signal": "★ 3,833（新项目） · Rust",
+     "metric": 3833
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "DeskDive：17MB 的 Rust 桌面控制工具",
+   "summary_zh": "DeskDive 是一个用 Rust 编写的开源桌面控制工具，约 17MB，支持 Linux、macOS 和 Windows。它让任意模型或编码智能体以低于 6ms 的延迟观察屏幕、控制鼠标和键盘，并接入 MCP。",
+   "highlights_zh": [
+    "单个二进制文件约 14–18MB，无需 Electron 或 CUDA",
+    "物理键鼠输入会立即暂停执行，高风险操作需在本地点击确认",
+    "支持 DeepSeek、Gemini Live、Ollama 等任意模型，并可通过 stdio MCP 接入"
+   ],
+   "why_zh": "如果你在给智能体做桌面操作能力，可以用它替代 Electron 方案，获得低延迟的屏幕观察与键鼠控制。",
+   "tags": [
+    "智能体",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6306,
+   "score_llm": 7.0,
+   "score": 0.6722,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-174d15656c2d.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/lymvista/DeskDive"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-75dcf071e3ca",
+   "kind": "article",
+   "title": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "pdf_url": "",
+   "abstract": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "authors": [],
+   "orgs": [
+    "web-casa"
+   ],
+   "published": "2026-12-19T15:45:59+00:00",
+   "sources": [
+    {
+     "name": "GitHub 新项目",
+     "authority": 0.6,
+     "url": "https://github.com/web-casa/divemakeup",
+     "signal": "★ 965（新项目） · Go",
+     "metric": 965
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "divemakeup：30MB 开源实时语音助手",
+   "summary_zh": "约 30MB 的 Go 开源替代品，支持实时语音、可点击穿透的屏幕标注，默认只读，支持 BYOK 接入 Qwen、Gemini Live、OpenAI、Ollama 及 MCP。",
+   "highlights_zh": [
+    "跨 macOS/Windows/Linux 的轻量 Go 实现",
+    "实时语音 + 屏幕标注，默认只读更安全",
+    "BYOK 多模型接入并支持 MCP"
+   ],
+   "why_zh": "想自建轻量桌面语音助手并接入自有模型时，可直接用它替代闭源方案。",
+   "tags": [
+    "语音",
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.5821,
+   "score_llm": 7.0,
+   "score": 0.6528,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-75dcf071e3ca.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/web-casa/divemakeup"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-393a6323f883",
+   "kind": "article",
+   "title": "🔮 AI in science: oracle or telescope?",
+   "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+   "pdf_url": "",
+   "abstract": "Science has become harder and more expensive. AI could change that – and how we understand the world",
+   "authors": [
+    "Azeem Azhar"
+   ],
+   "orgs": [
+    "Azeem Azhar"
+   ],
+   "published": "2026-12-19T11:21:42+00:00",
+   "sources": [
+    {
+     "name": "Azeem Azhar",
+     "authority": 0.8,
+     "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Exponential View 创始人",
+   "title_zh": "AI 在科学中：神谕还是望远镜？",
+   "summary_zh": "Azeem Azhar 认为科研正变得愈发昂贵低效，AI 可能改变这一局面，并重塑人类理解世界的方式。",
+   "highlights_zh": [
+    "指出科学研究成本与难度持续上升",
+    "讨论 AI 作为「神谕」与「望远镜」两种角色",
+    "关注 AI 对科学认知方式的长期影响"
+   ],
+   "why_zh": "从科学方法论角度思考 AI 价值的深度观点。",
+   "tags": [
+    "科学AI"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-393a6323f883.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.exponentialview.co/p/fourth-era-science-ai"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e57b2e21bb84",
+   "kind": "article",
+   "title": "基座模型时代，地平线筑起技术底座",
+   "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+   "pdf_url": "",
+   "abstract": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。 但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？ 12月18日至19日，地平线在深圳举办“2026技术生态大会“，发布下一代HSD基座模型的技术进展、第四代BPU黎曼架构，首次亮相面向L4级自动驾驶的征程7P计算平台，并公布舱驾融合芯片星空6P的最新量产进展。 过去一年，地平线HSD的城区平均关键接管里程（MPCI）提升了6倍。此次大会上，地平线为下一代HSD基座模型提出了一个更具挑战性的目标：下一代HSD达到1200公里。 从百公里接管迈向千公里接管，背后涉及模型训练、计算架构、车端部署乃至产业分工的一系列变化。而作为一家服务中国车企的Tier 2，地平线在这些底层技术上的突破，有望进一步加快整个智驾产业的技术演进。 在智驾大模型驱动行业发展的新阶段，地平线正在成为中国智驾的底座。 智驾大模型的千公里挑战 从特斯拉FSD到小鹏第二代VLA，随着各家智驾系统的功能逐渐趋同，过去以覆盖范围衡量智驾能力的方式，已经难以明显体现不同系统的差距。 今年，地平线创始人兼CEO余凯在公开场合地平线创始人兼CEO提及MPCI（平均关键接管里程）。在其看来，智驾从可用、好用到爱用，分别对应100公里、1000公里和10000公里的MPCI。 公开资料显示，特斯拉FSD V14.2.2.3在城区道路上的平均关键接管里程已超过2000公里。地平线也在向这一门槛迈进。 今年9月地平线发布HSD 2.1，车端模型参数达到18亿，较初代的约10亿进一步扩大。据余凯透露，目前地平线自身评测的城区MPCI已达到两三百公里，部分车企的评测结果甚至超过600公里。 随着全场景功能逐渐完善，HSD也将从追求功能覆盖的“功能Scaling”阶段，迈向追求模型基础能力提升的“能力Scaling”阶段。 然而，智驾模型的能力越强，进一步提升其能力的难度可能就越大。 假设一套智驾系统的MPCI为100公里，通过1万公里的道路测试，平均可以发现100次关键接管。而当MPCI提高至1000公里后，相同的测试里程只能发现10次关键接管。于是，长尾问题的发现和验证成本抬升。 然而智驾能力必须不断提升，车企不得不扩大模型规模、增加云端算力、升级车端芯片，进一步增加研发成本。 今年3月，理想汽车在财报电话会上透露，预计2026年研发费用约为120亿元，其中AI相关项目占一半，涉及自研芯片、算力、自动驾驶系统等领域。今年前三季度，小鹏汽车的整体研发投入也已达到86.7亿元，同比增长31%。 但与不断增长的研发投入形成反差的是，中国汽车市场的价格竞争愈发激烈，消费者已经习惯以越来越低的价格获得高阶智驾功能。 今年11月，小鹏汽车宣布计划于2027年第二季度面向全球新购车用户推出智驾订阅服务，引发了有关智驾是否应该额外收费的讨论。 一边是越来越高的研发门槛，另一边是不断下降的高阶智驾价格门槛。智驾大模型时代的一大难题，是改变过去“大力出奇迹”的观念，不再一昧靠高成本推动技术进步。 围绕这一问题，地平线下一代HSD基座模型",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-19T13:33:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "基座模型时代，地平线筑起智驾技术底座",
+   "summary_zh": "地平线发布下一代 HSD 基座模型与征程 7P 平台，提出城区接管里程从百公里迈向千公里目标，并剖析智驾模型 scaling 的成本与长尾难题。",
+   "highlights_zh": [
+    "HSD 城区 MPCI 一年提升 6 倍，目标 1200 公里",
+    "车端模型参数从约 10 亿增至 18 亿",
+    "长尾验证成本抬升，车企研发投入高企"
+   ],
+   "why_zh": "智驾大模型从功能覆盖转向能力 scaling 的行业拐点分析。",
+   "tags": [
+    "大模型",
+    "机器人",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-e57b2e21bb84.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "arxiv-2612.29444",
+   "kind": "paper",
+   "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+   "url": "https://arxiv.org/abs/2612.29444",
+   "pdf_url": "https://arxiv.org/pdf/2612.29444",
+   "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.",
+   "authors": [
+    "Umair Nawaz",
+    "Ufaq Khan",
+    "Abdelrahman M. Shaker",
+    "Muhammad Haris Khan",
+    "Salman Khan",
+    "Fahad Shahbaz Khan"
+   ],
+   "orgs": [],
+   "published": "2026-12-17T18:59:57Z",
+   "sources": [
+    {
+     "name": "arXiv 新论文",
+     "authority": 0.55,
+     "url": "https://arxiv.org/abs/2612.29444",
+     "signal": "arXiv",
+     "metric": 0.0
+    }
+   ],
+   "category": "论文",
+   "lang": "en",
+   "who": "",
+   "title_zh": "DARC：让视频世界模型在边缘设备上加速",
+   "summary_zh": "提出免训练的 DARC 缓存控制器，用每次真实评估同时做锚点与误差反馈，在 Jetson 等边缘设备上实现 2.4-3.0 倍端到端加速、能耗降 59-70%，质量接近原始模型。",
+   "highlights_zh": [
+    "免训练、不改采样调度与求解器，可直接套用现有视频世界模型",
+    "路由信号与复用误差的 Spearman 相关达 0.95，远超此前缓存方法",
+    "覆盖四个世界模型家族、七个基准，五类 GPU 平台最高 3.8 倍加速"
+   ],
+   "why_zh": "边缘部署视频世界模型时，这是可直接落地的推理加速方案。",
+   "tags": [
+    "效率与系统",
+    "多模态"
+   ],
+   "relevant": true,
+   "score_rule": 0.32,
+   "score_llm": 7.0,
+   "score": 0.548,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/arxiv-2612.29444.pdf",
+   "mirror_kind": "pdf",
+   "links": [
+    {
+     "label": "中文全文（幻觉翻译）",
+     "url": "https://hjfy.top/arxiv/2612.29444"
+    },
+    {
+     "label": "中文解读（Cool Papers）",
+     "url": "https://papers.cool/arxiv/2612.29444"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29444"
+    },
+    {
+     "label": "arXiv PDF",
+     "url": "https://arxiv.org/pdf/2612.29444"
+    },
+    {
+     "label": "alphaXiv 讨论",
+     "url": "https://www.alphaxiv.org/abs/2612.29444"
+    },
+    {
+     "label": "HF Papers",
+     "url": "https://huggingface.co/papers/2612.29444"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-394fa7cb902f",
+   "kind": "article",
+   "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+   "url": "https://www.qbitai.com/2026/12/517873.html",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [
+    "衡宇"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-18T09:38:37+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517873.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "两位Meta华人研究员创业，机器人弹奏《献给爱丽丝》",
+   "summary_zh": "两位前Meta华人研究员创办仿真RSI方向公司，展示机器人弹奏《献给爱丽丝》的视频获上万点赞。",
+   "highlights_zh": [
+    "团队背景为Meta仿真方向研究员",
+    "展示机器人精细动作与音乐演奏能力",
+    "摘要缺失，细节需核实"
+   ],
+   "why_zh": "机器人+仿真创业新动向，但信息量偏少，属早期报道。",
+   "tags": [
+    "机器人",
+    "强化学习"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 6.0,
+   "score": 0.536,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-394fa7cb902f.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517873.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-7a7690f841b0",
+   "kind": "article",
+   "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+   "url": "https://www.qbitai.com/2026/12/517864.html",
+   "pdf_url": "",
+   "abstract": "还是算力的问题",
+   "authors": [
+    "听雨"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-18T09:32:41+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517864.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "谷歌Jeff Dean离职内幕曝光，布林重新掌权",
+   "summary_zh": "报道称谷歌Jeff Dean离职内幕与算力分配问题有关，谢尔盖·布林重新掌权。",
+   "highlights_zh": [
+    "涉及谷歌AI核心人物变动",
+    "归因指向算力资源分配",
+    "八卦性质报道，需谨慎对待"
+   ],
+   "why_zh": "头部公司人事变动值得关注，但内容偏八卦、可信度待验证。",
+   "tags": [
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 6.0,
+   "score": 0.536,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-7a7690f841b0.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517864.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-5af5d0e6a544",
+   "kind": "article",
+   "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+   "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+   "pdf_url": "",
+   "abstract": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWorld开源模型框架。从智能驾驶的规模化普及，到面向物理AI计算底座的前瞻布局，余凯进一步阐明了地平线的发展方向：以产品技术筑牢根基，以开放协同拓宽征途，地平线将持续携手全球产业伙伴，把物理AI的技术蓝图，铺展为真实世界的规模化图景，共赴智能时代的新远征。 星空6P量产启程，征程与HSD持续攀高，地平线生态已成为中国最大智驾生态 演讲开篇，余凯直面当下汽车产业周期起伏、供应链震荡等多重现实变局，阐释了地平线从产品技术到生态模式的破局思路，他坦言： “企业的经营，永远不能避免黑天鹅和灰犀牛，但这不是我们停止前进的理由。地平线正以丰富的产品矩阵与灵活的商业模式，铸就高韧性的供应链能力。” 星空芯片量产提速，高端市场持续突破。星空6P首发量产搭载于奇瑞风云T9L，后续还将陆续落地中国、德国豪华品牌旗舰车型、中国领先新能源品牌主流车型。星空6P单颗芯片即可满足舱驾一体、纯智驾、纯智舱三种用途，并可实现技术降本：舱驾一体方案中，DDR用量减少30%，单车成本节省约500美元；独立智驾方案中，DDR用量减少25%，单车成本节省约200美元，是车企兼顾舱驾融合体验与成本控制的新选择。 征程芯片出货持续走高，构筑规模底座。地平线车规芯片累计出货量已突破1700万套，覆盖超40个汽车品牌、近500款车型，赋能超1000万车主。从一颗芯片出发，地平线持续与产业伙伴推动中国智驾规模化发展，逐步构建起覆盖智驾产业链的协作网络，发展成为中国智驾领域规模最大的开放生态。 HSD商业落地迎来加速期，释放增长势能。过去一年，HSD持续推动高阶智驾规模化落地，携手大众、长城等合作伙伴，将城区辅助驾驶带入10万元级市场，商业化进程持续提速；HSD Together合作车型也同步开启交付。 具身智能底座规模渐成，打开物理AI新价值曲线。在机器人领域，地瓜机器人芯片累计出货量突破1000万，成为机器人计算生态基座，覆盖下游100多个机器人品类。凭借超70%的客户覆盖率，地瓜旭日S系列已成为具身智能领域首选。此外，地瓜机器人还拥有25万全球开发者，覆盖42个国家与地区，为具身产业持续培育创新力量。 从星空6P推动舱驾融合与技术降本，到征程家族支撑智驾规模化普及，再到HSD与地瓜机器人生态持续壮大，地平线用产品、生态、场景的全维布局沉淀出穿越周期的高韧性，构建多条增长曲线，更将技术能力从智能汽车拓展至更加广阔的物理世界。 征程7P搭载两大原生IP及原生SoC架构，打造迈向L4自动驾驶的超级计算平台 当下，智驾普惠打开了规模化空间，高阶自动驾驶也正加速演进。面向L4时代，行业需求早已不止于算力提升，视觉处理效",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-19T06:45:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "地平线技术生态大会：发布物理 AI 多项进展",
+   "summary_zh": "地平线发布星空 6P 量产、征程 7P、HSD 下一代基座模型与 HoloWorld 开源框架，并公布芯片出货与生态规模数据。",
+   "highlights_zh": [
+    "星空 6P 舱驾一体量产，单车省约 500 美元",
+    "车规芯片累计出货超 1700 万套",
+    "地瓜机器人芯片出货破 1000 万"
+   ],
+   "why_zh": "了解地平线物理 AI 布局与量产节奏的官方口径。",
+   "tags": [
+    "机器人",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 6.0,
+   "score": 0.512,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-5af5d0e6a544.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-4bd47703c42f",
+   "kind": "article",
+   "title": "对话陈安妮：搞破产了都要做仿生Agent",
+   "url": "https://www.qbitai.com/2026/12/517876.html",
+   "pdf_url": "",
+   "abstract": "Livo要做仿生大脑。",
+   "authors": [
+    "程浅"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-18T09:38:27+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/517876.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "对话陈安妮：破产也要做仿生Agent",
+   "summary_zh": "陈安妮谈Livo要做「仿生大脑」式Agent，称即使破产也要坚持这一方向。",
+   "highlights_zh": [
+    "提出仿生Agent/仿生大脑概念",
+    "创业访谈，观点性强于信息量",
+    "缺乏可验证的技术细节"
+   ],
+   "why_zh": "可了解Agent创业者的叙事方向，但实质信息有限。",
+   "tags": [
+    "智能体"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 5.0,
+   "score": 0.476,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-4bd47703c42f.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/517876.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-f49f5e0472e2",
+   "kind": "article",
+   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+   "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+   "pdf_url": "",
+   "abstract": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "authors": [
+    "山宗"
+   ],
+   "orgs": [
+    "爱范儿"
+   ],
+   "published": "2026-12-19T01:49:53+00:00",
+   "sources": [
+    {
+     "name": "爱范儿",
+     "authority": 0.7,
+     "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "ChatGPT 语音通话大升级，并剧透 OpenAI 首款硬件",
+   "summary_zh": "ChatGPT 语音通话功能升级，支持更自然的实时交互，文中还透露了 OpenAI 首款硬件产品的线索。",
+   "highlights_zh": [
+    "语音交互能力升级，向「有眼睛和耳朵」的助手演进",
+    "暗示 OpenAI 硬件形态可能不依赖屏幕",
+    "面向普通用户的产品体验更新"
+   ],
+   "why_zh": "OpenAI 硬件方向的首批公开线索，产品侧从业者可关注。",
+   "tags": [
+    "语音",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 5.0,
+   "score": 0.452,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-f49f5e0472e2.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-648aefd221e6",
+   "kind": "article",
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+   "pdf_url": "",
+   "abstract": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "authors": [
+    "山宗"
+   ],
+   "orgs": [
+    "爱范儿"
+   ],
+   "published": "2026-12-19T00:50:02+00:00",
+   "sources": [
+    {
+     "name": "爱范儿",
+     "authority": 0.7,
+     "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "Gemini 再上新模型，人人可用刷新性价比线",
+   "summary_zh": "Google 推出面向所有人可用的新 Gemini 模型，主打速度与价格，能力维持在够用水平之上。",
+   "highlights_zh": [
+    "新模型开放给所有用户使用",
+    "竞争焦点转向速度与价格而非极限能力",
+    "反映模型厂商的性价比军备竞赛"
+   ],
+   "why_zh": "模型定价与速度竞争的最新样本，可观察市场分层策略。",
+   "tags": [
+    "大模型",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 5.0,
+   "score": 0.452,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-648aefd221e6.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-d70d4332ac33",
+   "kind": "article",
+   "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+   "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+   "pdf_url": "",
+   "abstract": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。 继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。 舱驾同芯开启“中央计算”时代，地平线星空构筑整车“最强大脑” 长期以来，智驾与智舱分别由不同的计算平台支撑，硬件分立不仅推高了成本，也使跨域任务协同面临诸多限制。依托中国首款舱驾融合整车智能体芯片地平线星空6P，全新风云T9L得以构建统一的中央计算底座，让智能汽车首次拥有一体化的“最强大脑”，为整车智能体落地奠定坚实基础。 作为“科技新物种”，地平线星空6P打破了传统的分立式架构，可同时支持座舱数字AI与高阶辅助驾驶大模型的部署，推动整车计算从分立域控迈入“中央计算”时代。这一架构变革不仅大幅降低了单车综合成本，更显著缩短了研发交付周期，为整车智能的规模化应用提供底层支撑。 在架构创新的同时，地平线始终坚守安全底线。为破解舱驾融合的安全隔离难题，地平线首创城堡（Fortress）安全物理隔离架构，实现座舱域与智驾域的物理隔离和独立运行。其智驾域达到ASIL-D功能安全最高等级，在大幅提升系统集成度的同时，牢牢守住辅助驾驶的安全边界。 软件贯通舱驾全场景，咖咖虾成为整车“统一灵魂” 在强大的硬件计算底座之上，地平线进一步在软件层面实现了舱驾一体，将底层技术转化为用户可感知的体验。全新风云T9L不仅搭载HSD全场景辅助驾驶系统，更引入咖咖虾整车智能体操作系统，彻底告别传统智驾与智舱分离的割裂感。 作为端到端的行业标杆，地平线HSD在驾驶博弈中收放自如、泊车场景下游刃有余，并在安全维度具备全目标、全天候、全场景的主动避险能力。 咖咖虾则落地了“任务即服务”的智能交互范式。用户只需下达自然语言指令，即可通过整车智能系统对智驾与智舱进行并行调度，让汽车真正成为“有性格、记性好、会得多”的整车智能体，带来默契从容的出行感受。 依托舱驾融合带来的效率提升与成本重构，全新风云T9L将在15万级主流SUV市场，带来媲美50万级车型的越级智能化表现，让丝滑贯通的全场景整车智能体验走进千家万户。 定义整车智能体量产新范式，地平线与奇瑞共同开启新征程 此次首发，不仅是地平线舱驾融合方案落地的重要里程碑，也是奇瑞与地平线合作推动前沿技术规模化的最新成果。自2026年4月地平线发布星空芯片与咖咖虾操作系统以来，双方仅用8个月便推动该方案从技术发布迈入量产上车，打破舱驾边界，用中国芯片与软件共同定义下一代整车智能能力，也让“整车智能体”真正从行业概念转化为可复制的量产标杆。 以全新风云T9L为首发标杆车型，星空6P及咖咖虾将加速规模化量产节奏，陆续落地更多车型。依托统一架构带来的技术与成本优势，地平线将助力合作伙伴高效构建整车智能体核心能力，推动舱驾融合方案从量产突破迈向规模普及，让前沿技术从少数人的“不寻常”成为大多数人的日常。 雷峰网 雷峰网",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-19T06:37:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "地平线星空 6P 与咖咖虾量产，风云 T9L 首搭",
+   "summary_zh": "奇瑞风云 T9L 成为首款量产搭载地平线星空 6P 舱驾融合芯片与咖咖虾整车智能体操作系统的车型。",
+   "highlights_zh": [
+    "舱驾融合芯片首次量产上车",
+    "城堡安全物理隔离架构，智驾域达 ASIL-D",
+    "15 万级 SUV 主打整车智能体体验"
+   ],
+   "why_zh": "舱驾融合方案落地的标志性事件，偏厂商通稿。",
+   "tags": [
+    "产品与行业",
+    "机器人"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 5.0,
+   "score": 0.452,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-d70d4332ac33.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-0643d539becc",
+   "kind": "article",
+   "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+   "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+   "pdf_url": "",
+   "abstract": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWorld开源模型框架。从智能驾驶的规模化普及，到面向物理AI计算底座的前瞻布局，余凯进一步阐明了地平线的发展方向：以产品技术筑牢根基，以开放协同拓宽征途，地平线将持续携手全球产业伙伴，把物理AI的技术蓝图，铺展为真实世界的规模化图景，共赴智能时代的新远征。 星空6P量产启程，征程与HSD持续攀高，地平线生态已成为中国最大智驾生态 演讲开篇，余凯直面当下汽车产业周期起伏、供应链震荡等多重现实变局，阐释了地平线从产品技术到生态模式的破局思路，他坦言： “企业的经营，永远不能避免黑天鹅和灰犀牛，但这不是我们停止前进的理由。地平线正以丰富的产品矩阵与灵活的商业模式，铸就高韧性的供应链能力。” 星空芯片量产提速，高端市场持续突破。星空6P首发量产搭载于奇瑞风云T9L，后续还将陆续落地中国、德国豪华品牌旗舰车型、中国领先新能源品牌主流车型。星空6P单颗芯片即可满足舱驾一体、纯智驾、纯智舱三种用途，并可实现技术降本：舱驾一体方案中，DDR用量减少30%，单车成本节省约500美元；独立智驾方案中，DDR用量减少25%，单车成本节省约200美元，是车企兼顾舱驾融合体验与成本控制的新选择。 征程芯片出货持续走高，构筑规模底座。地平线车规芯片累计出货量已突破1700万套，覆盖超40个汽车品牌、近500款车型，赋能超1000万车主。从一颗芯片出发，地平线持续与产业伙伴推动中国智驾规模化发展，逐步构建起覆盖智驾产业链的协作网络，发展成为中国智驾领域规模最大的开放生态。 HSD商业落地迎来加速期，释放增长势能。过去一年，HSD持续推动高阶智驾规模化落地，携手大众、长城等合作伙伴，将城区辅助驾驶带入10万元级市场，商业化进程持续提速；HSD Together合作车型也同步开启交付。 具身智能底座规模渐成，打开物理AI新价值曲线。在机器人领域，地瓜机器人芯片累计出货量突破1000万，成为机器人计算生态基座，覆盖下游100多个机器人品类。凭借超70%的客户覆盖率，地瓜旭日S系列已成为具身智能领域首选。此外，地瓜机器人还拥有25万全球开发者，覆盖42个国家与地区，为具身产业持续培育创新力量。 从星空6P推动舱驾融合与技术降本，到征程家族支撑智驾规模化普及，再到HSD与地瓜机器人生态持续壮大，地平线用产品、生态、场景的全维布局沉淀出穿越周期的高韧性，构建多条增长曲线，更将技术能力从智能汽车拓展至更加广阔的物理世界。 征程7P搭载两大原生IP及原生SoC架构，打造迈向L4自动驾驶的超级计算平台 当下，智驾普惠打开了规模化空间，高阶自动驾驶也正加速演进。面向L4时代，行业需求早已不止于算力提升，视觉处理效",
+   "authors": [],
+   "orgs": [
+    "雷峰网"
+   ],
+   "published": "2026-12-19T02:09:00+00:00",
+   "sources": [
+    {
+     "name": "雷峰网",
+     "authority": 0.7,
+     "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "地平线公布最新技术进展，共赴物理 AI 新征程",
+   "summary_zh": "与 web-5af5d0e6a544 内容基本重复，为地平线技术生态大会通稿的另一版本。",
+   "highlights_zh": [
+    "星空 6P 与咖咖虾量产上车",
+    "征程 7P 面向 L4 自动驾驶",
+    "HoloWorld 具身智能开源框架"
+   ],
+   "why_zh": "与同批另一篇重复，择一阅读即可。",
+   "tags": [
+    "机器人",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 5.0,
+   "score": 0.452,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-0643d539becc.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-5f6cb7d56ab1",
+   "kind": "article",
+   "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+   "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+   "pdf_url": "",
+   "abstract": "在 Agent 时代守护人的意义 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "authors": [
+    "爱范儿"
+   ],
+   "orgs": [
+    "爱范儿"
+   ],
+   "published": "2026-12-18T12:16:11+00:00",
+   "sources": [
+    {
+     "name": "爱范儿",
+     "authority": 0.7,
+     "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "AI 助理帮我们做了很多，我们更自由了吗？",
+   "summary_zh": "爱范儿年度对话讨论 Agent 时代人的意义与自由问题，偏观点与人文讨论，缺少具体信息增量。",
+   "highlights_zh": [
+    "围绕 Agent 时代人的角色展开讨论",
+    "属于年度榜单配套的对话内容",
+    "观点性为主，无具体产品或数据"
+   ],
+   "why_zh": "人文视角的行业讨论，信息增量有限，可略读。",
+   "tags": [
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 4.0,
+   "score": 0.392,
+   "date": "2026-12-19",
+   "slot": "evening",
+   "selected_at": "2026-12-19T15:45:59+00:00",
+   "mirror_pdf": "pdf/web-5f6cb7d56ab1.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "mt": false
+  }
+ ],
+ "brief": [
+  {
+   "trend": "安全叙事正从技术护栏转向开放科学之争，头部实验室的自我限制开始被质疑为风险放大器",
+   "why": "Anthropic 限制 Opus 预训练研究，同时 Ai2 研究员公开批评此举推高整体风险，安全治理路径出现分歧",
+   "refs": [
+    "web-64dacc568130",
+    "web-947910fc3df9"
+   ]
+  },
+  {
+   "trend": "评测基准正从单点能力转向统一协议下的系统级比较，暴露质量与可控性的结构性矛盾",
+   "why": "WorldAtlas 统一视频/3D/交互世界模型评测，发现视觉质量高常伴随控制弱与物理不合理",
+   "refs": [
+    "arxiv-2612.29238",
+    "arxiv-2612.29393"
+   ]
+  },
+  {
+   "trend": "万亿参数模型开始下沉到消费级设备，端侧部署从压缩路线转向内存层级分布与上下文复用",
+   "why": "ESPA 通过分块输入、跨内存层级分布权重与增量复用，在消费级设备运行 1.6T 参数模型",
+   "refs": [
+    "arxiv-2612.29160"
+   ]
+  },
+  {
+   "trend": "Agent 能力评测正从问答转向自主完成工程交付，委派与成本效率成为新的竞争维度",
+   "why": "AutoCV-Bench 考察自主搭建可部署视觉系统，模型达人类参考水平且委派可降 59% token 成本",
+   "refs": [
+    "arxiv-2612.29408"
+   ]
+  },
+  {
+   "trend": "物理 AI 与智驾基座模型进入量产竞速，长尾与 scaling 成本成为落地瓶颈",
+   "why": "地平线发布 HSD 基座模型与征程 7P，提出城区接管里程从百公里迈向千公里目标",
+   "refs": [
+    "web-e57b2e21bb84",
+    "web-5af5d0e6a544",
+    "web-d70d4332ac33"
+   ]
+  }
+ ]
+}

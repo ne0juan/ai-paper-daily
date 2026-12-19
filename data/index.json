@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T22:15:46+00:00",
+ "updated": "2026-12-19T15:45:59+00:00",
  "days": [
+  {
+   "date": "2026-12-19",
+   "count": 22,
+   "slots": {
+    "evening": 22
+   }
+  },
   {
    "date": "2026-12-15",
    "count": 21,
@@ -574,46 +581,50 @@
    }
   }
  ],
- "total": 3387,
+ "total": 3409,
  "last_run": {
-  "at": "2026-12-14T22:15:46+00:00",
-  "slot": "morning",
-  "candidates": 121,
-  "new": 99,
-  "stale": 20,
-  "judged": 80,
-  "selected": 21,
-  "mirrored": 18,
+  "at": "2026-12-19T15:45:59+00:00",
+  "slot": "evening",
+  "candidates": 145,
+  "new": 132,
+  "stale": 13,
+  "judged": 99,
+  "selected": 22,
+  "mirrored": 22,
   "by_category": {
    "资讯": 11,
-   "项目": 3,
+   "技术": 4,
    "观点": 3,
-   "技术": 4
+   "项目": 3,
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 13,
-   "Hacker News": 4,
-   "OpenAI": 4,
-   "量子位": 10,
-   "极客公园": 5,
-   "IT之家": 20,
-   "爱范儿": 8,
+   "HF Daily Papers": 15,
+   "arXiv 新论文": 21,
+   "Hacker News": 8,
+   "GitHub 新项目": 14,
+   "Anthropic": 4,
+   "OpenAI": 8,
+   "量子位": 6,
+   "IT之家": 10,
+   "爱范儿": 7,
    "少数派": 1,
-   "雷峰网": 10,
+   "雷峰网": 11,
    "钛媒体": 5,
-   "InfoQ 中文": 10,
-   "Simon Willison": 1,
+   "InfoQ 中文": 13,
+   "阮一峰": 1,
    "Nathan Lambert": 1,
-   "Stratechery": 1,
-   "Azeem Azhar": 2,
-   "Tomasz Tunguz": 1,
-   "Zvi Mowshowitz": 2,
-   "Dean Ball": 1,
-   "Hugging Face Blog": 1,
+   "Latent Space": 4,
+   "Stratechery": 2,
+   "Azeem Azhar": 1,
+   "Zvi Mowshowitz": 1,
+   "Timothy B. Lee": 1,
+   "Sebastian Raschka": 1,
+   "Hugging Face Blog": 4,
+   "Google Research": 3,
    "NVIDIA": 1,
-   "Anthropic": 1,
-   "GitHub Trending": 8,
-   "GitHub 新项目": 12
+   "Mistral": 1,
+   "GitHub Trending": 6
   },
   "llm": true,
   "translated": 0
