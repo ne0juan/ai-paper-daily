@@ -1,12 +1,11 @@
-2026-12-19 04:06:18,678 INFO source hf_daily           -> 14 items
-2026-12-19 04:06:19,027 INFO source hackernews         -> 8 items
-2026-12-19 04:06:24,851 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-19 04:06:44,818 INFO source rss                -> 105 items
-2026-12-19 04:06:47,935 INFO source html_lists         -> 5 items
-2026-12-19 04:06:47,935 INFO source x                  -> 0 items
-2026-12-19 04:07:16,776 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-19 04:07:24,698 INFO source github             -> 20 items
-2026-12-19 04:08:52,162 WARNING arxiv enrich failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
-2026-12-19 04:08:52,164 INFO candidates: 149 (stale dropped 37, new 112)
-2026-12-19 04:09:52,651 INFO llm judged 80/80 (calls=10)
-2026-12-19 04:11:31,677 INFO run done: {"at": "2026-12-19T04:06:18+00:00", "slot": "noon", "candidates": 149, "new": 112, "stale": 37, "judged": 80, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "项目": 3, "观点": 3}, "by_source": {"HF Daily Papers": 14, "Hacker News": 8, "GitHub 新项目": 11, "Hamel Husain": 1, "OpenAI": 8, "量子位": 10, "IT之家": 16, "爱范儿": 10, "少数派": 2, "雷峰网": 15, "钛媒体": 7, "InfoQ 中文": 13, "阮一峰": 1, "Latent Space": 6, "Stratechery": 3, "SemiAnalysis": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Hugging Face Blog": 4, "Google Research": 3, "METR": 1, "NVIDIA": 1, "Anthropic": 4, "Mistral": 1, "GitHub Trending": 9}, "llm": true, "translated": 0}
+2026-12-19 10:36:47,176 INFO source hf_daily           -> 14 items
+2026-12-19 10:36:47,521 INFO source hackernews         -> 9 items
+2026-12-19 10:36:51,892 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-19 10:37:11,554 INFO source rss                -> 93 items
+2026-12-19 10:37:14,866 INFO source html_lists         -> 5 items
+2026-12-19 10:37:14,866 INFO source x                  -> 0 items
+2026-12-19 10:37:15,417 INFO source arxiv_search       -> 56 items
+2026-12-19 10:37:24,026 INFO source github             -> 20 items
+2026-12-19 10:37:24,027 INFO candidates: 192 (stale dropped 58, new 134)
+2026-12-19 10:38:39,158 INFO llm judged 100/100 (calls=13)
+2026-12-19 10:39:14,600 INFO run done: {"at": "2026-12-19T10:36:46+00:00", "slot": "evening", "candidates": 192, "new": 134, "stale": 58, "judged": 100, "selected": 22, "mirrored": 22, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 14, "arXiv 新论文": 56, "Hacker News": 9, "GitHub 新项目": 12, "Anthropic": 4, "OpenAI": 8, "量子位": 9, "IT之家": 15, "爱范儿": 8, "少数派": 1, "雷峰网": 12, "钛媒体": 5, "InfoQ 中文": 13, "阮一峰": 1, "Latent Space": 6, "Stratechery": 3, "SemiAnalysis": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Hugging Face Blog": 4, "Google Research": 3, "NVIDIA": 1, "Mistral": 1, "GitHub Trending": 8}, "llm": true, "translated": 0}
