@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T16:41:04+00:00",
+ "updated": "2026-12-19T04:06:18+00:00",
  "days": [
   {
    "date": "2026-12-19",
-   "count": 22,
+   "count": 21,
    "slots": {
-    "morning": 22
+    "noon": 21
    }
   },
   {
@@ -581,51 +581,48 @@
    }
   }
  ],
- "total": 3409,
+ "total": 3408,
  "last_run": {
-  "at": "2026-12-18T16:41:04+00:00",
-  "slot": "morning",
-  "candidates": 208,
-  "new": 103,
-  "stale": 105,
-  "judged": 100,
-  "selected": 22,
+  "at": "2026-12-19T04:06:18+00:00",
+  "slot": "noon",
+  "candidates": 149,
+  "new": 112,
+  "stale": 37,
+  "judged": 80,
+  "selected": 21,
   "mirrored": 20,
   "by_category": {
-   "技术": 4,
-   "论文": 1,
    "资讯": 11,
+   "技术": 4,
    "项目": 3,
    "观点": 3
   },
   "by_source": {
-   "HF Daily Papers": 24,
-   "arXiv 新论文": 60,
+   "HF Daily Papers": 14,
    "Hacker News": 8,
-   "Mistral": 1,
+   "GitHub 新项目": 11,
    "Hamel Husain": 1,
+   "OpenAI": 8,
    "量子位": 10,
-   "IT之家": 13,
-   "爱范儿": 11,
-   "少数派": 3,
+   "IT之家": 16,
+   "爱范儿": 10,
+   "少数派": 2,
    "雷峰网": 15,
-   "钛媒体": 4,
-   "InfoQ 中文": 14,
+   "钛媒体": 7,
+   "InfoQ 中文": 13,
    "阮一峰": 1,
    "Latent Space": 6,
-   "Stratechery": 2,
+   "Stratechery": 3,
    "SemiAnalysis": 1,
-   "Tomasz Tunguz": 1,
-   "Zvi Mowshowitz": 1,
-   "科学空间": 1,
-   "Hugging Face Blog": 6,
-   "Google Research": 1,
-   "OpenAI": 3,
-   "Google DeepMind": 1,
+   "Zvi Mowshowitz": 2,
+   "Timothy B. Lee": 1,
+   "Hugging Face Blog": 4,
+   "Google Research": 3,
+   "METR": 1,
    "NVIDIA": 1,
-   "Anthropic": 3,
-   "GitHub Trending": 9,
-   "GitHub 新项目": 11
+   "Anthropic": 4,
+   "Mistral": 1,
+   "GitHub Trending": 9
   },
   "llm": true,
   "translated": 0
