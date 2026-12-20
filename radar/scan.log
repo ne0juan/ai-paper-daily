@@ -1,11 +1,13 @@
-2026-12-20 03:53:18,735 INFO source hf_daily           -> 0 items
-2026-12-20 03:53:19,070 INFO source hackernews         -> 8 items
-2026-12-20 03:53:23,846 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-20 03:53:43,352 INFO source rss                -> 66 items
-2026-12-20 03:53:45,144 INFO source html_lists         -> 0 items
-2026-12-20 03:53:45,144 INFO source x                  -> 0 items
-2026-12-20 03:54:43,010 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-20 03:54:50,567 INFO source github             -> 20 items
-2026-12-20 03:54:50,568 INFO candidates: 93 (stale dropped 21, new 60)
-2026-12-20 03:55:40,101 INFO llm judged 60/60 (calls=8)
-2026-12-20 03:58:09,274 INFO run done: {"at": "2026-12-20T03:53:18+00:00", "slot": "noon", "candidates": 93, "new": 60, "stale": 21, "judged": 60, "selected": 21, "mirrored": 19, "by_category": {"项目": 3, "资讯": 11, "技术": 4, "观点": 3}, "by_source": {"Hacker News": 8, "GitHub 新项目": 16, "量子位": 10, "IT之家": 10, "爱范儿": 5, "雷峰网": 10, "钛媒体": 5, "InfoQ 中文": 7, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 2, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Hugging Face Blog": 1, "Google Research": 3, "METR": 1, "OpenAI": 3, "GitHub Trending": 4}, "llm": true, "translated": 0}
+2026-12-20 10:42:21,068 INFO source hf_daily           -> 0 items
+2026-12-20 10:42:21,290 INFO source hackernews         -> 8 items
+2026-12-20 10:42:25,538 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-20 10:42:45,262 INFO source rss                -> 69 items
+2026-12-20 10:42:46,614 INFO source html_lists         -> 0 items
+2026-12-20 10:42:46,614 INFO source x                  -> 0 items
+2026-12-20 10:42:46,922 INFO source arxiv_search       -> 0 items
+2026-12-20 10:42:53,138 INFO source github             -> 20 items
+2026-12-20 10:42:53,139 INFO candidates: 96 (stale dropped 10, new 59)
+2026-12-20 10:43:43,931 INFO llm judged 59/59 (calls=8)
+2026-12-20 10:43:54,819 WARNING snapshot https://stratechery.com/2026/widgets-and-workbenches/: blocked or empty page
+2026-12-20 10:43:56,924 WARNING snapshot https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/: blocked or empty page
+2026-12-20 10:46:31,243 INFO run done: {"at": "2026-12-20T10:42:20+00:00", "slot": "evening", "candidates": 96, "new": 59, "stale": 10, "judged": 59, "selected": 20, "mirrored": 18, "by_category": {"观点": 3, "资讯": 11, "技术": 3, "项目": 3}, "by_source": {"Hacker News": 8, "GitHub 新项目": 16, "量子位": 8, "IT之家": 11, "爱范儿": 4, "雷峰网": 13, "钛媒体": 7, "InfoQ 中文": 8, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Google Research": 3, "METR": 1, "OpenAI": 1, "GitHub Trending": 4}, "llm": true, "translated": 0}
