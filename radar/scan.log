@@ -1,13 +1,13 @@
-2026-12-20 10:42:21,068 INFO source hf_daily           -> 0 items
-2026-12-20 10:42:21,290 INFO source hackernews         -> 8 items
-2026-12-20 10:42:25,538 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-20 10:42:45,262 INFO source rss                -> 69 items
-2026-12-20 10:42:46,614 INFO source html_lists         -> 0 items
-2026-12-20 10:42:46,614 INFO source x                  -> 0 items
-2026-12-20 10:42:46,922 INFO source arxiv_search       -> 0 items
-2026-12-20 10:42:53,138 INFO source github             -> 20 items
-2026-12-20 10:42:53,139 INFO candidates: 96 (stale dropped 10, new 59)
-2026-12-20 10:43:43,931 INFO llm judged 59/59 (calls=8)
-2026-12-20 10:43:54,819 WARNING snapshot https://stratechery.com/2026/widgets-and-workbenches/: blocked or empty page
-2026-12-20 10:43:56,924 WARNING snapshot https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/: blocked or empty page
-2026-12-20 10:46:31,243 INFO run done: {"at": "2026-12-20T10:42:20+00:00", "slot": "evening", "candidates": 96, "new": 59, "stale": 10, "judged": 59, "selected": 20, "mirrored": 18, "by_category": {"观点": 3, "资讯": 11, "技术": 3, "项目": 3}, "by_source": {"Hacker News": 8, "GitHub 新项目": 16, "量子位": 8, "IT之家": 11, "爱范儿": 4, "雷峰网": 13, "钛媒体": 7, "InfoQ 中文": 8, "Nathan Lambert": 1, "Latent Space": 3, "Stratechery": 2, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Google Research": 3, "METR": 1, "OpenAI": 1, "GitHub Trending": 4}, "llm": true, "translated": 0}
+2026-12-20 16:01:56,421 INFO source hf_daily           -> 0 items
+2026-12-20 16:01:57,234 INFO source hackernews         -> 9 items
+2026-12-20 16:02:01,355 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-20 16:03:58,772 WARNING rss 钛媒体 failed: HTTPSConnectionPool(host='www.tmtpost.com', port=443): Read timed out. (read timeout=30)
+2026-12-20 16:04:07,740 INFO source rss                -> 56 items
+2026-12-20 16:04:10,102 INFO source html_lists         -> 0 items
+2026-12-20 16:04:10,102 INFO source x                  -> 0 items
+2026-12-20 16:04:10,641 INFO source arxiv_search       -> 0 items
+2026-12-20 16:04:17,106 INFO source github             -> 20 items
+2026-12-20 16:04:17,107 INFO candidates: 84 (stale dropped 29, new 36)
+2026-12-20 16:04:42,190 INFO llm judged 36/36 (calls=5)
+2026-12-20 16:04:55,224 WARNING snapshot https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/: blocked or empty page
+2026-12-20 16:06:50,606 INFO run done: {"at": "2026-12-20T16:01:56+00:00", "slot": "morning", "candidates": 84, "new": 36, "stale": 29, "judged": 36, "selected": 17, "mirrored": 16, "by_category": {"项目": 3, "观点": 2, "资讯": 12}, "by_source": {"Hacker News": 9, "GitHub 新项目": 14, "量子位": 6, "IT之家": 13, "爱范儿": 3, "雷峰网": 13, "InfoQ 中文": 5, "Nathan Lambert": 1, "Latent Space": 2, "Stratechery": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 3, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Google Research": 3, "METR": 1, "GitHub Trending": 6}, "llm": true, "translated": 0}
