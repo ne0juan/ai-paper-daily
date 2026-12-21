@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-21T04:17:37+00:00",
+ "updated": "2026-12-21T12:50:29+00:00",
  "days": [
   {
    "date": "2026-12-21",
-   "count": 35,
+   "count": 54,
    "slots": {
     "morning": 17,
-    "noon": 18
+    "noon": 18,
+    "evening": 19
    }
   },
   {
@@ -597,42 +598,39 @@
    }
   }
  ],
- "total": 3485,
+ "total": 3504,
  "last_run": {
-  "at": "2026-12-21T04:17:37+00:00",
-  "slot": "noon",
-  "candidates": 89,
-  "new": 48,
-  "stale": 13,
-  "judged": 48,
-  "selected": 18,
-  "mirrored": 16,
+  "at": "2026-12-21T12:50:29+00:00",
+  "slot": "evening",
+  "candidates": 104,
+  "new": 62,
+  "stale": 11,
+  "judged": 62,
+  "selected": 19,
+  "mirrored": 15,
   "by_category": {
-   "资讯": 13,
-   "观点": 1,
    "项目": 3,
-   "技术": 1
+   "资讯": 14,
+   "技术": 2
   },
   "by_source": {
-   "HF Daily Papers": 1,
-   "Hacker News": 10,
+   "HF Daily Papers": 7,
+   "Hacker News": 11,
    "量子位": 10,
-   "IT之家": 9,
-   "爱范儿": 2,
+   "IT之家": 13,
+   "爱范儿": 3,
    "少数派": 1,
    "雷峰网": 13,
    "钛媒体": 6,
-   "InfoQ 中文": 7,
+   "InfoQ 中文": 13,
    "Nathan Lambert": 1,
-   "Latent Space": 1,
    "SemiAnalysis": 1,
-   "Azeem Azhar": 2,
+   "Azeem Azhar": 1,
    "Nathan Benaich": 1,
    "Zvi Mowshowitz": 2,
    "Sebastian Raschka": 1,
-   "METR": 1,
-   "GitHub 新项目": 14,
-   "GitHub Trending": 6
+   "GitHub Trending": 6,
+   "GitHub 新项目": 14
   },
   "llm": true,
   "translated": 0
