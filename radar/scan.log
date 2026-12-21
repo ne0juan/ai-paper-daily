@@ -1,11 +1,13 @@
-2026-12-21 04:17:37,761 INFO source hf_daily           -> 1 items
-2026-12-21 04:17:38,110 INFO source hackernews         -> 10 items
-2026-12-21 04:17:43,847 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-21 04:18:02,059 INFO source rss                -> 58 items
-2026-12-21 04:18:04,071 INFO source html_lists         -> 0 items
-2026-12-21 04:18:04,071 INFO source x                  -> 0 items
-2026-12-21 04:18:47,445 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
-2026-12-21 04:18:53,894 INFO source github             -> 20 items
-2026-12-21 04:18:53,895 INFO candidates: 89 (stale dropped 13, new 48)
-2026-12-21 04:19:33,728 INFO llm judged 48/48 (calls=6)
-2026-12-21 04:22:46,114 INFO run done: {"at": "2026-12-21T04:17:37+00:00", "slot": "noon", "candidates": 89, "new": 48, "stale": 13, "judged": 48, "selected": 18, "mirrored": 16, "by_category": {"资讯": 13, "观点": 1, "项目": 3, "技术": 1}, "by_source": {"HF Daily Papers": 1, "Hacker News": 10, "量子位": 10, "IT之家": 9, "爱范儿": 2, "少数派": 1, "雷峰网": 13, "钛媒体": 6, "InfoQ 中文": 7, "Nathan Lambert": 1, "Latent Space": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "Sebastian Raschka": 1, "METR": 1, "GitHub 新项目": 14, "GitHub Trending": 6}, "llm": true, "translated": 0}
+2026-12-21 12:50:29,764 INFO source hf_daily           -> 7 items
+2026-12-21 12:50:32,041 INFO source hackernews         -> 11 items
+2026-12-21 12:50:34,768 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-21 12:51:15,884 INFO source rss                -> 66 items
+2026-12-21 12:51:17,177 INFO source html_lists         -> 0 items
+2026-12-21 12:51:17,177 INFO source x                  -> 0 items
+2026-12-21 12:51:17,544 INFO source arxiv_search       -> 0 items
+2026-12-21 12:51:27,318 INFO source github             -> 20 items
+2026-12-21 12:51:27,319 INFO candidates: 104 (stale dropped 11, new 62)
+2026-12-21 12:52:11,528 INFO llm judged 62/62 (calls=8)
+2026-12-21 12:52:20,692 WARNING snapshot https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/: blocked or empty page
+2026-12-21 12:52:51,030 WARNING snapshot https://twitter.com/macintogdev/status/2134722652149358923: blocked or empty page
+2026-12-21 12:55:13,632 INFO run done: {"at": "2026-12-21T12:50:29+00:00", "slot": "evening", "candidates": 104, "new": 62, "stale": 11, "judged": 62, "selected": 19, "mirrored": 15, "by_category": {"项目": 3, "资讯": 14, "技术": 2}, "by_source": {"HF Daily Papers": 7, "Hacker News": 11, "量子位": 10, "IT之家": 13, "爱范儿": 3, "少数派": 1, "雷峰网": 13, "钛媒体": 6, "InfoQ 中文": 13, "Nathan Lambert": 1, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "Sebastian Raschka": 1, "GitHub Trending": 6, "GitHub 新项目": 14}, "llm": true, "translated": 0}
