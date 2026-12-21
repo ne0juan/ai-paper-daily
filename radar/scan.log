@@ -1,13 +1,12 @@
-2026-12-21 12:50:29,764 INFO source hf_daily           -> 7 items
-2026-12-21 12:50:32,041 INFO source hackernews         -> 11 items
-2026-12-21 12:50:34,768 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-21 12:51:15,884 INFO source rss                -> 66 items
-2026-12-21 12:51:17,177 INFO source html_lists         -> 0 items
-2026-12-21 12:51:17,177 INFO source x                  -> 0 items
-2026-12-21 12:51:17,544 INFO source arxiv_search       -> 0 items
-2026-12-21 12:51:27,318 INFO source github             -> 20 items
-2026-12-21 12:51:27,319 INFO candidates: 104 (stale dropped 11, new 62)
-2026-12-21 12:52:11,528 INFO llm judged 62/62 (calls=8)
-2026-12-21 12:52:20,692 WARNING snapshot https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/: blocked or empty page
-2026-12-21 12:52:51,030 WARNING snapshot https://twitter.com/macintogdev/status/2134722652149358923: blocked or empty page
-2026-12-21 12:55:13,632 INFO run done: {"at": "2026-12-21T12:50:29+00:00", "slot": "evening", "candidates": 104, "new": 62, "stale": 11, "judged": 62, "selected": 19, "mirrored": 15, "by_category": {"项目": 3, "资讯": 14, "技术": 2}, "by_source": {"HF Daily Papers": 7, "Hacker News": 11, "量子位": 10, "IT之家": 13, "爱范儿": 3, "少数派": 1, "雷峰网": 13, "钛媒体": 6, "InfoQ 中文": 13, "Nathan Lambert": 1, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "Sebastian Raschka": 1, "GitHub Trending": 6, "GitHub 新项目": 14}, "llm": true, "translated": 0}
+2026-12-21 20:10:38,593 INFO source hf_daily           -> 10 items
+2026-12-21 20:10:39,072 INFO source hackernews         -> 17 items
+2026-12-21 20:10:41,155 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-21 20:11:08,522 INFO source rss                -> 84 items
+2026-12-21 20:11:10,704 INFO source html_lists         -> 2 items
+2026-12-21 20:11:10,704 INFO source x                  -> 0 items
+2026-12-21 20:11:11,172 INFO source arxiv_search       -> 0 items
+2026-12-21 20:11:22,199 INFO source github             -> 20 items
+2026-12-21 20:11:22,393 INFO candidates: 131 (stale dropped 18, new 81)
+2026-12-21 20:12:10,740 INFO llm judged 80/80 (calls=10)
+2026-12-21 20:12:28,001 WARNING snapshot https://openai.com/index/gpt-ada-physics/: blocked or empty page
+2026-12-21 20:15:05,316 INFO run done: {"at": "2026-12-21T20:10:38+00:00", "slot": "morning", "candidates": 131, "new": 81, "stale": 18, "judged": 80, "selected": 20, "mirrored": 19, "by_category": {"资讯": 11, "观点": 3, "技术": 3, "项目": 3}, "by_source": {"HF Daily Papers": 10, "Hacker News": 17, "OpenAI": 3, "量子位": 10, "IT之家": 24, "爱范儿": 5, "少数派": 1, "雷峰网": 13, "钛媒体": 4, "InfoQ 中文": 13, "Ethan Mollick": 1, "Latent Space": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 2, "Anthropic": 2, "GitHub Trending": 6, "GitHub 新项目": 14}, "llm": true, "translated": 0}

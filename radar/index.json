@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T12:50:29+00:00",
+ "updated": "2026-12-21T20:10:38+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "count": 20,
+   "slots": {
+    "morning": 20
+   }
+  },
   {
    "date": "2026-12-21",
    "count": 54,
@@ -598,37 +605,42 @@
    }
   }
  ],
- "total": 3504,
+ "total": 3524,
  "last_run": {
-  "at": "2026-12-21T12:50:29+00:00",
-  "slot": "evening",
-  "candidates": 104,
-  "new": 62,
-  "stale": 11,
-  "judged": 62,
-  "selected": 19,
-  "mirrored": 15,
+  "at": "2026-12-21T20:10:38+00:00",
+  "slot": "morning",
+  "candidates": 131,
+  "new": 81,
+  "stale": 18,
+  "judged": 80,
+  "selected": 20,
+  "mirrored": 19,
   "by_category": {
-   "项目": 3,
-   "资讯": 14,
-   "技术": 2
+   "资讯": 11,
+   "观点": 3,
+   "技术": 3,
+   "项目": 3
   },
   "by_source": {
-   "HF Daily Papers": 7,
-   "Hacker News": 11,
+   "HF Daily Papers": 10,
+   "Hacker News": 17,
+   "OpenAI": 3,
    "量子位": 10,
-   "IT之家": 13,
-   "爱范儿": 3,
+   "IT之家": 24,
+   "爱范儿": 5,
    "少数派": 1,
    "雷峰网": 13,
-   "钛媒体": 6,
+   "钛媒体": 4,
    "InfoQ 中文": 13,
-   "Nathan Lambert": 1,
+   "Ethan Mollick": 1,
+   "Latent Space": 2,
    "SemiAnalysis": 1,
    "Azeem Azhar": 1,
    "Nathan Benaich": 1,
+   "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
-   "Sebastian Raschka": 1,
+   "Hugging Face Blog": 2,
+   "Anthropic": 2,
    "GitHub Trending": 6,
    "GitHub 新项目": 14
   },
