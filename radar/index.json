@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-20T16:01:56+00:00",
+ "updated": "2026-12-21T04:17:37+00:00",
  "days": [
   {
    "date": "2026-12-21",
-   "count": 17,
+   "count": 35,
    "slots": {
-    "morning": 17
+    "morning": 17,
+    "noon": 18
    }
   },
   {
@@ -596,39 +597,41 @@
    }
   }
  ],
- "total": 3467,
+ "total": 3485,
  "last_run": {
-  "at": "2026-12-20T16:01:56+00:00",
-  "slot": "morning",
-  "candidates": 84,
-  "new": 36,
-  "stale": 29,
-  "judged": 36,
-  "selected": 17,
+  "at": "2026-12-21T04:17:37+00:00",
+  "slot": "noon",
+  "candidates": 89,
+  "new": 48,
+  "stale": 13,
+  "judged": 48,
+  "selected": 18,
   "mirrored": 16,
   "by_category": {
+   "资讯": 13,
+   "观点": 1,
    "项目": 3,
-   "观点": 2,
-   "资讯": 12
+   "技术": 1
   },
   "by_source": {
-   "Hacker News": 9,
-   "GitHub 新项目": 14,
-   "量子位": 6,
-   "IT之家": 13,
-   "爱范儿": 3,
+   "HF Daily Papers": 1,
+   "Hacker News": 10,
+   "量子位": 10,
+   "IT之家": 9,
+   "爱范儿": 2,
+   "少数派": 1,
    "雷峰网": 13,
-   "InfoQ 中文": 5,
+   "钛媒体": 6,
+   "InfoQ 中文": 7,
    "Nathan Lambert": 1,
-   "Latent Space": 2,
-   "Stratechery": 1,
+   "Latent Space": 1,
    "SemiAnalysis": 1,
    "Azeem Azhar": 2,
-   "Zvi Mowshowitz": 3,
-   "Timothy B. Lee": 1,
+   "Nathan Benaich": 1,
+   "Zvi Mowshowitz": 2,
    "Sebastian Raschka": 1,
-   "Google Research": 3,
    "METR": 1,
+   "GitHub 新项目": 14,
    "GitHub Trending": 6
   },
   "llm": true,

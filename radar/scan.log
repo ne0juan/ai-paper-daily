@@ -1,13 +1,11 @@
-2026-12-20 16:01:56,421 INFO source hf_daily           -> 0 items
-2026-12-20 16:01:57,234 INFO source hackernews         -> 9 items
-2026-12-20 16:02:01,355 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-20 16:03:58,772 WARNING rss 钛媒体 failed: HTTPSConnectionPool(host='www.tmtpost.com', port=443): Read timed out. (read timeout=30)
-2026-12-20 16:04:07,740 INFO source rss                -> 56 items
-2026-12-20 16:04:10,102 INFO source html_lists         -> 0 items
-2026-12-20 16:04:10,102 INFO source x                  -> 0 items
-2026-12-20 16:04:10,641 INFO source arxiv_search       -> 0 items
-2026-12-20 16:04:17,106 INFO source github             -> 20 items
-2026-12-20 16:04:17,107 INFO candidates: 84 (stale dropped 29, new 36)
-2026-12-20 16:04:42,190 INFO llm judged 36/36 (calls=5)
-2026-12-20 16:04:55,224 WARNING snapshot https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/: blocked or empty page
-2026-12-20 16:06:50,606 INFO run done: {"at": "2026-12-20T16:01:56+00:00", "slot": "morning", "candidates": 84, "new": 36, "stale": 29, "judged": 36, "selected": 17, "mirrored": 16, "by_category": {"项目": 3, "观点": 2, "资讯": 12}, "by_source": {"Hacker News": 9, "GitHub 新项目": 14, "量子位": 6, "IT之家": 13, "爱范儿": 3, "雷峰网": 13, "InfoQ 中文": 5, "Nathan Lambert": 1, "Latent Space": 2, "Stratechery": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Zvi Mowshowitz": 3, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "Google Research": 3, "METR": 1, "GitHub Trending": 6}, "llm": true, "translated": 0}
+2026-12-21 04:17:37,761 INFO source hf_daily           -> 1 items
+2026-12-21 04:17:38,110 INFO source hackernews         -> 10 items
+2026-12-21 04:17:43,847 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-21 04:18:02,059 INFO source rss                -> 58 items
+2026-12-21 04:18:04,071 INFO source html_lists         -> 0 items
+2026-12-21 04:18:04,071 INFO source x                  -> 0 items
+2026-12-21 04:18:47,445 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-21 04:18:53,894 INFO source github             -> 20 items
+2026-12-21 04:18:53,895 INFO candidates: 89 (stale dropped 13, new 48)
+2026-12-21 04:19:33,728 INFO llm judged 48/48 (calls=6)
+2026-12-21 04:22:46,114 INFO run done: {"at": "2026-12-21T04:17:37+00:00", "slot": "noon", "candidates": 89, "new": 48, "stale": 13, "judged": 48, "selected": 18, "mirrored": 16, "by_category": {"资讯": 13, "观点": 1, "项目": 3, "技术": 1}, "by_source": {"HF Daily Papers": 1, "Hacker News": 10, "量子位": 10, "IT之家": 9, "爱范儿": 2, "少数派": 1, "雷峰网": 13, "钛媒体": 6, "InfoQ 中文": 7, "Nathan Lambert": 1, "Latent Space": 1, "SemiAnalysis": 1, "Azeem Azhar": 2, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "Sebastian Raschka": 1, "METR": 1, "GitHub 新项目": 14, "GitHub Trending": 6}, "llm": true, "translated": 0}
