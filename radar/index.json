@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T12:32:48+00:00",
+ "updated": "2026-12-22T17:54:59+00:00",
  "days": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "count": 22,
    "slots": {
-    "evening": 22
+    "morning": 22
    }
   },
   {
@@ -607,40 +607,44 @@
  ],
  "total": 3526,
  "last_run": {
-  "at": "2026-12-22T12:32:48+00:00",
-  "slot": "evening",
-  "candidates": 200,
-  "new": 170,
-  "stale": 14,
+  "at": "2026-12-22T17:54:59+00:00",
+  "slot": "morning",
+  "candidates": 213,
+  "new": 122,
+  "stale": 76,
   "judged": 100,
   "selected": 22,
-  "mirrored": 21,
+  "mirrored": 22,
   "by_category": {
    "资讯": 11,
-   "技术": 4,
    "论文": 1,
    "观点": 3,
-   "项目": 3
+   "项目": 3,
+   "技术": 4
   },
   "by_source": {
-   "HF Daily Papers": 16,
-   "Hacker News": 13,
-   "OpenAI": 5,
+   "HF Daily Papers": 22,
+   "Hacker News": 15,
    "Simon Willison": 1,
+   "OpenAI": 6,
+   "Mistral": 1,
    "量子位": 10,
-   "IT之家": 11,
+   "IT之家": 12,
    "爱范儿": 12,
    "少数派": 4,
-   "雷峰网": 17,
-   "钛媒体": 7,
+   "雷峰网": 16,
+   "钛媒体": 8,
    "InfoQ 中文": 12,
    "Ethan Mollick": 1,
+   "Dwarkesh Patel": 1,
    "Latent Space": 3,
-   "Nathan Benaich": 1,
-   "Tomasz Tunguz": 1,
-   "Zvi Mowshowitz": 2,
+   "Tomasz Tunguz": 2,
+   "Zvi Mowshowitz": 1,
    "Sebastian Raschka": 2,
    "Hugging Face Blog": 2,
+   "Google Research": 1,
+   "METR": 1,
+   "Google DeepMind": 1,
    "Anthropic": 3,
    "arXiv 新论文": 60,
    "GitHub Trending": 10,
