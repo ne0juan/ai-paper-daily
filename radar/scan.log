@@ -1,12 +1,11 @@
-2026-12-21 20:10:38,593 INFO source hf_daily           -> 10 items
-2026-12-21 20:10:39,072 INFO source hackernews         -> 17 items
-2026-12-21 20:10:41,155 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-21 20:11:08,522 INFO source rss                -> 84 items
-2026-12-21 20:11:10,704 INFO source html_lists         -> 2 items
-2026-12-21 20:11:10,704 INFO source x                  -> 0 items
-2026-12-21 20:11:11,172 INFO source arxiv_search       -> 0 items
-2026-12-21 20:11:22,199 INFO source github             -> 20 items
-2026-12-21 20:11:22,393 INFO candidates: 131 (stale dropped 18, new 81)
-2026-12-21 20:12:10,740 INFO llm judged 80/80 (calls=10)
-2026-12-21 20:12:28,001 WARNING snapshot https://openai.com/index/gpt-ada-physics/: blocked or empty page
-2026-12-21 20:15:05,316 INFO run done: {"at": "2026-12-21T20:10:38+00:00", "slot": "morning", "candidates": 131, "new": 81, "stale": 18, "judged": 80, "selected": 20, "mirrored": 19, "by_category": {"资讯": 11, "观点": 3, "技术": 3, "项目": 3}, "by_source": {"HF Daily Papers": 10, "Hacker News": 17, "OpenAI": 3, "量子位": 10, "IT之家": 24, "爱范儿": 5, "少数派": 1, "雷峰网": 13, "钛媒体": 4, "InfoQ 中文": 13, "Ethan Mollick": 1, "Latent Space": 2, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Hugging Face Blog": 2, "Anthropic": 2, "GitHub Trending": 6, "GitHub 新项目": 14}, "llm": true, "translated": 0}
+2026-12-22 05:46:25,892 INFO source hf_daily           -> 11 items
+2026-12-22 05:46:26,219 INFO source hackernews         -> 20 items
+2026-12-22 05:46:29,334 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-22 05:47:23,570 INFO source rss                -> 94 items
+2026-12-22 05:47:26,676 INFO source html_lists         -> 3 items
+2026-12-22 05:47:26,676 INFO source x                  -> 0 items
+2026-12-22 05:48:03,901 INFO source arxiv_search       -> 28 items
+2026-12-22 05:48:10,345 INFO source github             -> 20 items
+2026-12-22 05:48:10,346 INFO candidates: 173 (stale dropped 33, new 113)
+2026-12-22 05:49:12,780 INFO llm judged 87/87 (calls=11)
+2026-12-22 05:51:13,121 INFO run done: {"at": "2026-12-22T05:46:25+00:00", "slot": "noon", "candidates": 173, "new": 113, "stale": 33, "judged": 87, "selected": 22, "mirrored": 22, "by_category": {"资讯": 11, "论文": 1, "观点": 3, "技术": 4, "项目": 3}, "by_source": {"HF Daily Papers": 11, "Hacker News": 20, "OpenAI": 5, "Simon Willison": 1, "量子位": 10, "IT之家": 16, "爱范儿": 10, "少数派": 3, "雷峰网": 14, "钛媒体": 10, "InfoQ 中文": 13, "Ethan Mollick": 1, "Latent Space": 3, "Nathan Benaich": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Sebastian Raschka": 2, "Hugging Face Blog": 2, "Anthropic": 3, "arXiv 新论文": 28, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
