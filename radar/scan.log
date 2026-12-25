@@ -1,12 +1,12 @@
-2026-12-24 17:37:58,905 INFO source hf_daily           -> 22 items
-2026-12-24 17:37:59,204 INFO source hackernews         -> 9 items
-2026-12-24 17:38:02,252 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-24 17:38:20,316 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
-2026-12-24 17:38:31,474 INFO source rss                -> 63 items
-2026-12-24 17:38:34,133 INFO source html_lists         -> 4 items
-2026-12-24 17:38:34,133 INFO source x                  -> 0 items
-2026-12-24 17:38:34,553 INFO source arxiv_search       -> 60 items
-2026-12-24 17:38:44,190 INFO source github             -> 20 items
-2026-12-24 17:38:44,192 INFO candidates: 175 (stale dropped 85, new 83)
-2026-12-24 17:39:42,985 INFO llm judged 83/83 (calls=11)
-2026-12-24 17:41:00,940 INFO run done: {"at": "2026-12-24T17:37:58+00:00", "slot": "morning", "candidates": 175, "new": 83, "stale": 85, "judged": 83, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "项目": 3, "观点": 3, "技术": 4}, "by_source": {"HF Daily Papers": 22, "arXiv 新论文": 60, "Hacker News": 9, "OpenAI": 3, "量子位": 10, "IT之家": 12, "爱范儿": 12, "少数派": 2, "钛媒体": 6, "InfoQ 中文": 8, "Latent Space": 3, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 3, "Google Research": 1, "Anthropic": 3, "Mistral": 1, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
+2026-12-25 04:53:28,876 INFO source hf_daily           -> 13 items
+2026-12-25 04:53:29,113 INFO source hackernews         -> 5 items
+2026-12-25 04:53:32,125 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-25 04:53:49,667 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
+2026-12-25 04:54:00,492 INFO source rss                -> 70 items
+2026-12-25 04:54:03,072 INFO source html_lists         -> 4 items
+2026-12-25 04:54:03,072 INFO source x                  -> 0 items
+2026-12-25 04:54:18,285 INFO source arxiv_search       -> 60 items
+2026-12-25 04:54:24,588 INFO source github             -> 20 items
+2026-12-25 04:54:24,590 INFO candidates: 172 (stale dropped 24, new 143)
+2026-12-25 04:55:41,163 INFO llm judged 100/100 (calls=13)
+2026-12-25 04:57:55,244 INFO run done: {"at": "2026-12-25T04:53:28+00:00", "slot": "noon", "candidates": 172, "new": 143, "stale": 24, "judged": 100, "selected": 22, "mirrored": 19, "by_category": {"资讯": 11, "项目": 3, "技术": 4, "观点": 3, "论文": 1}, "by_source": {"HF Daily Papers": 13, "Hacker News": 5, "量子位": 10, "IT之家": 15, "爱范儿": 10, "少数派": 3, "钛媒体": 8, "InfoQ 中文": 13, "阮一峰": 1, "Latent Space": 4, "SemiAnalysis": 1, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 2, "Google Research": 1, "Anthropic": 3, "Mistral": 1, "arXiv 新论文": 60, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
