@@ -1,15 +1,14 @@
-2026-12-25 17:34:08,910 INFO source hf_daily           -> 23 items
-2026-12-25 17:34:09,566 INFO source hackernews         -> 2 items
-2026-12-25 17:34:11,707 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-25 17:34:29,724 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
-2026-12-25 17:34:41,754 INFO source rss                -> 55 items
-2026-12-25 17:34:45,393 INFO source html_lists         -> 4 items
-2026-12-25 17:34:45,394 INFO source x                  -> 0 items
-2026-12-25 17:34:45,882 INFO source arxiv_search       -> 60 items
-2026-12-25 17:34:54,298 INFO source github             -> 20 items
-2026-12-25 17:34:54,299 INFO candidates: 160 (stale dropped 85, new 70)
-2026-12-25 17:35:41,262 INFO llm judged 70/70 (calls=9)
-2026-12-25 17:35:43,983 WARNING snapshot https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/: blocked or empty page
-2026-12-25 17:36:09,360 WARNING pdf arxiv-2612.41455: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.41455
-2026-12-25 17:36:10,803 WARNING pdf arxiv-2612.41447: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.41447
-2026-12-25 17:37:00,494 INFO run done: {"at": "2026-12-25T17:34:08+00:00", "slot": "morning", "candidates": 160, "new": 70, "stale": 85, "judged": 70, "selected": 21, "mirrored": 17, "by_category": {"观点": 2, "项目": 3, "资讯": 12, "技术": 4}, "by_source": {"HF Daily Papers": 23, "arXiv 新论文": 60, "Hacker News": 2, "量子位": 10, "IT之家": 10, "爱范儿": 7, "少数派": 3, "钛媒体": 5, "InfoQ 中文": 12, "阮一峰": 1, "Latent Space": 2, "Azeem Azhar": 1, "Nathan Benaich": 1, "Zvi Mowshowitz": 3, "Anthropic": 3, "Mistral": 1, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
+2026-12-26 04:50:48,987 INFO source hf_daily           -> 12 items
+2026-12-26 04:50:49,520 INFO source hackernews         -> 1 items
+2026-12-26 04:50:56,385 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-26 04:51:13,169 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
+2026-12-26 04:51:25,018 INFO source rss                -> 56 items
+2026-12-26 04:51:28,329 INFO source html_lists         -> 4 items
+2026-12-26 04:51:28,329 INFO source x                  -> 0 items
+2026-12-26 04:52:26,176 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-26 04:52:34,360 INFO source github             -> 20 items
+2026-12-26 04:52:34,361 INFO candidates: 93 (stale dropped 20, new 67)
+2026-12-26 04:53:16,885 INFO llm judged 67/67 (calls=9)
+2026-12-26 04:53:19,394 WARNING snapshot https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/: blocked or empty page
+2026-12-26 04:54:01,778 WARNING snapshot https://twitter.com/_sholtodouglas/status/2136543791209455758: blocked or empty page
+2026-12-26 04:55:22,822 INFO run done: {"at": "2026-12-26T04:50:48+00:00", "slot": "noon", "candidates": 93, "new": 67, "stale": 20, "judged": 67, "selected": 18, "mirrored": 14, "by_category": {"项目": 3, "观点": 2, "资讯": 12, "技术": 1}, "by_source": {"HF Daily Papers": 12, "Hacker News": 1, "量子位": 10, "IT之家": 16, "爱范儿": 6, "少数派": 1, "钛媒体": 5, "InfoQ 中文": 12, "阮一峰": 1, "Latent Space": 2, "Zvi Mowshowitz": 2, "Eugene Yan": 1, "Anthropic": 3, "Mistral": 1, "GitHub Trending": 12, "GitHub 新项目": 8}, "llm": true, "translated": 0}
