@@ -1,16 +1,13 @@
-2026-12-26 11:34:13,352 INFO source hf_daily           -> 12 items
-2026-12-26 11:34:13,671 INFO source hackernews         -> 2 items
-2026-12-26 11:34:16,106 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-26 11:34:33,614 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
-2026-12-26 11:34:46,611 INFO source rss                -> 54 items
-2026-12-26 11:34:50,437 INFO source html_lists         -> 4 items
-2026-12-26 11:34:50,437 INFO source x                  -> 0 items
-2026-12-26 11:34:51,111 INFO source arxiv_search       -> 31 items
-2026-12-26 11:34:59,025 INFO source github             -> 20 items
-2026-12-26 11:34:59,026 INFO candidates: 119 (stale dropped 31, new 85)
-2026-12-26 11:36:05,138 INFO llm judged 85/85 (calls=11)
-2026-12-26 11:36:08,008 WARNING snapshot https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/: blocked or empty page
-2026-12-26 11:36:21,513 WARNING pdf arxiv-2612.41455: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.41455
-2026-12-26 11:36:23,056 WARNING pdf arxiv-2612.41447: too large (> 25165824 bytes): https://arxiv.org/pdf/2612.41447
-2026-12-26 11:36:25,384 WARNING snapshot https://twitter.com/_sholtodouglas/status/2136543791209455758: blocked or empty page
-2026-12-26 11:37:21,937 INFO run done: {"at": "2026-12-26T11:34:12+00:00", "slot": "evening", "candidates": 119, "new": 85, "stale": 31, "judged": 85, "selected": 21, "mirrored": 15, "by_category": {"项目": 3, "观点": 2, "资讯": 12, "技术": 4}, "by_source": {"HF Daily Papers": 12, "arXiv 新论文": 31, "Hacker News": 2, "量子位": 10, "IT之家": 17, "爱范儿": 3, "少数派": 1, "钛媒体": 6, "InfoQ 中文": 12, "阮一峰": 1, "Latent Space": 1, "Zvi Mowshowitz": 2, "Eugene Yan": 1, "Anthropic": 3, "Mistral": 1, "GitHub Trending": 8, "GitHub 新项目": 12}, "llm": true, "translated": 0}
+2026-12-26 16:49:10,673 INFO source hf_daily           -> 12 items
+2026-12-26 16:49:10,934 INFO source hackernews         -> 2 items
+2026-12-26 16:49:15,803 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-26 16:49:32,934 WARNING rss 雷峰网 failed: 502 for https://www.leiphone.com/feed
+2026-12-26 16:49:43,179 INFO source rss                -> 47 items
+2026-12-26 16:49:47,483 INFO source html_lists         -> 4 items
+2026-12-26 16:49:47,483 INFO source x                  -> 0 items
+2026-12-26 16:49:47,984 INFO source arxiv_search       -> 15 items
+2026-12-26 16:49:55,661 INFO source github             -> 20 items
+2026-12-26 16:49:55,662 INFO candidates: 96 (stale dropped 40, new 53)
+2026-12-26 16:50:30,814 INFO llm judged 53/53 (calls=7)
+2026-12-26 16:51:22,399 WARNING snapshot https://twitter.com/_sholtodouglas/status/2136543791209455758: blocked or empty page
+2026-12-26 16:52:17,294 INFO run done: {"at": "2026-12-26T16:49:10+00:00", "slot": "morning", "candidates": 96, "new": 53, "stale": 40, "judged": 53, "selected": 18, "mirrored": 17, "by_category": {"项目": 3, "观点": 1, "资讯": 13, "技术": 1}, "by_source": {"HF Daily Papers": 12, "arXiv 新论文": 15, "Hacker News": 2, "量子位": 10, "IT之家": 10, "爱范儿": 3, "少数派": 1, "钛媒体": 6, "InfoQ 中文": 12, "阮一峰": 1, "Latent Space": 1, "Azeem Azhar": 1, "Zvi Mowshowitz": 1, "Eugene Yan": 1, "Anthropic": 3, "Mistral": 1, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
