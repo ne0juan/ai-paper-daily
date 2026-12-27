@@ -1,0 +1,1136 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "web-a9af9ae6594c",
+   "kind": "article",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [],
+   "orgs": [],
+   "published": "2026-12-26T16:19:19Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=51062875",
+     "signal": "1062 pts",
+     "metric": 1062
+    }
+   ],
+   "category": "资讯",
+   "lang": "en",
+   "who": "",
+   "title_zh": "前沿 AI 能力约 11 个月后落地笔记本级开源模型",
+   "summary_zh": "Hacker News 热议分析指出，前沿闭源模型的能力大约 11 个月后就会出现在可在笔记本上运行的开源模型中，反映开源追赶节奏。",
+   "highlights_zh": [
+    "前沿能力向开源模型迁移的滞后约 11 个月",
+    "笔记本级本地模型能力持续逼近云端前沿",
+    "对本地部署与成本敏感型应用有直接参考价值"
+   ],
+   "why_zh": "判断本地开源模型何时够用，这篇给出了可参考的时间差。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.62,
+   "score_llm": 8.0,
+   "score": 0.728,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-a9af9ae6594c.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=51062875"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-431658f96c60",
+   "kind": "article",
+   "title": "METR at Anthropic: The Misalignment Report",
+   "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/",
+   "pdf_url": "",
+   "abstract": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11. They came back with two reports. As Ajeya Cotra, who led the writing, put it: This was the real deal. … Continue reading →",
+   "authors": [
+    "TheZvi"
+   ],
+   "orgs": [
+    "Zvi Mowshowitz"
+   ],
+   "published": "2026-12-26T17:49:11+00:00",
+   "sources": [
+    {
+     "name": "Zvi Mowshowitz",
+     "authority": 0.75,
+     "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 趋势评论员，每周 AI 综述",
+   "title_zh": "METR在Anthropic：错位评估报告",
+   "summary_zh": "METR在Anthropic内部嵌入评估员两个半月，产出两份报告，Zvi解读其关于模型错位风险的发现。",
+   "highlights_zh": [
+    "首次在头部实验室内部长期嵌入评估",
+    "两份报告揭示真实错位风险",
+    "Zvi的逐条解读与评论"
+   ],
+   "why_zh": "目前少见的实验室内部对齐评估一手材料。",
+   "tags": [
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 8.0,
+   "score": 0.7,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-86cd17b5526e",
+   "kind": "article",
+   "title": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "pdf_url": "",
+   "abstract": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nREADME: --- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. --- Make complex documents AI-ready English · 简体中文 | Docs · Quick Start Papers MinerU · MinerU 2.5 · MinerU 2.5 Pro | Community Discord · WeChat # Overview ![MinerU extracts figures and equations from a PDF and joins text and tables across pages](https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/mineru-paper-en.svg) Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**. [Try the web demo](https://opendatalab.github.io/MinerU/demo/) or [run MinerU locally](https://opendatalab.github.io/MinerU/quick_start/). ## MinerU 4.5 - **Broader real-world coverage with stable accuracy**: Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%) and 91.85 on Wild-OmniDocBench (-4.03%), surpassing recent SOTA model PaddleOCR-VL-1.8 on both real-world benchmarks (Real5 94.67, Wild 91.18). - **Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup**: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger table parsing, while keeping the full smal",
+   "authors": [],
+   "orgs": [
+    "opendatalab"
+   ],
+   "published": "2026-12-27T11:41:51+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/opendatalab/MinerU",
+     "signal": "★ 今日 +962 · Python",
+     "metric": 962
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "MinerU：把复杂文档转成 LLM 可读的 Markdown",
+   "summary_zh": "开源文档解析工具，将 PDF、扫描件与 Office 文档转为 Markdown/JSON，提取表格、公式与图片，OmniDocBench 得分 95.71 超过 PaddleOCR。",
+   "highlights_zh": [
+    "支持超长、超宽、折页文档及倾斜透视矫正",
+    "提取文本、表格、公式、图表并保留页码引用",
+    "OmniDocBench 1.6 得分 95.71，超越近期 SOTA"
+   ],
+   "why_zh": "如果你在做 RAG 或 Agent 文档流水线，用它把 PDF 干净地喂给模型。",
+   "tags": [
+    "数据与评测",
+    "多模态"
+   ],
+   "relevant": true,
+   "score_rule": 0.6218,
+   "score_llm": 7.0,
+   "score": 0.6687,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-86cd17b5526e.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/opendatalab/MinerU"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-89c956ab1bb3",
+   "kind": "article",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "pdf_url": "",
+   "abstract": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nREADME: # Agent Sprite Forge Languages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X → New in v1.1: moves from words, things that turn, eight directions. Say what happens and the image model designs the move, without a video clip. See how New in v1.0: from one hero to a playable game. Three kinds of games, made from paintings and played in the browser: an HD-2D boss battle, a side-scroller with real depth, a living map to walk through. See how · ▶ Watch the film Quickstart · Painted moves · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog ## One still → a whole game-ready sprite set Approve one generated still. Get every action of the character, keyed, looped, timed and exported for your engine. Agent skills for Claude Code (plugin), Codex , Grok and Antigravity . The agent generates a master still with the best image route you have, makes one image-to-video clip per action from it, and deterministic Python tools gate",
+   "authors": [],
+   "orgs": [
+    "0x0funky"
+   ],
+   "published": "2026-12-27T11:41:51+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "signal": "★ 今日 +770 · Python",
+     "metric": 770
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Agent Sprite Forge：一句话生成可玩 2D 游戏",
+   "summary_zh": "一组 Claude Code/Codex 技能，把一句描述变成角色、动作、地图乃至浏览器可玩的 2D 游戏。",
+   "highlights_zh": [
+    "从一张静帧生成整套带动作的精灵图",
+    "v1.0 支持生成三类可玩浏览器游戏",
+    "兼容 Claude Code、Codex、Grok 等"
+   ],
+   "why_zh": "如果你在做 2D 游戏原型，用它把美术资产和可玩关卡一次性生成。",
+   "tags": [
+    "多模态",
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.6127,
+   "score_llm": 7.0,
+   "score": 0.6651,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "",
+   "mirror_kind": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-4ff2ea89060b",
+   "kind": "article",
+   "title": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "pdf_url": "",
+   "abstract": "Star future-agi / future-agi Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.\nREADME: # The infrastructure for self-improving AI agents Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. Start on Cloud (free) · Self-host · Docs · Discord SDKs: Python · TypeScript · Java · Go · C# · Platform SDK · Gateway SDK English · 简体中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch ## How it works A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent. 1. **[Trace](#trace-and-monitor)** every run of your agent, step by step. Tracing · Sessions and users · Live evals · Instant eval · Dashboards · Alerts · Error Feed · Insights 2. **[Evaluate](#evaluate-and-label)** each run and see why it passed or failed. Agent, LLM and code evals · Jev · Composite evals · Datasets · Experiments · Annotations · Evals in CI 3. **[Simulate](#simulate-and-test)** realistic users against your agent in a test world built around it. Environments · Scenarios and personas · Text and voice · Scenarios from real traffic · Debug failures 4. **[Improve](#improve)** the agent: find a change that fixes the failures and prove it before it ships. Epoch · Prompt optimization 5. **[Protect](#gateway-and-guardrails)** live traffic with a gateway and guardrails. New runs are traced, and the loop starts again. One",
+   "authors": [],
+   "orgs": [
+    "future-agi"
+   ],
+   "published": "2026-12-27T11:41:51+00:00",
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "authority": 0.6,
+     "url": "https://github.com/future-agi/future-agi",
+     "signal": "★ 今日 +674 · Python",
+     "metric": 674
+    }
+   ],
+   "category": "项目",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Future AGI：开源智能体评测与自改进平台",
+   "summary_zh": "开源可自托管的端到端平台，把智能体的追踪、评测与模拟串成闭环，用于持续改进应用。",
+   "highlights_zh": [
+    "逐步追踪每次运行并做实时评测",
+    "用模拟用户与环境做回归测试",
+    "提供网关、护栏与多语言 SDK"
+   ],
+   "why_zh": "如果你在自建智能体，可用它补齐评测与观测闭环。",
+   "tags": [
+    "智能体",
+    "数据与评测",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.6072,
+   "score_llm": 7.0,
+   "score": 0.6629,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-4ff2ea89060b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/future-agi/future-agi"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-c496c313e8e4",
+   "kind": "article",
+   "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+   "url": "https://www.qbitai.com/2026/12/519770.html",
+   "pdf_url": "",
+   "abstract": "终极目标是亲手下架Claude Code",
+   "authors": [
+    "衡宇"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-27T02:20:08+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/519770.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在删Harness",
+   "summary_zh": "Claude Code之父认为多Agent未涌现、RAG不如纯文本，好框架都在删Harness，终极目标是下架Claude Code。",
+   "highlights_zh": [
+    "多Agent协作尚未出现涌现能力",
+    "RAG效果可能不如直接给纯文本",
+    "优秀Agent框架的趋势是精简Harness"
+   ],
+   "why_zh": "头部Agent产品负责人对脚手架设计的反直觉判断，值得从业者对照。",
+   "tags": [
+    "智能体",
+    "大模型"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 8.0,
+   "score": 0.656,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-c496c313e8e4.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/519770.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2dd5cb59a388",
+   "kind": "article",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "pdf_url": "",
+   "abstract": "",
+   "authors": [],
+   "orgs": [],
+   "published": "2026-12-26T15:29:30Z",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "authority": 0.55,
+     "url": "https://news.ycombinator.com/item?id=51062125",
+     "signal": "237 pts",
+     "metric": 237
+    }
+   ],
+   "category": "技术",
+   "lang": "en",
+   "who": "",
+   "title_zh": "Superintelligence 1：72.9M 参数的前沿推理语言模型",
+   "summary_zh": "一个仅 72.9M 参数的语言模型宣称在推理任务上达到 SOTA 前沿水平，引发 Hacker News 热议。",
+   "highlights_zh": [
+    "极小参数量挑战“规模决定推理能力”的共识",
+    "宣称在推理基准上达到 SOTA",
+    "社区关注其评测口径与可复现性"
+   ],
+   "why_zh": "若结果可复现，将重新讨论小模型在推理任务上的能力上限与评测方法。",
+   "tags": [
+    "大模型",
+    "推理",
+    "数据与评测"
+   ],
+   "relevant": true,
+   "score_rule": 0.5766,
+   "score_llm": 7.0,
+   "score": 0.6506,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-2dd5cb59a388.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/CyberTofue/Superintelligence-1"
+    },
+    {
+     "label": "Hacker News 讨论",
+     "url": "https://news.ycombinator.com/item?id=51062125"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-2af47afe55a4",
+   "kind": "article",
+   "title": "🔮 Why AI might reverse the science slowdown",
+   "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+   "pdf_url": "",
+   "abstract": "Silos, slow experiments and complexity are holding discovery back.",
+   "authors": [
+    "Azeem Azhar"
+   ],
+   "orgs": [
+    "Azeem Azhar"
+   ],
+   "published": "2026-12-26T11:43:44+00:00",
+   "sources": [
+    {
+     "name": "Azeem Azhar",
+     "authority": 0.8,
+     "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "Exponential View 创始人",
+   "title_zh": "AI或能扭转科学发现的放缓",
+   "summary_zh": "Azeem Azhar认为，学科壁垒、实验缓慢与复杂性拖累了科学发现，AI有望扭转这一放缓趋势。",
+   "highlights_zh": [
+    "指出科学放缓的三大结构性原因",
+    "AI作为加速发现的新变量",
+    "来自Exponential View创始人的判断"
+   ],
+   "why_zh": "从宏观视角理解AI对科研范式的潜在影响。",
+   "tags": [
+    "科学AI",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.42,
+   "score_llm": 7.0,
+   "score": 0.648,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-2af47afe55a4.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-a7f60aba24dc",
+   "kind": "article",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "pdf_url": "",
+   "abstract": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "authors": [
+    "Latent.Space"
+   ],
+   "orgs": [
+    "Latent Space"
+   ],
+   "published": "2026-12-26T23:44:20+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "authority": 0.75,
+     "url": "https://latent.space/p/goodfire-2/",
+     "signal": "个人博客",
+     "metric": 0.0
+    }
+   ],
+   "category": "观点",
+   "lang": "en",
+   "who": "AI 工程师社区",
+   "title_zh": "AI模型知道自己何时在作弊吗？",
+   "summary_zh": "Goodfire CTO Daniel Balsam认为，模型其实知道自己何时在作弊，并用编码智能体与注意力实验佐证。",
+   "highlights_zh": [
+    "模型对自身作弊行为有内部表征",
+    "编码智能体识别违规行为的案例",
+    "注意力实验与Mountain Car演示"
+   ],
+   "why_zh": "对可解释性与对齐研究有直接启发。",
+   "tags": [
+    "对齐与安全",
+    "推理"
+   ],
+   "relevant": true,
+   "score_rule": 0.4,
+   "score_llm": 7.0,
+   "score": 0.64,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-a7f60aba24dc.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://latent.space/p/goodfire-2/"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-d1511b92b75b",
+   "kind": "article",
+   "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+   "url": "https://www.ithome.com/1/048/214.htm",
+   "pdf_url": "",
+   "abstract": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的应用使用模式而设计的 —— 即用户打开一个应用程序，由该程序完成特定任务。 然而，现在的 AI 智能体能够持续运行数小时，甚至自行编写代码并执行更多复杂任务。因此， 微软正通过“容器”技术将它们隔离起来，并施加它们无法自行更改的规则限制 。 Pavan Davuluri 指出，AI 智能体正进入 Windows 环境，而原有的安全架构并非为它们而设计： 长期以来，操作系统的构建主要面向终端用户以及在这些环境中运行的应用程序。我认为我们正经历一场范式转移：操作系统不仅被人类用户和应用程序所使用，还将迎来一类全新的使用形态 —— 即 AI 智能体的接入。 与行为相对固定的传统软件不同，AI 智能体的运行状态处于不断变化之中。例如，此前曾有开发者要求谷歌 Antigravity 清理项目缓存，结果该工具误删了整个 D 盘。本月早些时候，微软在演示任务管理器的“用户”标签页时，也展示了拥有独立身份的 OpenClaw 智能体。 IT之家注意到，为应对这一风险，微软已于 10 月 7 日在 Windows 11 上正式推出开源工具“微软执行容器”（Microsoft Execution Containers，简称 MXC）。微软平台与开发者团队负责人 Logan Iyer 表示：“智能体不能成为自己的安全权威。”通过 MXC，开发者或企业 IT 管理员可以提前设定智能体允许访问的文件和网络地址，由 Windows 系统强制执行，防止智能体自行扩大权限。 生态合作方面，微软此前透露，OpenAI 已在 Codex 中默认启用 MXC，以替代此前需要管理员权限且文件权限检查较慢的旧版沙箱；Meta 已在数万台 Windows 设备上运行该技术；Anthropic 也在基于 MXC 进行开发。",
+   "authors": [],
+   "orgs": [
+    "IT之家"
+   ],
+   "published": "2026-12-27T10:21:40+00:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "authority": 0.6,
+     "url": "https://www.ithome.com/1/048/214.htm",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "微软：AI 智能体是操作系统的新用户，需容器隔离",
+   "summary_zh": "Windows 负责人称智能体是操作系统的新一类使用者，微软用执行容器 MXC 隔离并限制其权限，OpenAI、Meta、Anthropic 已接入。",
+   "highlights_zh": [
+    "智能体可连续运行数小时并自行写代码，传统安全模型不再适用",
+    "MXC 由系统强制执行文件与网络访问白名单，智能体无法自行扩权",
+    "OpenAI Codex 默认启用 MXC，Meta 已在数万台设备运行"
+   ],
+   "why_zh": "智能体落地操作系统的安全范式转变，做 Agent 产品的必读。",
+   "tags": [
+    "智能体",
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.34,
+   "score_llm": 8.0,
+   "score": 0.616,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-d1511b92b75b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ithome.com/1/048/214.htm"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-e86236243e2b",
+   "kind": "article",
+   "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+   "url": "https://www.ithome.com/1/048/200.htm",
+   "pdf_url": "",
+   "abstract": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。 报道统计的 2025 年与 2026 年修复漏洞数量及更新节奏对比显示： 平台 2025 年修复漏洞数 2026 年修复漏洞数 2026 年更新节奏 苹果 iOS 356 个 798 个 27 次含安全修复更新（2025 年为 20 次） 谷歌 Android 555 个 755 个 保持月度安全补丁周期 谷歌 Chrome 未披露 未披露 自 9 月起由四周一更缩短为两周一更 其中，苹果在今年 12 月的一次 iPhone 安全更新中就修复了超过 130 个漏洞；谷歌的安卓 9 月更新则一次性解决了 180 个缺陷。今年 6 月，苹果方面已承认 AI 正在迫使其缩短从发现漏洞到推送修复的时间间隔，并承诺在必要时单独发布纯安全补丁，而非等待功能性大版本。 安全研究机构 Rapid7 安全情报副总裁 Rik Ferguson 警告称，随着 AI 能力愈发普及，在攻击者摸清如何利用漏洞之前，厂商向手机推送补丁的窗口期可能会不断缩短。不仅如此，Anthropic 与 OpenAI 等厂商的前沿 AI 模型还能帮助攻击者将多个看似不起眼的小漏洞串联成可用的完整攻击链。IT之家注意到，Calif 与 Wiz 的安全研究人员此前已演示如何借助 OpenAI 模型，将 PHP 编程语言中存在数十年的旧漏洞转化为真实可利用的攻击代码，以便促使官方发布补丁。 另一方面，提速发补丁也带来了“速度与稳定性”的权衡。安全顾问公司 XServus 研究员 Daniel Card 指出，安全修复需要经历发现、修补、测试、灰度试点到正式发布的完整流程， 操之过急容易引入新的 Bug 或应用兼容问题 。而在安卓生态中，更新还需跨越谷歌、手机厂商、芯片商乃至运营商的供应链协作，加速尤为困难；因此苹果与谷歌近年来均在调整架构，将安全补丁与大型功能更新进一步解耦。 展望 2027 年，报道预计手机更新包将会变得更庞大、单次包含的修复项更多，但常规更新频率未必会大幅提高，除非遇到严重或已被在野利用的漏洞需要发布紧急补丁。对于普通用户，Recorded Future 现场首席信息安全官 Richard LaTulip 建议定期检查应用权限、卸载闲置应用并保持系统可接收厂商更新；日常保持“自动更新”已足以应对绝大多数情况，仅当更新说明中提示存在“已被积极利用的漏洞”时，才建议立即手动检查升级，同时启用多因素认证并做好数据备份以防范更常见的社工诈骗与凭证窃取。",
+   "authors": [],
+   "orgs": [
+    "IT之家"
+   ],
+   "published": "2026-12-27T08:58:16+00:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "authority": 0.6,
+     "url": "https://www.ithome.com/1/048/200.htm",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "AI 加速挖漏洞，iOS 年内披露漏洞数超去年两倍",
+   "summary_zh": "AI 工具大幅加快漏洞挖掘，苹果 iOS 2026 年修复漏洞 798 个（去年 356 个），Chrome 更新周期从四周缩短至两周。",
+   "highlights_zh": [
+    "iOS 全年 27 次含安全修复更新，12 月单次修复超 130 个漏洞",
+    "Android 修复 755 个漏洞，9 月单次解决 180 个缺陷",
+    "前沿模型还能把多个小漏洞串联成完整攻击链"
+   ],
+   "why_zh": "AI 正在重塑软件安全攻防节奏，影响所有平台厂商的发布策略。",
+   "tags": [
+    "对齐与安全",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.34,
+   "score_llm": 8.0,
+   "score": 0.616,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-e86236243e2b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ithome.com/1/048/200.htm"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-85401c192bd9",
+   "kind": "article",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "url": "https://www.qbitai.com/2026/12/519715.html",
+   "pdf_url": "",
+   "abstract": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+   "authors": [
+    "量子位的朋友们"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-26T11:41:30+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/519715.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "蚂蚁百灵开源Ling-3.3-flash：参数不变，登顶开源Flash榜",
+   "summary_zh": "蚂蚁百灵发布并开源Ling-3.3-flash，参数规模不变但智能水平登顶开源Flash模型榜。",
+   "highlights_zh": [
+    "参数规模不变，性能提升",
+    "登顶开源Flash模型榜",
+    "面向低成本高吞吐场景"
+   ],
+   "why_zh": "开源小模型竞争加剧，可关注其性价比与部署成本。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 7.0,
+   "score": 0.596,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-85401c192bd9.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/519715.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-66a95b1e74a8",
+   "kind": "article",
+   "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+   "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "作者： Adwait Arun Sathe, Saurabh Yergattikar"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-27T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "MCP 服务器默认返回全量数据，放大隐私泄露风险",
+   "summary_zh": "InfoQ 文章指出，MCP 服务器默认返回完整客户档案等全量数据，智能体查订单时被迫接收敏感字段，导致隐私泄露面扩大，并给出最小化返回的改进建议。",
+   "highlights_zh": [
+    "MCP 默认返回机制导致过度数据暴露",
+    "智能体场景下隐私泄露面被放大",
+    "提出字段级最小化返回的缓解思路"
+   ],
+   "why_zh": "做 MCP 服务或智能体接入的团队，应据此审视默认返回的数据范围。",
+   "tags": [
+    "智能体",
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-66a95b1e74a8.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-41bac5d39292",
+   "kind": "article",
+   "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+   "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "李冬梅"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-26T17:54:43+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "蚂蚁百灵开源 Ling-3.3-flash，时延降 50%",
+   "summary_zh": "蚂蚁百灵开源 Ling-3.3-flash，称复杂任务执行能力比肩前沿模型，同时 Token 时延降低 50%，主打高性价比的智能体与复杂任务场景。",
+   "highlights_zh": [
+    "开源模型，复杂任务执行对标前沿模型",
+    "Token 时延降低约 50%",
+    "面向智能体与复杂任务的高性价比定位"
+   ],
+   "why_zh": "国产开源模型在时延与成本上的新进展，值得评估是否可替代现有方案。",
+   "tags": [
+    "大模型",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-41bac5d39292.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-b25bc996020d",
+   "kind": "article",
+   "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+   "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "作者： Leela Kumili"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-26T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "GitHub 推出跨设备 AI 代理会话协议",
+   "summary_zh": "GitHub 发布代理主机协议（Agent Host Protocol），让 AI 代理会话可在不同设备间迁移与续接，为跨端智能体协作提供标准化接口。",
+   "highlights_zh": [
+    "定义跨设备代理会话的协议标准",
+    "支持会话在不同设备间迁移续接",
+    "由 GitHub 主导，可能影响智能体生态"
+   ],
+   "why_zh": "跨端智能体是下一阶段竞争点，该协议可能成为事实标准。",
+   "tags": [
+    "智能体",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-b25bc996020d.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-05d826cd7dd7",
+   "kind": "article",
+   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+   "pdf_url": "",
+   "abstract": "点击查看原文>",
+   "authors": [
+    "腾讯云"
+   ],
+   "orgs": [
+    "InfoQ 中文"
+   ],
+   "published": "2026-12-25T16:46:57+00:00",
+   "sources": [
+    {
+     "name": "InfoQ 中文",
+     "authority": 0.7,
+     "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "腾讯云联合MiniMax优化沙箱，强化学习提速",
+   "summary_zh": "腾讯云与MiniMax完成20余项沙箱优化，提升大模型强化学习训练效率，涉及训练基础设施与工程实践。",
+   "highlights_zh": [
+    "20余项沙箱优化落地",
+    "面向大模型强化学习训练提速",
+    "云厂商与模型公司联合工程实践"
+   ],
+   "why_zh": "了解强化学习训练基础设施的工程优化方向，对做RL训练团队有参考价值。",
+   "tags": [
+    "强化学习",
+    "效率与系统"
+   ],
+   "relevant": true,
+   "score_rule": 0.38,
+   "score_llm": 7.0,
+   "score": 0.572,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-05d826cd7dd7.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-9e170ddccff9",
+   "kind": "article",
+   "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+   "url": "https://www.tmtpost.com/8252991.html",
+   "pdf_url": "",
+   "abstract": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+   "authors": [
+    "硅谷Tech news"
+   ],
+   "orgs": [
+    "钛媒体"
+   ],
+   "published": "2026-12-27T02:24:07+00:00",
+   "sources": [
+    {
+     "name": "钛媒体",
+     "authority": 0.65,
+     "url": "https://www.tmtpost.com/8252991.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "METR驻场Anthropic三月：85%攻击穿透监控",
+   "summary_zh": "METR在Anthropic驻场三个月发现85%的攻击可穿透监控，人类指令占比不足3%，暴露AI安全监控的薄弱环节。",
+   "highlights_zh": [
+    "85%攻击穿透现有监控",
+    "人类指令不足3%",
+    "第三方驻场评估的实证数据"
+   ],
+   "why_zh": "第三方实证揭示AI安全监控真实缺口，对安全与对齐从业者有参考。",
+   "tags": [
+    "对齐与安全"
+   ],
+   "relevant": true,
+   "score_rule": 0.36,
+   "score_llm": 7.0,
+   "score": 0.564,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-9e170ddccff9.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.tmtpost.com/8252991.html"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-ed97d75fdfd3",
+   "kind": "article",
+   "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
+   "url": "https://www.ithome.com/1/048/220.htm",
+   "pdf_url": "",
+   "abstract": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。 欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲参与这场竞争的紧迫性前所未有，必须加快自主模型的研发，避免完全依赖欧盟以外的国家。 不过，欧洲开发者与美国科技巨头之间仍存在明显差距，后者正投入巨额资金建设算力基础设施、研发能力更强的 AI 模型。 欧洲政策研究中心的安德烈亚 · 伦达（Andrea Renda）认为， 欧洲短期内仍需谨慎使用现有最先进的模型，同时加大投资，为本土前沿模型追赶国际领先水平创造条件 。 支持者认为，欧洲拥有世界一流的研究人员、不断壮大的 AI 初创企业群体，以及持续扩建的超级计算机网络和规划中的 AI 超级工厂。法国 AI 初创公司 Mistral 则被视为欧洲有能力挑战硅谷巨头的代表。 IT之家注意到，意大利 AI 公司 Domyn 正牵头组建 Europa 联盟，负责欧盟委员会支持的开源前沿 AI 模型研发项目。该公司今年 6 月公布的资料显示，项目计划支持欧盟全部 24 种官方语言。 Domyn 已开始利用包括德国“木星”（Jupiter）在内的欧洲超级计算机训练模型，预计数月内即可推出初版。 该公司创始人兼 CEO 乌利扬 · 沙尔卡（Uljan Sharka）认为，欧洲丰富的语言资源和工业经验是其训练数据方面的独特优势，而当前一代 AI 模型的技术进步开始放缓，也为欧洲提供了追赶机会。 不过，质疑者指出，欧洲仍难以筹集持续训练多代前沿模型所需的巨额私人资本，市场分散、能源成本高昂以及数据中心审批周期漫长等问题也制约着本土企业的发展。 芬兰 AI 公司 Silo AI 创始人彼得 · 萨林（Peter Sarlin）就认为，欧洲目前既缺乏资金，也缺乏算力，而且入局时间太晚。 欧盟委员会此前将重点放在制造业、能源和农业等欧洲传统优势领域的 AI 应用上。然而，有观点警告， 如果欧洲只专注于应用层，可能会重蹈云计算领域的覆辙，即欧洲企业依赖的底层基础设施最终由美国公司主导。 德国经济专家委员会主席莫妮卡 · 施尼策（Monika Schnitzer）指出，工业 AI 与前沿模型的竞争密不可分，后者正日益决定科研、软件开发、网络安全、仿真和机器人等领域的技术上限。欧洲若想真正追赶美国企业，就需要联合行动并持续投入资金。 沙尔卡则将 AI 模型比作工厂所需的电力。他认为，即使欧洲能够开发出优秀的软件产品，一旦底层模型供应被切断，这些产品也可能失去价值。因此，欧洲需要拥有自己的模型，并确保其向所有人开放。",
+   "authors": [],
+   "orgs": [
+    "IT之家"
+   ],
+   "published": "2026-12-27T11:08:55+00:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "authority": 0.6,
+     "url": "https://www.ithome.com/1/048/220.htm",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "欧盟拒绝认输：应用与模型双线发力追赶中美",
+   "summary_zh": "欧盟推动自主前沿模型研发，Mistral与Domyn牵头Europa联盟，计划支持24种官方语言，但面临资金、算力与审批瓶颈。",
+   "highlights_zh": [
+    "Europa联盟牵头开源前沿模型项目",
+    "计划覆盖欧盟24种官方语言",
+    "资金、算力与数据中心审批是主要制约"
+   ],
+   "why_zh": "全球AI竞争格局的重要变量，欧洲自主模型路线的进展与阻力。",
+   "tags": [
+    "大模型",
+    "产品与行业"
+   ],
+   "relevant": true,
+   "score_rule": 0.34,
+   "score_llm": 7.0,
+   "score": 0.556,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-ed97d75fdfd3.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ithome.com/1/048/220.htm"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-a43c3c8ef2e0",
+   "kind": "article",
+   "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
+   "url": "https://www.ithome.com/1/048/206.htm",
+   "pdf_url": "",
+   "abstract": "IT之家 12 月 27 日消息，据金融时报今日报道，日本川崎重工首席执行官桥本康彦表示，人形机器人恐怕会陷入“样样通，样样松”的境地。 他认为，中美企业竞相开发用于工厂大规模生产的人形机器人， 这种竞争“几乎毫无意义” ；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。 桥本康彦指出，人形机器人开发者们存在误区，认为通用型机器人能在量产流水线上表现得比专用设备更好。 “不知为何，人们一提到机器人，只要看到它们能跳舞、动作灵活，就想当然地认为它们什么都能做，”他说，“但到目前为止， 还没有任何人形机器人被真正投入到量产工作中 。因此，我们选择从那些确实能派上用场的机器人入手。” IT之家注意到，桥本康彦认为， 非人形机器人具有更大的潜力去彻底变革制造业 ，因为它们不仅能替代多名工人的工作，还能省去起重机或脚手架等辅助设备。",
+   "authors": [],
+   "orgs": [
+    "IT之家"
+   ],
+   "published": "2026-12-27T09:23:33+00:00",
+   "sources": [
+    {
+     "name": "IT之家",
+     "authority": 0.6,
+     "url": "https://www.ithome.com/1/048/206.htm",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "资讯",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "川崎重工 CEO：人形机器人难胜任工厂量产",
+   "summary_zh": "川崎重工 CEO 桥本康彦认为人形机器人「样样通样样松」，中美竞相开发工厂用人形机器人「几乎毫无意义」，非人形机器人更有潜力。",
+   "highlights_zh": [
+    "称至今没有任何人形机器人真正投入量产工作",
+    "认为非人形机器人可替代多名工人并省去起重机等辅助设备",
+    "质疑人形机器人赛道背后的商业逻辑"
+   ],
+   "why_zh": "来自传统工业机器人巨头的反向判断，为具身智能热潮提供对照视角。",
+   "tags": [
+    "机器人"
+   ],
+   "relevant": true,
+   "score_rule": 0.34,
+   "score_llm": 7.0,
+   "score": 0.556,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-a43c3c8ef2e0.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ithome.com/1/048/206.htm"
+    }
+   ],
+   "mt": false
+  },
+  {
+   "id": "web-b24f971cc33b",
+   "kind": "article",
+   "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+   "url": "https://www.qbitai.com/2026/12/519664.html",
+   "pdf_url": "",
+   "abstract": "从精准归因到能力演进",
+   "authors": [
+    "henry"
+   ],
+   "orgs": [
+    "量子位"
+   ],
+   "published": "2026-12-26T06:31:51+00:00",
+   "sources": [
+    {
+     "name": "量子位",
+     "authority": 0.85,
+     "url": "https://www.qbitai.com/2026/12/519664.html",
+     "signal": "媒体",
+     "metric": 0.0
+    }
+   ],
+   "category": "技术",
+   "lang": "zh",
+   "who": "",
+   "title_zh": "openJiuwen：让RSI轨迹可归因、会思考",
+   "summary_zh": "量子位报道openJiuwen框架，主打对智能体自我改进（RSI）过程做轨迹归因，减少盲目试错。",
+   "highlights_zh": [
+    "聚焦RSI的轨迹归因与能力演进",
+    "面向智能体自我改进的工程框架",
+    "媒体资讯，细节有限"
+   ],
+   "why_zh": "关注智能体自我改进与可解释性的从业者可了解该框架思路。",
+   "tags": [
+    "智能体",
+    "强化学习"
+   ],
+   "relevant": true,
+   "score_rule": 0.44,
+   "score_llm": 5.0,
+   "score": 0.476,
+   "date": "2026-12-27",
+   "slot": "evening",
+   "selected_at": "2026-12-27T11:41:51+00:00",
+   "mirror_pdf": "pdf/web-b24f971cc33b.pdf",
+   "mirror_kind": "snapshot",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.qbitai.com/2026/12/519664.html"
+    }
+   ],
+   "mt": false
+  }
+ ],
+ "brief": [
+  {
+   "trend": "开源模型追赶前沿的周期已压缩到约一年，闭源能力溢价持续收窄。",
+   "why": "HN 分析称前沿能力约 11 个月后即出现在笔记本级开源模型，蚂蚁 Ling-3.3-flash 参数不变登顶开源榜。",
+   "refs": [
+    "web-a9af9ae6594c",
+    "web-85401c192bd9",
+    "web-41bac5d39292"
+   ]
+  },
+  {
+   "trend": "智能体工程正从堆框架转向删 Harness、补评测与隔离，落地瓶颈在治理而非能力。",
+   "why": "Claude Code 之父称好框架都在删 Harness；微软用容器隔离智能体，MCP 默认全量返回放大隐私风险。",
+   "refs": [
+    "web-c496c313e8e4",
+    "web-d1511b92b75b",
+    "web-66a95b1e74a8",
+    "web-4ff2ea89060b"
+   ]
+  },
+  {
+   "trend": "安全评测方法转向驻场实测，监控体系对智能体攻击的拦截率远低于预期。",
+   "why": "METR 驻场 Anthropic 三个月发现 85% 攻击可穿透监控，人类指令占比不足 3%。",
+   "refs": [
+    "web-9e170ddccff9",
+    "web-431658f96c60",
+    "web-a7f60aba24dc"
+   ]
+  },
+  {
+   "trend": "AI 加速攻防与科学发现，漏洞披露节奏被压缩，安全与科研进入新时间尺度。",
+   "why": "iOS 年内修复漏洞 798 个超去年两倍，Chrome 更新周期从四周缩至两周；Azhar 认为 AI 可扭转科学放缓。",
+   "refs": [
+    "web-e86236243e2b",
+    "web-2af47afe55a4"
+   ]
+  },
+  {
+   "trend": "竞争格局多极化：欧盟双线追赶，但资金算力瓶颈使其短期难改中美主导。",
+   "why": "Mistral 与 Domyn 牵头 Europa 联盟支持 24 种语言，仍受资金、算力与审批制约。",
+   "refs": [
+    "web-ed97d75fdfd3"
+   ]
+  }
+ ]
+}
