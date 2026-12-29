@@ -1,15 +1,13 @@
-2026-12-29 06:08:17,476 INFO source hf_daily           -> 5 items
-2026-12-29 06:08:18,189 INFO source hackernews         -> 13 items
-2026-12-29 06:08:23,022 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-29 06:08:26,975 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-29 06:08:41,734 INFO source rss                -> 63 items
-2026-12-29 06:08:44,193 INFO source html_lists         -> 0 items
-2026-12-29 06:08:44,193 INFO source x                  -> 0 items
-2026-12-29 06:09:35,222 INFO source arxiv_search       -> 23 items
-2026-12-29 06:09:43,880 INFO source github             -> 20 items
-2026-12-29 06:09:59,390 INFO candidates: 124 (stale dropped 16, new 103)
-2026-12-29 06:11:13,789 INFO llm judged 94/94 (calls=12)
-2026-12-29 06:11:16,428 WARNING snapshot https://twitter.com/addyosmani/status/2137276318526148657: blocked or empty page
-2026-12-29 06:11:18,520 WARNING snapshot https://thezvi.wordpress.com/2026/12/28/claude-opus-5-6-is-capable-but-troubled/: blocked or empty page
-2026-12-29 06:11:20,599 WARNING snapshot https://thezvi.wordpress.com/2026/12/27/ode-to-a-wedding/: blocked or empty page
-2026-12-29 06:13:18,827 INFO run done: {"at": "2026-12-29T06:08:17+00:00", "slot": "noon", "candidates": 124, "new": 103, "stale": 16, "judged": 94, "selected": 22, "mirrored": 16, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 5, "Hacker News": 13, "量子位": 10, "IT之家": 23, "爱范儿": 8, "少数派": 3, "钛媒体": 3, "InfoQ 中文": 12, "Latent Space": 1, "Zvi Mowshowitz": 2, "Google DeepMind": 1, "arXiv 新论文": 23, "GitHub Trending": 14, "GitHub 新项目": 6}, "llm": true, "translated": 0}
+2026-12-29 13:26:53,285 INFO source hf_daily           -> 9 items
+2026-12-29 13:26:53,608 INFO source hackernews         -> 11 items
+2026-12-29 13:26:57,225 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-29 13:27:01,499 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2026-12-29 13:27:14,237 INFO source rss                -> 53 items
+2026-12-29 13:27:16,158 INFO source html_lists         -> 0 items
+2026-12-29 13:27:16,158 INFO source x                  -> 0 items
+2026-12-29 13:27:17,121 INFO source arxiv_search       -> 60 items
+2026-12-29 13:27:24,148 INFO source github             -> 20 items
+2026-12-29 13:27:24,150 INFO candidates: 152 (stale dropped 8, new 123)
+2026-12-29 13:28:48,952 INFO llm judged 100/100 (calls=13)
+2026-12-29 13:28:53,357 WARNING snapshot https://twitter.com/centendwiz/status/2137249654743941211: blocked or empty page
+2026-12-29 13:31:43,763 INFO run done: {"at": "2026-12-29T13:26:52+00:00", "slot": "evening", "candidates": 152, "new": 123, "stale": 8, "judged": 100, "selected": 21, "mirrored": 19, "by_category": {"技术": 4, "资讯": 13, "项目": 3, "观点": 1}, "by_source": {"HF Daily Papers": 9, "arXiv 新论文": 60, "Hacker News": 11, "量子位": 10, "IT之家": 10, "爱范儿": 9, "少数派": 3, "钛媒体": 4, "InfoQ 中文": 12, "Latent Space": 2, "Zvi Mowshowitz": 2, "Google DeepMind": 1, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}

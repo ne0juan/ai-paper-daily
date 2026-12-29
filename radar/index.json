@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-29T06:08:17+00:00",
+ "updated": "2026-12-29T13:26:52+00:00",
  "days": [
   {
    "date": "2026-12-29",
-   "count": 22,
+   "count": 43,
    "slots": {
-    "noon": 22
+    "noon": 22,
+    "evening": 21
    }
   },
   {
@@ -612,38 +613,37 @@
    }
   }
  ],
- "total": 3546,
+ "total": 3567,
  "last_run": {
-  "at": "2026-12-29T06:08:17+00:00",
-  "slot": "noon",
-  "candidates": 124,
-  "new": 103,
-  "stale": 16,
-  "judged": 94,
-  "selected": 22,
-  "mirrored": 16,
+  "at": "2026-12-29T13:26:52+00:00",
+  "slot": "evening",
+  "candidates": 152,
+  "new": 123,
+  "stale": 8,
+  "judged": 100,
+  "selected": 21,
+  "mirrored": 19,
   "by_category": {
-   "资讯": 11,
    "技术": 4,
-   "观点": 3,
+   "资讯": 13,
    "项目": 3,
-   "论文": 1
+   "观点": 1
   },
   "by_source": {
-   "HF Daily Papers": 5,
-   "Hacker News": 13,
+   "HF Daily Papers": 9,
+   "arXiv 新论文": 60,
+   "Hacker News": 11,
    "量子位": 10,
-   "IT之家": 23,
-   "爱范儿": 8,
+   "IT之家": 10,
+   "爱范儿": 9,
    "少数派": 3,
-   "钛媒体": 3,
+   "钛媒体": 4,
    "InfoQ 中文": 12,
-   "Latent Space": 1,
+   "Latent Space": 2,
    "Zvi Mowshowitz": 2,
    "Google DeepMind": 1,
-   "arXiv 新论文": 23,
-   "GitHub Trending": 14,
-   "GitHub 新项目": 6
+   "GitHub Trending": 13,
+   "GitHub 新项目": 7
   },
   "llm": true,
   "translated": 0
