@@ -1,13 +1,12 @@
-2026-12-29 13:26:53,285 INFO source hf_daily           -> 9 items
-2026-12-29 13:26:53,608 INFO source hackernews         -> 11 items
-2026-12-29 13:26:57,225 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-29 13:27:01,499 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-29 13:27:14,237 INFO source rss                -> 53 items
-2026-12-29 13:27:16,158 INFO source html_lists         -> 0 items
-2026-12-29 13:27:16,158 INFO source x                  -> 0 items
-2026-12-29 13:27:17,121 INFO source arxiv_search       -> 60 items
-2026-12-29 13:27:24,148 INFO source github             -> 20 items
-2026-12-29 13:27:24,150 INFO candidates: 152 (stale dropped 8, new 123)
-2026-12-29 13:28:48,952 INFO llm judged 100/100 (calls=13)
-2026-12-29 13:28:53,357 WARNING snapshot https://twitter.com/centendwiz/status/2137249654743941211: blocked or empty page
-2026-12-29 13:31:43,763 INFO run done: {"at": "2026-12-29T13:26:52+00:00", "slot": "evening", "candidates": 152, "new": 123, "stale": 8, "judged": 100, "selected": 21, "mirrored": 19, "by_category": {"技术": 4, "资讯": 13, "项目": 3, "观点": 1}, "by_source": {"HF Daily Papers": 9, "arXiv 新论文": 60, "Hacker News": 11, "量子位": 10, "IT之家": 10, "爱范儿": 9, "少数派": 3, "钛媒体": 4, "InfoQ 中文": 12, "Latent Space": 2, "Zvi Mowshowitz": 2, "Google DeepMind": 1, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
+2026-12-29 18:41:52,122 INFO source hf_daily           -> 10 items
+2026-12-29 18:41:57,862 INFO source hackernews         -> 13 items
+2026-12-29 18:42:00,096 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-29 18:42:03,448 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2026-12-29 18:42:14,490 INFO source rss                -> 57 items
+2026-12-29 18:42:16,889 INFO source html_lists         -> 0 items
+2026-12-29 18:42:16,889 INFO source x                  -> 0 items
+2026-12-29 18:42:17,321 INFO source arxiv_search       -> 58 items
+2026-12-29 18:42:26,614 INFO source github             -> 20 items
+2026-12-29 18:42:26,615 INFO candidates: 156 (stale dropped 76, new 70)
+2026-12-29 18:43:07,545 INFO llm judged 70/70 (calls=9)
+2026-12-29 18:44:25,449 INFO run done: {"at": "2026-12-29T18:41:51+00:00", "slot": "morning", "candidates": 156, "new": 70, "stale": 76, "judged": 70, "selected": 21, "mirrored": 21, "by_category": {"项目": 3, "资讯": 12, "观点": 2, "技术": 4}, "by_source": {"HF Daily Papers": 10, "arXiv 新论文": 58, "Hacker News": 13, "量子位": 10, "IT之家": 15, "爱范儿": 9, "少数派": 3, "钛媒体": 4, "InfoQ 中文": 12, "Latent Space": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 1, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
