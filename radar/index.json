@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:28:02+00:00",
+ "updated": "2026-12-29T06:08:17+00:00",
  "days": [
   {
    "date": "2026-12-29",
-   "count": 21,
+   "count": 22,
    "slots": {
-    "morning": 21
+    "noon": 22
    }
   },
   {
@@ -612,35 +612,36 @@
    }
   }
  ],
- "total": 3545,
+ "total": 3546,
  "last_run": {
-  "at": "2026-12-28T21:28:02+00:00",
-  "slot": "morning",
-  "candidates": 88,
-  "new": 69,
-  "stale": 14,
-  "judged": 69,
-  "selected": 21,
-  "mirrored": 17,
+  "at": "2026-12-29T06:08:17+00:00",
+  "slot": "noon",
+  "candidates": 124,
+  "new": 103,
+  "stale": 16,
+  "judged": 94,
+  "selected": 22,
+  "mirrored": 16,
   "by_category": {
-   "技术": 4,
-   "项目": 3,
    "资讯": 11,
-   "观点": 3
+   "技术": 4,
+   "观点": 3,
+   "项目": 3,
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 4,
-   "Hacker News": 11,
+   "HF Daily Papers": 5,
+   "Hacker News": 13,
    "量子位": 10,
-   "IT之家": 14,
-   "爱范儿": 5,
-   "少数派": 2,
-   "钛媒体": 6,
-   "InfoQ 中文": 10,
-   "Latent Space": 2,
-   "Tomasz Tunguz": 1,
+   "IT之家": 23,
+   "爱范儿": 8,
+   "少数派": 3,
+   "钛媒体": 3,
+   "InfoQ 中文": 12,
+   "Latent Space": 1,
    "Zvi Mowshowitz": 2,
    "Google DeepMind": 1,
+   "arXiv 新论文": 23,
    "GitHub Trending": 14,
    "GitHub 新项目": 6
   },
