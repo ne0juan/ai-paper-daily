@@ -1,12 +1,12 @@
-2026-12-29 18:41:52,122 INFO source hf_daily           -> 10 items
-2026-12-29 18:41:57,862 INFO source hackernews         -> 13 items
-2026-12-29 18:42:00,096 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
-2026-12-29 18:42:03,448 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-29 18:42:14,490 INFO source rss                -> 57 items
-2026-12-29 18:42:16,889 INFO source html_lists         -> 0 items
-2026-12-29 18:42:16,889 INFO source x                  -> 0 items
-2026-12-29 18:42:17,321 INFO source arxiv_search       -> 58 items
-2026-12-29 18:42:26,614 INFO source github             -> 20 items
-2026-12-29 18:42:26,615 INFO candidates: 156 (stale dropped 76, new 70)
-2026-12-29 18:43:07,545 INFO llm judged 70/70 (calls=9)
-2026-12-29 18:44:25,449 INFO run done: {"at": "2026-12-29T18:41:51+00:00", "slot": "morning", "candidates": 156, "new": 70, "stale": 76, "judged": 70, "selected": 21, "mirrored": 21, "by_category": {"项目": 3, "资讯": 12, "观点": 2, "技术": 4}, "by_source": {"HF Daily Papers": 10, "arXiv 新论文": 58, "Hacker News": 13, "量子位": 10, "IT之家": 15, "爱范儿": 9, "少数派": 3, "钛媒体": 4, "InfoQ 中文": 12, "Latent Space": 2, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 1, "GitHub Trending": 13, "GitHub 新项目": 7}, "llm": true, "translated": 0}
+2026-12-30 05:13:29,663 INFO source hf_daily           -> 8 items
+2026-12-30 05:13:30,050 INFO source hackernews         -> 10 items
+2026-12-30 05:13:34,618 WARNING rss 极客公园 failed: 403 for https://www.geekpark.net/rss
+2026-12-30 05:13:39,311 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2026-12-30 05:13:50,168 INFO source rss                -> 64 items
+2026-12-30 05:13:52,330 INFO source html_lists         -> 0 items
+2026-12-30 05:13:52,330 INFO source x                  -> 0 items
+2026-12-30 05:14:50,127 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-30 05:14:58,804 INFO source github             -> 20 items
+2026-12-30 05:14:58,805 INFO candidates: 102 (stale dropped 18, new 74)
+2026-12-30 05:15:50,223 INFO llm judged 74/74 (calls=10)
+2026-12-30 05:17:29,164 INFO run done: {"at": "2026-12-30T05:13:29+00:00", "slot": "noon", "candidates": 102, "new": 74, "stale": 18, "judged": 74, "selected": 18, "mirrored": 17, "by_category": {"项目": 3, "资讯": 11, "观点": 3, "技术": 1}, "by_source": {"HF Daily Papers": 8, "Hacker News": 10, "量子位": 10, "IT之家": 19, "爱范儿": 9, "少数派": 3, "钛媒体": 6, "InfoQ 中文": 9, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 3, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "GitHub Trending": 14, "GitHub 新项目": 6}, "llm": true, "translated": 0}
