@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T05:13:29+00:00",
+ "updated": "2026-12-30T12:41:56+00:00",
  "days": [
   {
    "date": "2026-12-30",
-   "count": 18,
+   "count": 22,
    "slots": {
-    "noon": 18
+    "evening": 22
    }
   },
   {
@@ -619,38 +619,42 @@
    }
   }
  ],
- "total": 3564,
+ "total": 3568,
  "last_run": {
-  "at": "2026-12-30T05:13:29+00:00",
-  "slot": "noon",
-  "candidates": 102,
-  "new": 74,
-  "stale": 18,
-  "judged": 74,
-  "selected": 18,
-  "mirrored": 17,
+  "at": "2026-12-30T12:41:56+00:00",
+  "slot": "evening",
+  "candidates": 176,
+  "new": 153,
+  "stale": 16,
+  "judged": 100,
+  "selected": 22,
+  "mirrored": 20,
   "by_category": {
+   "技术": 4,
    "项目": 3,
    "资讯": 11,
    "观点": 3,
-   "技术": 1
+   "论文": 1
   },
   "by_source": {
-   "HF Daily Papers": 8,
+   "HF Daily Papers": 15,
    "Hacker News": 10,
    "量子位": 10,
-   "IT之家": 19,
-   "爱范儿": 9,
+   "极客公园": 8,
+   "IT之家": 18,
+   "爱范儿": 8,
    "少数派": 3,
-   "钛媒体": 6,
-   "InfoQ 中文": 9,
+   "钛媒体": 4,
+   "InfoQ 中文": 10,
    "Simon Willison": 1,
    "Nathan Lambert": 1,
-   "Latent Space": 3,
+   "Latent Space": 4,
+   "Azeem Azhar": 1,
    "Tomasz Tunguz": 1,
    "Zvi Mowshowitz": 2,
-   "GitHub Trending": 14,
-   "GitHub 新项目": 6
+   "arXiv 新论文": 60,
+   "GitHub Trending": 16,
+   "GitHub 新项目": 4
   },
   "llm": true,
   "translated": 0
