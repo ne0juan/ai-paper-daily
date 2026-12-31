@@ -1,12 +1,12 @@
-2026-12-31 12:58:14,891 INFO source hf_daily           -> 18 items
-2026-12-31 12:58:15,166 INFO source hackernews         -> 9 items
-2026-12-31 12:58:29,469 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-31 12:58:39,772 INFO source rss                -> 68 items
-2026-12-31 12:58:41,112 INFO source html_lists         -> 0 items
-2026-12-31 12:58:41,112 INFO source x                  -> 0 items
-2026-12-31 12:58:41,396 INFO source arxiv_search       -> 60 items
-2026-12-31 12:58:49,693 INFO source github             -> 20 items
-2026-12-31 12:58:49,830 INFO candidates: 174 (stale dropped 15, new 156)
-2026-12-31 12:59:59,694 INFO llm judged 100/100 (calls=13)
-2026-12-31 13:00:12,288 WARNING snapshot https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/: blocked or empty page
-2026-12-31 13:01:16,715 INFO run done: {"at": "2026-12-31T12:58:14+00:00", "slot": "evening", "candidates": 174, "new": 156, "stale": 15, "judged": 100, "selected": 22, "mirrored": 20, "by_category": {"技术": 4, "项目": 3, "观点": 4, "资讯": 10, "论文": 1}, "by_source": {"HF Daily Papers": 18, "Hacker News": 9, "GitHub 新项目": 9, "量子位": 9, "极客公园": 8, "IT之家": 8, "爱范儿": 8, "少数派": 2, "钛媒体": 5, "InfoQ 中文": 16, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Sebastian Raschka": 1, "arXiv 新论文": 60, "GitHub Trending": 11}, "llm": true, "translated": 0}
+2026-12-31 18:34:31,744 INFO source hf_daily           -> 18 items
+2026-12-31 18:34:32,001 INFO source hackernews         -> 11 items
+2026-12-31 18:34:41,944 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2026-12-31 18:34:51,731 INFO source rss                -> 78 items
+2026-12-31 18:34:53,408 INFO source html_lists         -> 0 items
+2026-12-31 18:34:53,408 INFO source x                  -> 0 items
+2026-12-31 18:34:53,863 INFO source arxiv_search       -> 51 items
+2026-12-31 18:35:00,828 INFO source github             -> 20 items
+2026-12-31 18:35:00,830 INFO candidates: 177 (stale dropped 74, new 99)
+2026-12-31 18:36:01,454 INFO llm judged 92/92 (calls=12)
+2026-12-31 18:36:04,301 WARNING snapshot https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/: blocked or empty page
+2026-12-31 18:37:34,019 INFO run done: {"at": "2026-12-31T18:34:31+00:00", "slot": "morning", "candidates": 177, "new": 99, "stale": 74, "judged": 92, "selected": 22, "mirrored": 19, "by_category": {"项目": 3, "观点": 3, "资讯": 11, "技术": 4, "论文": 1}, "by_source": {"HF Daily Papers": 18, "Hacker News": 11, "GitHub 新项目": 8, "量子位": 10, "极客公园": 7, "IT之家": 13, "爱范儿": 8, "少数派": 2, "钛媒体": 7, "InfoQ 中文": 15, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 3, "Timothy B. Lee": 2, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "arXiv 新论文": 51, "GitHub Trending": 12}, "llm": true, "translated": 0}
