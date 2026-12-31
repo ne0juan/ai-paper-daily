@@ -1,12 +1,17 @@
-2026-12-30 23:22:27,321 INFO source hf_daily           -> 16 items
-2026-12-30 23:22:27,616 INFO source hackernews         -> 9 items
-2026-12-30 23:22:48,730 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-30 23:23:00,300 INFO source rss                -> 69 items
-2026-12-30 23:23:02,361 INFO source html_lists         -> 0 items
-2026-12-30 23:23:02,361 INFO source x                  -> 0 items
-2026-12-30 23:23:02,875 INFO source arxiv_search       -> 60 items
-2026-12-30 23:23:11,271 INFO source github             -> 20 items
-2026-12-30 23:23:11,334 INFO candidates: 174 (stale dropped 77, new 93)
-2026-12-30 23:24:14,448 INFO llm judged 93/93 (calls=12)
-2026-12-30 23:24:17,566 WARNING snapshot https://twitter.com/GeorgeLubaretsi/status/2138044288638337072: blocked or empty page
-2026-12-30 23:25:35,761 INFO run done: {"at": "2026-12-30T23:22:26+00:00", "slot": "morning", "candidates": 174, "new": 93, "stale": 77, "judged": 93, "selected": 21, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3}, "by_source": {"HF Daily Papers": 16, "Hacker News": 9, "量子位": 10, "极客公园": 8, "IT之家": 15, "爱范儿": 8, "少数派": 3, "钛媒体": 3, "InfoQ 中文": 10, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Azeem Azhar": 1, "Tomasz Tunguz": 2, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "arXiv 新论文": 60, "GitHub Trending": 15, "GitHub 新项目": 5}, "llm": true, "translated": 0}
+2026-12-31 05:16:49,682 INFO source hf_daily           -> 8 items
+2026-12-31 05:16:50,014 INFO source hackernews         -> 8 items
+2026-12-31 05:16:59,397 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2026-12-31 05:17:12,350 INFO source rss                -> 74 items
+2026-12-31 05:17:14,307 INFO source html_lists         -> 0 items
+2026-12-31 05:17:14,307 INFO source x                  -> 0 items
+2026-12-31 05:17:27,617 WARNING source arxiv_search failed: 429 for https://export.arxiv.org/api/query
+2026-12-31 05:17:33,851 INFO source github             -> 20 items
+2026-12-31 05:18:08,172 INFO candidates: 110 (stale dropped 15, new 92)
+2026-12-31 05:18:58,091 INFO llm judged 80/80 (calls=10)
+2026-12-31 05:19:00,678 WARNING snapshot https://twitter.com/GeorgeLubaretsi/status/2138044288638337072: blocked or empty page
+2026-12-31 05:19:02,847 WARNING snapshot https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/: blocked or empty page
+2026-12-31 05:20:15,198 WARNING snapshot http://www.geekpark.net/news/376183: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://www.geekpark.net/news/376183", waiting until "domcontentloaded"
+
+2026-12-31 05:20:29,589 INFO run done: {"at": "2026-12-31T05:16:49+00:00", "slot": "noon", "candidates": 110, "new": 92, "stale": 15, "judged": 80, "selected": 20, "mirrored": 17, "by_category": {"资讯": 11, "观点": 3, "技术": 3, "项目": 3}, "by_source": {"HF Daily Papers": 8, "Hacker News": 8, "量子位": 10, "极客公园": 8, "IT之家": 17, "爱范儿": 6, "少数派": 3, "钛媒体": 7, "InfoQ 中文": 12, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "GitHub Trending": 16, "GitHub 新项目": 4}, "llm": true, "translated": 0}
