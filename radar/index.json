@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T13:32:11+00:00",
+ "updated": "2027-01-01T18:48:09+00:00",
  "days": [
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "count": 21,
    "slots": {
-    "evening": 21
+    "morning": 21
    }
   },
   {
@@ -621,29 +621,29 @@
  ],
  "total": 3567,
  "last_run": {
-  "at": "2027-01-01T13:32:11+00:00",
-  "slot": "evening",
-  "candidates": 166,
-  "new": 154,
-  "stale": 9,
-  "judged": 100,
+  "at": "2027-01-01T18:48:09+00:00",
+  "slot": "morning",
+  "candidates": 165,
+  "new": 77,
+  "stale": 86,
+  "judged": 77,
   "selected": 21,
-  "mirrored": 20,
+  "mirrored": 19,
   "by_category": {
-   "项目": 3,
    "资讯": 11,
    "观点": 3,
+   "项目": 3,
    "技术": 4
   },
   "by_source": {
    "HF Daily Papers": 9,
-   "Hacker News": 9,
+   "Hacker News": 10,
    "量子位": 9,
-   "极客公园": 4,
-   "IT之家": 15,
+   "极客公园": 3,
+   "IT之家": 14,
    "爱范儿": 6,
    "少数派": 1,
-   "钛媒体": 5,
+   "钛媒体": 4,
    "InfoQ 中文": 15,
    "Simon Willison": 1,
    "Latent Space": 4,
@@ -652,10 +652,11 @@
    "Dean Ball": 1,
    "科学空间": 1,
    "Sebastian Raschka": 1,
+   "Hugging Face Blog": 1,
    "xAI": 1,
    "arXiv 新论文": 60,
-   "GitHub Trending": 12,
-   "GitHub 新项目": 8
+   "GitHub 新项目": 11,
+   "GitHub Trending": 9
   },
   "llm": true,
   "translated": 0
