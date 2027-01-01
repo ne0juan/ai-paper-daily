@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T18:34:31+00:00",
+ "updated": "2027-01-01T05:40:38+00:00",
  "days": [
   {
    "date": "2027-01-01",
-   "count": 22,
+   "count": 18,
    "slots": {
-    "morning": 22
+    "noon": 18
    }
   },
   {
@@ -619,46 +619,43 @@
    }
   }
  ],
- "total": 3568,
+ "total": 3564,
  "last_run": {
-  "at": "2026-12-31T18:34:31+00:00",
-  "slot": "morning",
-  "candidates": 177,
-  "new": 99,
-  "stale": 74,
-  "judged": 92,
-  "selected": 22,
-  "mirrored": 19,
+  "at": "2027-01-01T05:40:38+00:00",
+  "slot": "noon",
+  "candidates": 115,
+  "new": 96,
+  "stale": 15,
+  "judged": 80,
+  "selected": 18,
+  "mirrored": 17,
   "by_category": {
-   "项目": 3,
    "观点": 3,
+   "项目": 3,
    "资讯": 11,
-   "技术": 4,
-   "论文": 1
+   "技术": 1
   },
   "by_source": {
-   "HF Daily Papers": 18,
-   "Hacker News": 11,
-   "GitHub 新项目": 8,
+   "HF Daily Papers": 9,
+   "Hacker News": 12,
    "量子位": 10,
-   "极客公园": 7,
-   "IT之家": 13,
+   "极客公园": 5,
+   "IT之家": 14,
    "爱范儿": 8,
-   "少数派": 2,
-   "钛媒体": 7,
+   "少数派": 1,
+   "钛媒体": 6,
    "InfoQ 中文": 15,
    "Simon Willison": 1,
-   "Nathan Lambert": 1,
-   "Latent Space": 4,
+   "Latent Space": 5,
    "Azeem Azhar": 1,
-   "Tomasz Tunguz": 1,
-   "Zvi Mowshowitz": 3,
+   "Zvi Mowshowitz": 2,
    "Timothy B. Lee": 2,
    "Dean Ball": 1,
    "科学空间": 1,
    "Sebastian Raschka": 1,
-   "arXiv 新论文": 51,
-   "GitHub Trending": 12
+   "xAI": 1,
+   "GitHub Trending": 11,
+   "GitHub 新项目": 9
   },
   "llm": true,
   "translated": 0

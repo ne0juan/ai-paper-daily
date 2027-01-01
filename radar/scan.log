@@ -1,12 +1,11 @@
-2026-12-31 18:34:31,744 INFO source hf_daily           -> 18 items
-2026-12-31 18:34:32,001 INFO source hackernews         -> 11 items
-2026-12-31 18:34:41,944 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2026-12-31 18:34:51,731 INFO source rss                -> 78 items
-2026-12-31 18:34:53,408 INFO source html_lists         -> 0 items
-2026-12-31 18:34:53,408 INFO source x                  -> 0 items
-2026-12-31 18:34:53,863 INFO source arxiv_search       -> 51 items
-2026-12-31 18:35:00,828 INFO source github             -> 20 items
-2026-12-31 18:35:00,830 INFO candidates: 177 (stale dropped 74, new 99)
-2026-12-31 18:36:01,454 INFO llm judged 92/92 (calls=12)
-2026-12-31 18:36:04,301 WARNING snapshot https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/: blocked or empty page
-2026-12-31 18:37:34,019 INFO run done: {"at": "2026-12-31T18:34:31+00:00", "slot": "morning", "candidates": 177, "new": 99, "stale": 74, "judged": 92, "selected": 22, "mirrored": 19, "by_category": {"项目": 3, "观点": 3, "资讯": 11, "技术": 4, "论文": 1}, "by_source": {"HF Daily Papers": 18, "Hacker News": 11, "GitHub 新项目": 8, "量子位": 10, "极客公园": 7, "IT之家": 13, "爱范儿": 8, "少数派": 2, "钛媒体": 7, "InfoQ 中文": 15, "Simon Willison": 1, "Nathan Lambert": 1, "Latent Space": 4, "Azeem Azhar": 1, "Tomasz Tunguz": 1, "Zvi Mowshowitz": 3, "Timothy B. Lee": 2, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "arXiv 新论文": 51, "GitHub Trending": 12}, "llm": true, "translated": 0}
+2027-01-01 05:40:38,639 INFO source hf_daily           -> 9 items
+2027-01-01 05:40:38,926 INFO source hackernews         -> 13 items
+2027-01-01 05:40:48,406 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2027-01-01 05:41:00,828 INFO source rss                -> 73 items
+2027-01-01 05:41:02,874 INFO source html_lists         -> 1 items
+2027-01-01 05:41:02,874 INFO source x                  -> 0 items
+2027-01-01 05:42:30,790 WARNING source arxiv_search failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)
+2027-01-01 05:42:39,304 INFO source github             -> 20 items
+2027-01-01 05:42:39,305 INFO candidates: 115 (stale dropped 15, new 96)
+2027-01-01 05:43:41,920 INFO llm judged 80/80 (calls=10)
+2027-01-01 05:45:36,784 INFO run done: {"at": "2027-01-01T05:40:38+00:00", "slot": "noon", "candidates": 115, "new": 96, "stale": 15, "judged": 80, "selected": 18, "mirrored": 17, "by_category": {"观点": 3, "项目": 3, "资讯": 11, "技术": 1}, "by_source": {"HF Daily Papers": 9, "Hacker News": 12, "量子位": 10, "极客公园": 5, "IT之家": 14, "爱范儿": 8, "少数派": 1, "钛媒体": 6, "InfoQ 中文": 15, "Simon Willison": 1, "Latent Space": 5, "Azeem Azhar": 1, "Zvi Mowshowitz": 2, "Timothy B. Lee": 2, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "xAI": 1, "GitHub Trending": 11, "GitHub 新项目": 9}, "llm": true, "translated": 0}
