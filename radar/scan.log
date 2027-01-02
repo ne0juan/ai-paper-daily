@@ -1,11 +1,12 @@
-2027-01-02 05:04:05,853 INFO source hf_daily           -> 2 items
-2027-01-02 05:04:07,722 INFO source hackernews         -> 6 items
-2027-01-02 05:04:20,692 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2027-01-02 05:04:33,351 INFO source rss                -> 57 items
-2027-01-02 05:04:35,561 INFO source html_lists         -> 1 items
-2027-01-02 05:04:35,561 INFO source x                  -> 0 items
-2027-01-02 05:04:49,640 INFO source arxiv_search       -> 54 items
-2027-01-02 05:04:56,111 INFO source github             -> 20 items
-2027-01-02 05:05:28,214 INFO candidates: 140 (stale dropped 57, new 81)
-2027-01-02 05:06:29,407 INFO llm judged 81/81 (calls=11)
-2027-01-02 05:09:32,254 INFO run done: {"at": "2027-01-02T05:04:05+00:00", "slot": "noon", "candidates": 140, "new": 81, "stale": 57, "judged": 81, "selected": 22, "mirrored": 22, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 2, "Hacker News": 6, "量子位": 10, "极客公园": 3, "IT之家": 8, "爱范儿": 5, "钛媒体": 5, "InfoQ 中文": 15, "Simon Willison": 2, "Latent Space": 3, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "xAI": 1, "arXiv 新论文": 54, "GitHub 新项目": 11, "GitHub Trending": 9}, "llm": true, "translated": 0}
+2027-01-02 12:02:42,274 INFO source hf_daily           -> 3 items
+2027-01-02 12:02:45,151 INFO source hackernews         -> 7 items
+2027-01-02 12:02:57,897 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2027-01-02 12:03:11,126 INFO source rss                -> 58 items
+2027-01-02 12:03:13,086 INFO source html_lists         -> 1 items
+2027-01-02 12:03:13,086 INFO source x                  -> 0 items
+2027-01-02 12:03:13,580 INFO source arxiv_search       -> 28 items
+2027-01-02 12:03:20,275 INFO source github             -> 20 items
+2027-01-02 12:03:20,290 INFO candidates: 116 (stale dropped 24, new 89)
+2027-01-02 12:04:49,777 INFO llm judged 89/89 (calls=12)
+2027-01-02 12:04:52,367 WARNING snapshot https://thezvi.wordpress.com/2027/01/01/i-tip-my-hat-to-the-new-constitution/: blocked or empty page
+2027-01-02 12:05:53,433 INFO run done: {"at": "2027-01-02T12:02:41+00:00", "slot": "evening", "candidates": 116, "new": 89, "stale": 24, "judged": 89, "selected": 22, "mirrored": 20, "by_category": {"资讯": 11, "技术": 4, "观点": 3, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 3, "Hacker News": 7, "Simon Willison": 2, "量子位": 7, "极客公园": 2, "IT之家": 16, "爱范儿": 2, "钛媒体": 5, "InfoQ 中文": 15, "Latent Space": 2, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 2, "xAI": 1, "arXiv 新论文": 28, "GitHub Trending": 10, "GitHub 新项目": 10}, "llm": true, "translated": 0}
