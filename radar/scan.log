@@ -1,12 +1,11 @@
-2027-01-01 18:48:09,855 INFO source hf_daily           -> 9 items
-2027-01-01 18:48:10,221 INFO source hackernews         -> 10 items
-2027-01-01 18:48:48,277 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
-2027-01-01 18:48:58,726 INFO source rss                -> 65 items
-2027-01-01 18:49:01,158 INFO source html_lists         -> 1 items
-2027-01-01 18:49:01,158 INFO source x                  -> 0 items
-2027-01-01 18:49:01,628 INFO source arxiv_search       -> 60 items
-2027-01-01 18:49:11,519 INFO source github             -> 20 items
-2027-01-01 18:49:11,521 INFO candidates: 165 (stale dropped 86, new 77)
-2027-01-01 18:50:10,244 INFO llm judged 77/77 (calls=10)
-2027-01-01 18:50:12,917 WARNING snapshot https://thezvi.wordpress.com/2027/01/01/i-tip-my-hat-to-the-new-constitution/: blocked or empty page
-2027-01-01 18:51:01,514 INFO run done: {"at": "2027-01-01T18:48:09+00:00", "slot": "morning", "candidates": 165, "new": 77, "stale": 86, "judged": 77, "selected": 21, "mirrored": 19, "by_category": {"资讯": 11, "观点": 3, "项目": 3, "技术": 4}, "by_source": {"HF Daily Papers": 9, "Hacker News": 10, "量子位": 9, "极客公园": 3, "IT之家": 14, "爱范儿": 6, "少数派": 1, "钛媒体": 4, "InfoQ 中文": 15, "Simon Willison": 1, "Latent Space": 4, "Zvi Mowshowitz": 2, "Timothy B. Lee": 2, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "Hugging Face Blog": 1, "xAI": 1, "arXiv 新论文": 60, "GitHub 新项目": 11, "GitHub Trending": 9}, "llm": true, "translated": 0}
+2027-01-02 05:04:05,853 INFO source hf_daily           -> 2 items
+2027-01-02 05:04:07,722 INFO source hackernews         -> 6 items
+2027-01-02 05:04:20,692 WARNING rss 雷峰网 failed: 403 for https://www.leiphone.com/feed
+2027-01-02 05:04:33,351 INFO source rss                -> 57 items
+2027-01-02 05:04:35,561 INFO source html_lists         -> 1 items
+2027-01-02 05:04:35,561 INFO source x                  -> 0 items
+2027-01-02 05:04:49,640 INFO source arxiv_search       -> 54 items
+2027-01-02 05:04:56,111 INFO source github             -> 20 items
+2027-01-02 05:05:28,214 INFO candidates: 140 (stale dropped 57, new 81)
+2027-01-02 05:06:29,407 INFO llm judged 81/81 (calls=11)
+2027-01-02 05:09:32,254 INFO run done: {"at": "2027-01-02T05:04:05+00:00", "slot": "noon", "candidates": 140, "new": 81, "stale": 57, "judged": 81, "selected": 22, "mirrored": 22, "by_category": {"观点": 3, "资讯": 11, "技术": 4, "项目": 3, "论文": 1}, "by_source": {"HF Daily Papers": 2, "Hacker News": 6, "量子位": 10, "极客公园": 3, "IT之家": 8, "爱范儿": 5, "钛媒体": 5, "InfoQ 中文": 15, "Simon Willison": 2, "Latent Space": 3, "Zvi Mowshowitz": 2, "Timothy B. Lee": 1, "Dean Ball": 1, "科学空间": 1, "Sebastian Raschka": 1, "xAI": 1, "arXiv 新论文": 54, "GitHub 新项目": 11, "GitHub Trending": 9}, "llm": true, "translated": 0}
